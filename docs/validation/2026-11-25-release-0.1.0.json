@@ -1,0 +1,61 @@
+{
+  "schema": 3,
+  "release": {
+    "project": "Winix Explorer",
+    "version": "0.1.0",
+    "date": "2026-11-25",
+    "timezone": "Africa/Tunis",
+    "type": "stable",
+    "artifact": "winix-explorer_0.1.0_amd64.deb",
+    "target": "Debian 13 amd64, KDE Plasma 6"
+  },
+  "authority": {
+    "entrypoint": "python3 -B tools/release.py",
+    "profile": "desktop",
+    "canonical_bundle": "work/packages/debian13-amd64",
+    "report": "release-report.json",
+    "approval_field": "ready_for_release",
+    "approval_value": true,
+    "checksums": "SHA256SUMS",
+    "source_manifest": "source-inputs.json",
+    "note": "The exact package/source hashes and observed results belong to the verified bundle, not a prior local build. A failed or incomplete workflow is not an approved release."
+  },
+  "corrections": {
+    "qt": "Public startup API; no direct private Qt ABI references or host/chooser Qt copy relocations. Ordinary Qt/KDE minimum dependencies remain.",
+    "ffmpeg": "System libraries, functional minimum 7:7.1.1 for libavcodec61, libavformat61, libavutil59, libswscale8 and libswresample5.",
+    "bubblewrap": "Private version 0.13.1 adjacent to the worker, no PATH fallback and no external bubblewrap runtime dependency; packaged AppArmor policy."
+  },
+  "required_checks": [
+    "checked matching source",
+    "isolated full package build",
+    "Python tool regressions",
+    "29 required CTest suites",
+    "archive identity, licenses, manifests, private-Qt and dependency checks",
+    "installed startup and all five addons",
+    "installed GTK/Qt chooser",
+    "native Wayland startup",
+    "40 Preview sandbox integration cases",
+    "reinstall, remove, legacy-package replacement and purge"
+  ],
+  "supersession": {
+    "earlier_local_release_designations": "superseded",
+    "earlier_official_release_dates": "withdrawn; only 2026-11-25 is official",
+    "historical_test_and_development_dates": "retained as evidence"
+  },
+  "limits": [
+    "live SMB/SFTP fixtures",
+    "privileged storage devices",
+    "interactive file operations",
+    "browser and Virtual Machine Manager fixtures",
+    "Qt 5",
+    "application sandbox grants",
+    "other distributions and architectures",
+    "Existing MPEG-2/MP2 seek fixture issue documented in the FFmpeg compatibility review"
+  ],
+  "publication": {
+    "uploaded": false,
+    "hosted_ci_run": false,
+    "commit": null,
+    "note": "Local installation is separately authorized; its receipt is not part of the disposable release runtime report."
+  }
+}

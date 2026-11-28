@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-24 17:12:05 CET",
+  "scope": "Optional shared-view file chooser and desktop portal integration, Debian 13 amd64",
+  "source": {
+    "reconstructed_files": 970,
+    "matching_build_source_files": 970,
+    "host_patch_sha256": "ecd3dc55a5dcafeb3c5c23d663038a57492d4a5f5c2cfd88f482cb4101b15b39",
+    "commit": null
+  },
+  "checks": {
+    "clean_isolated_host_and_provider_build": "passed",
+    "staged_host_install": "passed",
+    "python_tool_and_routing_tests": {
+      "passed": 31,
+      "failed": 0
+    },
+    "chooser_dialog_and_broker_boundary": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "settings_apply_and_rollback": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    },
+    "native_x11": {
+      "passed": 15,
+      "failed": 0,
+      "skipped": 0
+    },
+    "installed_provider_activation_and_native_x11": {
+      "passed": 15,
+      "failed": 0,
+      "skipped": 0
+    },
+    "virtual_wayland": {
+      "passed": 15,
+      "failed": 0,
+      "skipped": 0
+    },
+    "host_regressions": {
+      "default_settings": {
+        "passed": 8,
+        "skipped": 0
+      },
+      "copy_settings": {
+        "passed": 13,
+        "skipped": 20
+      },
+      "details_headers": {
+        "passed": 63,
+        "skipped": 0
+      },
+      "this_pc_navigation": {
+        "passed": 5,
+        "skipped": 8
+      },
+      "selected_model_filter_cases": {
+        "passed": 5,
+        "skipped": 0
+      }
+    },
+    "installed_helper_and_toolkit_routing_rollback": "passed",
+    "installed_executable_library_resolution": "passed",
+    "public_source_inventory": {
+      "files_checked": 675,
+      "markdown_links_checked": 191,
+      "errors": []
+    },
+    "ctest_registration": "winixchoosertest passed (isolated dialog and settings suites)"
+  },
+  "native_scenarios": [
+    "Qt 6 open/save/folder/cancel",
+    "GTK 3 open/save/folder/cancel",
+    "Brave real file upload selection/download/cancel",
+    "SaveFiles public portal protocol with collision handling",
+    "D-Bus activation of the real installed provider and request cancellation"
+  ],
+  "installation": {
+    "user_local": true,
+    "files_updated": 9,
+    "chooser_enabled": false,
+    "toolkit_routing_enabled": false,
+    "official_qt_portal_plugin": "6.8.2+dfsg-9+deb13u2, staged privately with its copyright notice",
+    "system_package_installation": false
+  },
+  "limits": [
+    "Custom or forced internal application pickers are outside scope.",
+    "Initial selection supports local and mounted filesystem locations; raw remote URLs are not returned.",
+    "Qt 5 and separately sandboxed Flatpak/Snap application grants were not exercised.",
+    "Virtual Wayland functional tests passed; the software compositor logged framebuffer warnings, so these checks do not certify hardware visual rendering.",
+    "Existing Copy and This PC integration checks skipped 28 cases requiring optional real CLI backends/plugins absent from the isolated profile.",
+    "The complete Debian package was not rebuilt; host installation staging and payload/dependency regressions were checked."
+  ]
+}

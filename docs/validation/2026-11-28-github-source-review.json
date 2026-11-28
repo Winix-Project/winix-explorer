@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "reviewed_local": "2026-11-28T14:22:09.437864+01:00",
+  "status": "prepared locally for founder review; no export or publication",
+  "product": {
+    "name": "Winix Explorer",
+    "version": "0.1.0",
+    "channel": "Beta / experimental",
+    "metadata_date": "2026-11-28"
+  },
+  "scope": [
+    "README and maintained documentation alignment",
+    "public/local/release file boundary",
+    "GitHub workflow and issue/PR templates",
+    "publication policy regressions"
+  ],
+  "checks": {
+    "python_tool_tests": {
+      "passed": 99,
+      "failed": 0,
+      "command": "python3 -B -m unittest discover -s tests -v"
+    },
+    "publication": {
+      "errors": 0,
+      "command": "python3 -B tools/check-public-source.py",
+      "files_checked": 747,
+      "markdown_links_checked": 261
+    },
+    "workflow_lint": {
+      "tool": "actionlint",
+      "version": "1.7.12",
+      "exit": 0
+    },
+    "appstream": {
+      "command": "appstreamcli validate --no-net changes/additions/packaging/debian/org.winix.Explorer.metainfo.xml",
+      "exit": 0,
+      "pedantic_hints": 1
+    },
+    "release_plan": {
+      "profile": "ci",
+      "exit": 0,
+      "build_started": false
+    },
+    "host_reconstruction": {
+      "exit": 0,
+      "files": 980,
+      "pinned_input_hashes_verified": true,
+      "existing_patch_whitespace_warnings": 105,
+      "local_build_mirror_differences": [
+        "packaging/debian/org.winix.Explorer.metainfo.xml",
+        "src/packagekit/tests/transactiontest.cpp",
+        "src/packagekit/transaction.cpp",
+        "src/packagekit/transaction.h",
+        "src/settings/contextmenu/servicemenuinstaller/servicemenuinstaller.cpp",
+        "src/settings/winixcopy/winixcopysettingspage.cpp",
+        "src/tests/winixcopysettingspagetest.cpp"
+      ],
+      "local_mirror_modified_by_this_review": false
+    },
+    "existing_validation_receipts_changed": false,
+    "git_index_changed_by_this_review": false
+  },
+  "limits": [
+    "No full application compilation or new package runtime/lifecycle validation in this review.",
+    "Earlier package tests cover only the exact historical hashes in their reports.",
+    "Package rebuild work is concurrent; this inventory is a dated review snapshot, not an approved frozen release.",
+    "Seven files differ from the existing local build mirror; clean reconstruction uses current canonical inputs.",
+    "Hosted GitHub CI, branch protection and private vulnerability reporting require checking the actual repository after authorized publication."
+  ],
+  "exported": false,
+  "uploaded": false,
+  "committed": false,
+  "remote_changed": false,
+  "raw_evidence": "work/qa-github-preparation-20261128/",
+  "followups": [
+    {
+      "reviewed_local": "2026-11-28T14:43:46.940320+01:00",
+      "scope": "README product-feature revision requested by founder",
+      "files": [
+        "README.md",
+        "features.md",
+        "ribbon/README.md",
+        "docs/development-log.md"
+      ],
+      "checks": {
+        "publication_tests_passed": 14,
+        "public_files": 747,
+        "local_markdown_links": 260,
+        "publication_errors": 0,
+        "canonical_product_paragraphs_match": true,
+        "requested_sections_are_h2": true
+      },
+      "runtime_tests_rerun": false,
+      "exported": false,
+      "uploaded": false
+    },
+    {
+      "reviewed_local": "2026-11-28T15:29:08.157848+01:00",
+      "scope": "Eight founder-supplied README screenshots after updated folder reference",
+      "screenshots": 8,
+      "image_bytes": 3533045,
+      "image_resolution": "1920x1080",
+      "input_files_modified": false,
+      "image_bytes_modified": false,
+      "private_metadata_reviewed": true,
+      "pixel_values_redacted": false,
+      "python_tool_tests_passed": 103,
+      "desktop_gallery_rendered_and_inspected": true,
+      "hosted_or_mobile_rendering_tested": false,
+      "layout": "Three comparison pairs and two section-width images; alternative layout discussion pending",
+      "exported": false,
+      "uploaded": false
+    },
+    {
+      "reviewed_local": "2026-11-28T15:31:40.267851+01:00",
+      "scope": "Founder-requested vertical README screenshot layout",
+      "image_count": 8,
+      "comparison_pairs": 3,
+      "before_then_after": true,
+      "all_images_standalone": true,
+      "approved_image_hashes_unchanged": true,
+      "source_check_errors": 0,
+      "local_visual_review": {
+        "desktop_viewport_and_content_width": 1200,
+        "mobile_viewport_and_content_width": 420
+      },
+      "exported": false,
+      "uploaded": false
+    },
+    {
+      "reviewed_local": "2026-11-28T15:32:58.839491+01:00",
+      "scope": "Founder-supplied context-menu-before image replacement",
+      "path": "docs/images/screenshots/dolphin-context-menu.jpg",
+      "bytes": 669310,
+      "source_sha256": "f218d74d180dddd26e554b66ece5f4f1bff7adc5de699de87e81e6892238fcc1",
+      "source_copy_identical": true,
+      "old_public_asset_overwritten": true,
+      "readme_path_and_layout_unchanged": true,
+      "metadata_reviewed": true,
+      "exported": false,
+      "uploaded": false
+    },
+    {
+      "reviewed_local": "2026-11-28T20:07:22.059597+01:00",
+      "scope": "Explicitly authorized local publication candidates; remote publication remains prohibited",
+      "clean_candidate_python_tests_passed": 103,
+      "failed": 0,
+      "staged_blob_hashes_match_reviewed_source": true,
+      "original_development_index_unchanged": true,
+      "local_git_candidate_prepared": true,
+      "publication": "not performed",
+      "native_tests_rerun": false,
+      "packages_rebuilt": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.svg text eol=lf
+*.xz binary
+*.png binary
+*.jpg binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Defense for source archives; publication checks still reject tracked private data.
+/work export-ignore
+/dist export-ignore
+/README.old.md export-ignore
+/features.full.md export-ignore
+/docs/evidence export-ignore
+/context-menu/COMMAND-REVIEW.docx export-ignore
+
+# Preserve required single-space context lines in native source patches.
+*.patch whitespace=-blank-at-eol,-blank-at-eof
+
+# Retain the original formatting of imported license texts.
+changes/additions/assets/icons/licenses/* whitespace=-blank-at-eol,-blank-at-eof
+this-pc/COPYING whitespace=-blank-at-eol,-blank-at-eof

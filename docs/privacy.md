@@ -1,0 +1,11 @@
+# Publication privacy
+
+The public source contains application code, attributed interface artwork, three empty Office templates and the eight explicitly reviewed [README screenshots](images/screenshots/). Historical captures, desktop profiles, local QA logs, machine-specific reports and archived artwork remain excluded from Git and source exports.
+
+The founder supplied these eight screenshots for the README and replaced the flagged folder reference before inclusion. The final captures were visually reviewed and copied without changing their pixels. Visible account, path, tab and device labels remain as supplied; the screenshots are not claimed to be anonymized. JPEG metadata was inspected, and exact content digests are recorded in [the approval registry](../tools/approved-artwork.json). Other screenshots and videos require their own review. Prefer synthetic files and neutral names for future captures.
+
+The host patch retains original KDE manual images: its binary sections were checked against the pinned upstream source and contain no unrecognized added media. Existing local captures must not be copied into an issue, pull request or release without review.
+
+`tools/check-public-source.py` checks the proposed public file list for local-only paths, unexpected media/documents, known credential patterns and broken local Markdown links. It verifies screenshot digests and rejects private PNG/JPEG metadata; it also checks metadata and embedded media in the empty Office templates. Screenshots require visual review because text credential scanning does not read pixels. This is a publication guard, not a guarantee that arbitrary future content contains no private information.
+
+`tools/prepare-public-source.py` exports exactly that checked file list into a new directory. It does not copy the working directory wholesale or follow source symlinks. Run the same check on the exported directory before upload. See the [repository content policy](repository-content.md) for the public/local/release boundary, index checks and review sequence. The English development log is maintained public history; raw workstation and operation logs stay local. Local media inventories and visual-review notes stay under ignored `work/`.

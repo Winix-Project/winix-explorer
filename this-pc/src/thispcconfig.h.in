@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+#pragma once
+
+#cmakedefine THISPC_CRYPT_HELPER "@THISPC_CRYPT_HELPER@"
+#cmakedefine THISPC_NETWORK_HELPER "@THISPC_NETWORK_HELPER@"

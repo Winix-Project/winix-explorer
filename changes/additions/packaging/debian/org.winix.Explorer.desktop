@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Winix Explorer
+GenericName=File Manager
+GenericName[ar]=مدير الملفات
+Exec=winix-explorer %u
+Icon=org.winix.Explorer
+Terminal=false
+StartupNotify=true
+Categories=Qt;KDE;System;FileTools;FileManager;
+MimeType=inode/directory;

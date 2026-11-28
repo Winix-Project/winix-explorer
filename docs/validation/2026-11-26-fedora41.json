@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "completed_local": "2026-11-26T13:47:49+01:00",
+  "task": "Correct Fedora support baseline to 41; native build and installed verification",
+  "status": "verified development candidate",
+  "official_release": false,
+  "signed": false,
+  "uploaded": false,
+  "installed_on_workstation": false,
+  "commit": null,
+  "candidate": {
+    "target": "Fedora 41 x86_64 with compatible repository updates",
+    "version": "0.1.0",
+    "artifacts_sha256": {
+      "winix-explorer-0.1.0-1.fc41.x86_64.rpm": "9f2c4206b70adfe2308d622afd73317c00a65d2d00dc19d33864fa2fdbbc0617",
+      "winix-explorer-0.1.0-1.fc41.src.rpm": "be008d8155535a65948d7df7403c64623d7474fe0e52294e3fc89595ac4eed2e"
+    },
+    "bundle": "work/packages/fedora41-x86_64",
+    "source_manifest": "build-receipt.json",
+    "checksums": "SHA256SUMS"
+  },
+  "policy": {
+    "support_baseline": "Fedora 41 and Ubuntu 25.04 or newer; Debian 13 retained",
+    "ffmpeg_functional_minimum": "7.1.1; shared with Debian",
+    "systemd_minimum": "256; actual resource controls and Preview verified",
+    "qt_minimum": "6.8",
+    "kde_frameworks_source_minimum": "6.9",
+    "no_exact_patch_pinning": true,
+    "no_system_libraries_bundled_or_downgraded": true,
+    "no_runtime_fedora_release_equality_requirement": true,
+    "newer_releases": "Compatible library versions are accepted. A changed SONAME family can require a separate native RPM from the same source.",
+    "historical_fedora45_evidence": "docs/validation/2026-11-26-fedora45.json"
+  },
+  "build": {
+    "components": 7,
+    "required_suites_passed": 29,
+    "failed": 0,
+    "per_case_skip_details_retained": false,
+    "allowed_skip_policy_checked_in_successful_rpm_check": true,
+    "python_tests": 91,
+    "public_source_files_checked": 727,
+    "abi": {
+      "target_fedora": 41,
+      "glibc_versions": [
+        "2.2.5",
+        "2.3",
+        "2.3.2",
+        "2.3.4",
+        "2.4",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.14",
+        "2.17",
+        "2.18",
+        "2.25",
+        "2.28",
+        "2.29",
+        "2.30",
+        "2.32",
+        "2.33",
+        "2.34",
+        "2.35",
+        "2.38"
+      ],
+      "qt_versions": [
+        "6.8"
+      ],
+      "ffmpeg_sonames": [
+        "libavcodec.so.61",
+        "libavformat.so.61",
+        "libavutil.so.59",
+        "libswresample.so.5",
+        "libswscale.so.8"
+      ]
+    },
+    "elf_files": 21,
+    "runtime_archive_paths": 645,
+    "native_cache_resumed": true,
+    "checkpoint_objects_unchanged": 325,
+    "checkpoint_objects_total": 326,
+    "regenerated_object": "Qt icon resource; ordinary application C++ objects retained",
+    "cache_after_success": {
+      "new_fedora41_object_tree_removed_by_default_rpm_cleanup": true,
+      "future_retention_fixed": "--noclean; real native RPM probe retained its object file",
+      "fedora45_cache_preserved": true,
+      "sdk_and_download_caches_preserved": true
+    },
+    "application_cpp_or_rust_changes": [],
+    "source_manifest_files": 1703,
+    "later_documentation_and_retention_only_driver_fix": [
+      "docs/development-log.md",
+      "docs/fedora-packaging.md",
+      "tools/build-fedora-package.py"
+    ],
+    "initial_activation_timeout": "First cold test attempt timed out; unchanged focused test passed 7/7 and the complete required matrix passed subsequently. Failed attempt retained."
+  },
+  "runtime": {
+    "clean_dependency_install": true,
+    "weak_dependencies": false,
+    "preinstall": "Original Fedora 41 Qt 6.7.2 / KConfig 6.7.0 reproduced before DNF install",
+    "dependency_transition": {
+      "before_install": [
+        "glibc-2.40-3.fc41.x86_64",
+        "qt6-qtbase-6.7.2-7.fc41.x86_64",
+        "kf6-kconfig-6.7.0-1.fc41.x86_64",
+        "systemd-256.7-1.fc41.x86_64",
+        "Enforcing"
+      ],
+      "after_install_and_fixtures": [
+        "glibc-2.40-3.fc41.x86_64",
+        "qt6-qtbase-6.8.3-2.fc41.x86_64",
+        "kf6-kconfig-6.18.0-1.fc41.x86_64",
+        "libavcodec-free-7.1.2-1.fc41.x86_64",
+        "systemd-256.7-1.fc41.x86_64",
+        "weston-14.0.1-2.fc41.x86_64"
+      ],
+      "systemd_user_manager": "256.7-1.fc41",
+      "os_version_id": "41",
+      "selinux": "Enforcing"
+    },
+    "ordinary_user": true,
+    "elf_dependencies_checked": 21,
+    "addons_loaded": 5,
+    "offscreen_startup": "passed",
+    "headless_wayland_startup": "passed",
+    "preview_integration_tests": 40,
+    "chooser": {
+      "unit": {
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0
+      },
+      "settings": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0
+      },
+      "native": {
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    "worker_security": {
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "CapEff": "0000000000000000",
+      "limits": {
+        "memory.max": "536870912",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "cpu.max": "100000 100000"
+      },
+      "selinux": "Enforcing"
+    },
+    "lifecycle": {
+      "candidate_sha256": "9f2c4206b70adfe2308d622afd73317c00a65d2d00dc19d33864fa2fdbbc0617",
+      "stock_dolphin_files": 365,
+      "synthetic_config_files": 3,
+      "steps": [
+        {
+          "step": "after_install_and_runtime_tests",
+          "preserved_files": 368,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        },
+        {
+          "step": "after_reinstall",
+          "preserved_files": 368,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        },
+        {
+          "step": "after_remove",
+          "preserved_files": 368,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        }
+      ],
+      "status": "passed",
+      "owned_paths": 645,
+      "remaining_owned_paths": [],
+      "stock_dolphin_retained": true,
+      "workstation_install": false
+    },
+    "dolphin_baseline_note": "Three user config fixtures checked through the first install. Stock Dolphin is introduced by dependencies, then explicitly marked user-owned and hashed before reinstall/remove."
+  },
+  "environment": {
+    "oci_layer": "sha256:b2e5d4693765dd595a01b4ecdd66c65cdc4d02bae5eb9ff0ee2b4c2228a45f2b",
+    "cloud_image": "Fedora-Cloud-Base-Generic-41-1.4.x86_64.qcow2",
+    "cloud_image_sha256": "6205ae0c524b4d1816dbd3573ce29b5c44ed26c9fbc874fbe48c41c89dd0bac2",
+    "cloud_checksum_signature_key": "466CF2D8B60BC3057AA9453ED0622462E99D6AD1",
+    "guest_kernel": "6.11.4-301.fc41.x86_64",
+    "selinux": "Enforcing",
+    "source_and_download_cache_reused": true,
+    "production_objects_reused_between_distributions": false
+  },
+  "test_fixture_notes": [
+    "Compatible Qt 6.8.2 chooser test clients are used on Fedora Qt 6.8.3 after native test binaries were removed by RPM cleanup. Their chooser source matches exactly; provider/private libraries are the exact native Fedora RPM.",
+    "Preview font fixture maps the existing Debian-style DejaVu path to the Fedora font.",
+    "The deliberately relocated negative sandbox fixture needs the installed private library directory in LD_LIBRARY_PATH; independent installed/live-worker probes use package RPATH.",
+    "Relocated native chooser tests map their original build/source paths and use the exact installed integration helper.",
+    "Test client packages are installed only after the clean installed-runtime check."
+  ],
+  "limits": [
+    "Interactive GNOME/Plasma desktop sessions",
+    "Physical privileged storage",
+    "Live SMB/SFTP",
+    "Browser and Virtual Machine Manager chooser clients",
+    "Other architectures",
+    "The Fedora 41 RPM is not claimed to span incompatible future library SONAMEs"
+  ],
+  "evidence": "work/qa-fedora41-20261126",
+  "deferred": [
+    "Arch packaging",
+    "Unified three-format build orchestration",
+    "Project signing identity and publication"
+  ]
+}

@@ -1,0 +1,22 @@
+name: Feature request
+description: Describe a user problem and the behavior you would like to see.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: Explain what you are trying to do and the current limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the result you want, including relevant accessibility or desktop needs.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment and additional context
+      description: Include the version and distribution when relevant. Use non-sensitive examples.

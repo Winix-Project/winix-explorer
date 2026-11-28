@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Africa/Tunis",
+  "scope": "Unified future release tooling; separate experimental 0.1.0 bundle, original official artifacts preserved.",
+  "entry_point": "tools/release.py",
+  "identity_source": "changes/additions/packaging/debian/org.winix.Explorer.metainfo.xml",
+  "test_policy": "tools/release-policy.json",
+  "verification": {
+    "final_python_tool_tests": {
+      "passed": 67,
+      "failed": 0
+    },
+    "complete_workflow_python_tests": {
+      "passed": 66,
+      "failed": 0
+    },
+    "selected_ctest_suites": 27,
+    "named_case_skips": [
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SortDirectionTest::processPreferences()",
+            "reason": "Run through the separate-process persistence test"
+          }
+        ],
+        "test": "sortdirectiontest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "ViewPropertiesTest::testExtendedAttributeFull()",
+            "reason": "File system supports metadata bigger than file system block size"
+          }
+        ],
+        "test": "viewpropertiestest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "IconSelectionSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "iconselectionsettingstest"
+      },
+      {
+        "cases": 3,
+        "component": "host",
+        "details": [
+          {
+            "case": "ExperienceSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedAltPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedCreationNamingPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "experiencesettingstest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SameFolderPasteSettingTest::savedPreference()",
+            "reason": "Persistence subprocess only"
+          }
+        ],
+        "test": "samefolderpastesettingtest"
+      }
+    ],
+    "chooser": {
+      "native": {
+        "failed": 0,
+        "passed": 12,
+        "skipped": 0
+      },
+      "settings": {
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0
+      },
+      "unit": {
+        "failed": 0,
+        "passed": 16,
+        "skipped": 0
+      }
+    },
+    "packaged_preview": {
+      "failed": 0,
+      "passed": 38,
+      "skipped": 0
+    },
+    "preservation": {
+      "remaining_package_files": 0,
+      "stock_dolphin_files_preserved": 149,
+      "synthetic_preferences_preserved": 2
+    },
+    "native_wayland_startup": true,
+    "completed_resume_verified_without_rebuild": true,
+    "source_refresh_exercised": true,
+    "experimental_bundle_sha256s_verified": true,
+    "official_artifacts_unchanged": true,
+    "compiled_application_sources_changed_after_end_to_end": []
+  },
+  "experimental_bundle": {
+    "path": "work/qa-release-workflow-20261125/verified-bundle",
+    "package_sha256": "59ee793a45ba24d1da6c95184ce5112ecbc1df13a5c96a6e44d3b5f51f358d24",
+    "source_sha256": "db22ad3ee18ba1af99dbc43bbeb2bc82e15c97f23254bfc5cf22f44484accf24",
+    "report_sha256": "a88c3100479d650235130aa35fa3698804c3220038dd0fda7b265a1d841ecf19",
+    "source_manifest_sha256": "cc1abacc924f0f791ef36754f1e760d26f0a66bdb1e8c948b38013346dae4cc4"
+  },
+  "diagnostics_and_fixes": [
+    "Clean-environment branch-hover comparisons included theme folder artwork in the branch crop; a transparent synthetic item pixmap makes the fixture independent without changing the renderer.",
+    "A minimum runtime install exposed the filename-search worker dependency. kio-extras is now a required dependency, verified with recommendations disabled.",
+    "Source refresh invalidates build/test approval, retains compatible build/toolchain state and incremental objects, and recreates the runtime filesystem.",
+    "Named persistence subprocess helpers and the filesystem-capability case are recorded explicitly; other skips block approval."
+  ],
+  "post_end_to_end_checks": [
+    "Add a unit-tested rejection when a resumed run requests a different cached base checksum.",
+    "Use mmdebstrap output/dev exclusion, as documented by the installed Debian tool, so its output matches the safe extractor and private /dev setup.",
+    "No compiled application source changed after the full successful run. Final source/publication/unit checks cover the final tooling tree."
+  ],
+  "not_run": [
+    "Hosted GitHub Actions",
+    "First-bootstrap execution via mmdebstrap; the verified tarball import/cache route was exercised",
+    "live SMB/SFTP fixtures",
+    "privileged storage devices",
+    "interactive file operations",
+    "browser and Virtual Machine Manager fixtures",
+    "Qt 5",
+    "application sandbox grants",
+    "other distributions and architectures"
+  ],
+  "publication": {
+    "uploaded": false,
+    "commit": null,
+    "new_public_release": false,
+    "workstation_package_installation": false
+  }
+}

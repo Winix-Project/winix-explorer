@@ -1,0 +1,60 @@
+name: Debian source and build checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: debian-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  debian13:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 120
+    steps:
+      - name: Prepare checkout dependencies
+        run: apt-get update && apt-get install -y --no-install-recommends ca-certificates git
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install shared Debian build dependencies
+        run: sh tools/install-build-deps.sh
+      - name: Check public source and tool regressions
+        run: |
+          python3 -B tools/release.py --plan --profile ci
+          python3 -B tools/check-public-source.py
+          python3 -B -m unittest discover -s tests -v
+      - name: Reconstruct verified source and prepare pinned Rust
+        run: |
+          python3 tools/reconstruct-host.py --download
+          python3 tools/bootstrap-rust.py
+          echo "$PWD/work/toolchains/rust/bin" >> "$GITHUB_PATH"
+      - name: Build full Debian package and component test executables
+        run: python3 tools/build-debian-package.py --testing --jobs 3
+      - name: Run shared archive checks and release test policy
+        run: |
+          useradd --create-home --shell /bin/bash winix-test
+          chown -R winix-test:winix-test "$GITHUB_WORKSPACE"
+          runuser -u winix-test -- python3 -B tools/release-checks.py archive --package work/packages/debian13-amd64/*.deb --extracted work/ci-extracted --control work/ci-control --output work/ci-archive/results.json
+          runuser -u winix-test -- python3 -B tools/release-checks.py matrix --build-root work/debian13-amd64 --extracted work/ci-extracted --stage work/ci-stage --output work/ci-matrix
+      - name: Install, check and purge the complete package
+        run: |
+          dpkg-deb --info work/packages/debian13-amd64/*.deb
+          apt-get install -y ./work/packages/debian13-amd64/*.deb
+          runuser -u winix-test -- python3 tools/check-debian-install.py --output work/ci-installed/results.json
+          apt-get purge -y winix-explorer
+          test ! -e /usr/bin/winix-explorer
+          test ! -e /usr/bin/winixexplorer
+      - name: Retain test receipts and package
+        if: always()
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5
+        with:
+          name: debian13-check-results
+          path: |
+            work/ci-*/results.json
+            work/ci-*/*.log
+            work/packages/debian13-amd64/*
+          if-no-files-found: warn
+          retention-days: 7

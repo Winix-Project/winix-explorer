@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-0.75" y="71.25" width="129.5" height="46.5" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.75" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-1" x1="5.2" y1="50.2" x2="5.2" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d5d7d9"/>
+      <stop offset="0.1" stop-color="#e0e2e4"/>
+      <stop offset="1" stop-color="#e1e3e6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="3.7" y1="75.6" x2="3.7" y2="113.3" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#797979"/>
+      <stop offset="0.18" stop-color="#949494"/>
+      <stop offset="0.86" stop-color="#a4a4a4"/>
+      <stop offset="1" stop-color="#b5b5b5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="7.5" y1="75.8" x2="7.5" y2="109.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#303030"/>
+      <stop offset="0.3" stop-color="#3f3f3f"/>
+      <stop offset="0.7" stop-color="#565656"/>
+      <stop offset="1" stop-color="#656565"/>
+    </linearGradient>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="12.1" y="77.9" width="29.8" height="29.8" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="1.8" color-interpolation-filters="linearRGB"/></filter>
+    <radialGradient id="radial-gradient-1" cx="27" cy="92.8" r="7.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff00" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#00ff00" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#00f000" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#00e800" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="27" cy="92.8" r="6.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff00" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#00ff00" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#00f000" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#00e800" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="25.895" cy="91.27" r="6.715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d0ffd0"/>
+      <stop offset="0.25" stop-color="#91ff80"/>
+      <stop offset="0.58" stop-color="#0fff05"/>
+      <stop offset="0.88" stop-color="#00e500"/>
+      <stop offset="1" stop-color="#009a00"/>
+    </radialGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="19.45" y="84.65" width="14.6" height="12.376" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.65" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-4" x1="23.4" y1="88.6" x2="26.452" y2="94.31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.87"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <title>drive-harddisk-root.svg</title>
+  <g id="Layer_3" data-name="Layer 3">
+    <rect x="0" y="0" width="128" height="128" fill="#2f3133" display="none"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <g filter="url(#filter-1)">
+      <path d="M7.3 75.5 L120.7 75.5 C121.708 75.5 122.674 75.9 123.387 76.613 C124.1 77.326 124.5 78.292 124.5 79.3 L124.5 109.7 C124.5 110.708 124.1 111.674 123.387 112.387 C122.674 113.1 121.708 113.5 120.7 113.5 L7.3 113.5 C6.292 113.5 5.326 113.1 4.613 112.387 C3.9 111.674 3.5 110.708 3.5 109.7 L3.5 79.3 C3.5 77.201 5.201 75.5 7.3 75.5 Z" fill="#5f5f5f" opacity="0.29"/>
+    </g>
+    <path d="M5.2 76 L28.9 51.5 C29.9 50.633 30.967 50.2 32.1 50.2 L96 50.2 C97.267 50.2 98.367 50.7 99.3 51.7 L123.2 76 Z" fill="url(#linear-gradient-1)"/>
+    <path d="M29.7 51.7 C30.567 50.967 31.433 50.6 32.3 50.6 L95.6 50.6 C97 50.6 98 50.967 98.6 51.7" fill="none" stroke="#fafafa" stroke-opacity="0.3" stroke-width="0.55"/>
+    <path d="M7.2 75.6 L120.7 75.6 C122.633 75.6 124.2 77.167 124.2 79.1 L124.2 109.8 C124.2 111.733 122.633 113.3 120.7 113.3 L7.2 113.3 C5.267 113.3 3.7 111.733 3.7 109.8 L3.7 79.1 C3.7 77.167 5.267 75.6 7.2 75.6 Z" fill="url(#linear-gradient-2)"/>
+    <path d="M10.9 75.8 L117.1 75.8 C118.002 75.8 118.867 76.158 119.504 76.796 C120.142 77.433 120.5 78.298 120.5 79.2 L120.5 106 C120.5 106.902 120.142 107.767 119.504 108.404 C118.867 109.042 118.002 109.4 117.1 109.4 L10.9 109.4 C9.022 109.4 7.5 107.878 7.5 106 L7.5 79.2 C7.5 77.322 9.022 75.8 10.9 75.8 Z" fill="url(#linear-gradient-3)"/>
+    <line x1="10.9" y1="76.1" x2="117.1" y2="76.1" fill="none" stroke="#282828" stroke-opacity="0.42" stroke-width="0.65"/>
+    <g filter="url(#filter-2)">
+      <circle cx="27" cy="92.8" r="7.5" fill="url(#radial-gradient-1)"/>
+    </g>
+    <circle cx="27" cy="92.8" r="6.5" fill="url(#radial-gradient-2)"/>
+    <circle cx="27" cy="92.8" r="4.8" fill="#04b900" opacity="0.75"/>
+    <circle cx="27" cy="92.8" r="4.25" fill="url(#radial-gradient-3)"/>
+    <g filter="url(#filter-3)">
+      <path d="M23.4 91.6 C23.9 89.3 25.4 88.6 27 88.6 C28.6 88.6 29.8 89.4 30.1 90.4 C29 90 27.9 90.5 27.4 91.7 C26.5 93.4 24.9 93.7 23.4 91.6 Z" fill="url(#linear-gradient-4)" opacity="0.66"/>
+    </g>
+  </g>
+  <g id="Layer_2" data-name="Layer 2">
+    <g>
+      <path d="M21.829 23.394 C22.741 19.785 21.862 15.947 21.988 12.225 C22.268 4.101 26.778 2.258 31.403 2.017 C36.709 1.739 42.989 4.882 43.368 12.547 C43.549 16.215 42.9 20.005 43.847 23.554 C46.052 31.831 55.517 37.807 55.654 46.368 C55.78 54.504 52.033 64.093 45.123 68.387 C41.553 70.603 36.711 67.942 32.517 68.227 C27.851 68.546 22.662 72.69 18.637 70.303 C11.332 65.966 9.317 54.848 9.864 46.368 C10.421 37.752 19.716 31.768 21.83 23.394 Z" fill="#878787"/>
+    </g>
+    <ellipse cx="34.823" cy="16.635" rx="3.751" ry="4.85" fill="#fcfcfc" fill-opacity="0.941"/>
+    <ellipse cx="25.938" cy="16.805" rx="2.65" ry="3.949" fill="#fcfcfc" fill-opacity="0.941"/>
+    <ellipse cx="34.356" cy="17.425" rx="1.536" ry="2.539" fill="#232629"/>
+    <ellipse cx="25.951" cy="17.425" rx="1.169" ry="1.891" fill="#232629"/>
+    <path d="M34.327 21.635 C33.867 21.614 33.407 21.618 32.947 21.645 C29.834 21.828 26.497 23.05 24.811 24.531 C22.113 26.902 23.713 29.209 22.551 32.54 C21.389 35.871 18.466 40.23 17.589 44.387 C17.234 46.065 16.785 47.743 16.475 49.429 L24.811 59.615 C26.45 61.615 22.176 60.873 18.202 58.299 C21.022 62.266 26.616 66.196 32.14 65.825 C38.023 65.431 44.968 59.279 47.191 54.249 C45.034 53.884 42.937 50.64 44.665 48.222 C45.264 47.384 46.553 47.31 47.659 47.488 C46.993 44.911 45.667 42.602 45.001 40.664 C43.847 37.281 42.505 36.334 41.28 33.333 C40.052 30.33 41.348 24.776 37.894 22.615 C36.921 22.007 35.678 21.703 34.326 21.635 Z" fill="#f7f7f8"/>
+    <g>
+      <path d="M8.429 53.55 C9.661 52.562 10.238 50.556 11.777 50.198 C12.982 49.92 14.334 50.612 15.288 51.396 C17.467 53.187 17.8 56.495 19.515 58.736 C20.66 60.227 22.599 61.076 23.504 62.723 C24.448 64.445 25.666 66.718 24.781 68.468 C23.585 70.824 20.164 71.555 17.52 71.656 C15.915 71.72 14.52 70.492 12.974 70.062 C10.721 69.434 8.122 69.821 6.114 68.627 C4.525 67.682 2.642 66.244 2.525 64.4 C2.477 63.67 3.542 63.272 3.72 62.564 C4.191 60.701 2.385 58.54 3.241 56.818 C4.152 54.991 6.83 54.826 8.427 53.55 Z" fill="#f7a931"/>
+      <path d="M44.113 50.775 C43.604 51.231 43.174 51.806 42.86 52.375 C41.497 54.848 42.416 58.045 41.653 60.762 C41.141 62.572 39.655 64.078 39.424 65.941 C39.185 67.891 38.894 70.452 40.364 71.751 C42.348 73.497 45.799 72.908 48.29 72.023 C49.806 71.488 50.643 69.832 51.923 68.86 C53.78 67.442 56.339 66.835 57.761 64.984 C58.888 63.516 60.109 61.485 59.534 59.728 C59.305 59.036 58.171 59.058 57.744 58.465 C56.618 56.909 57.49 54.238 56.061 52.957 C54.997 52.008 53.436 52.117 51.927 52.077 C51.198 53.638 48.824 54.702 47.191 54.249 C45.808 53.864 44.432 52.292 44.113 50.775 Z" fill="#f7a931"/>
+      <path d="M29.686 17.572 C31.355 17.483 32.888 18.564 34.395 19.286 C35.85 19.987 38.336 20.197 38.541 21.8 C38.776 23.62 36.213 24.693 34.714 25.748 C33.375 26.692 31.882 27.798 30.246 27.784 C28.593 27.766 27.13 26.582 25.778 25.629 C24.665 24.845 22.91 24.12 22.867 22.756 C22.819 21.298 24.613 20.369 25.778 19.486 C26.932 18.61 28.238 17.648 29.686 17.572 Z" fill="#f7a931"/>
+    </g>
+  </g>
+</svg>

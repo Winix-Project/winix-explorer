@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .cls-1{fill:#5f5f5f;opacity:0.29}
+      .cls-2{fill:url(#linear-gradient-1)}
+      .cls-3{fill:none;stroke:#fafafa;stroke-opacity:0.3;stroke-width:0.55}
+      .cls-4{fill:url(#linear-gradient-2)}
+      .cls-5{fill:url(#linear-gradient-3)}
+      .cls-6{fill:none;stroke:#282828;stroke-opacity:0.42;stroke-width:0.65}
+      .cls-7{fill:url(#radial-gradient-1)}
+      .cls-8{fill:url(#radial-gradient-2)}
+      .cls-9{fill:#04b900;opacity:0.75}
+      .cls-10{fill:url(#radial-gradient-3)}
+      .cls-11{fill:url(#linear-gradient-4);opacity:0.66}
+      .cls-12{fill:url(#linear-gradient-5)}
+      .cls-13{fill:url(#linear-gradient-6)}
+      .cls-14{fill:url(#linear-gradient-7)}
+      .cls-15{fill:url(#linear-gradient-8)}
+      .cls-16{fill:url(#linear-gradient-9)}
+      .cls-17{fill:url(#linear-gradient-10)}
+      .cls-18{fill:url(#linear-gradient-11)}
+      .cls-19{fill:url(#linear-gradient-12)}
+    </style>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-0.75" y="40.536" width="129.5" height="46.5" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.75" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-1" x1="5.2" y1="19.486" x2="5.2" y2="45.286" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d5d7d9"/>
+      <stop offset="0.1" stop-color="#e0e2e4"/>
+      <stop offset="1" stop-color="#e1e3e6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="3.7" y1="44.886" x2="3.7" y2="82.586" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#797979"/>
+      <stop offset="0.18" stop-color="#949494"/>
+      <stop offset="0.86" stop-color="#a4a4a4"/>
+      <stop offset="1" stop-color="#b5b5b5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="7.5" y1="45.086" x2="7.5" y2="78.686" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#303030"/>
+      <stop offset="0.3" stop-color="#3f3f3f"/>
+      <stop offset="0.7" stop-color="#565656"/>
+      <stop offset="1" stop-color="#656565"/>
+    </linearGradient>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="12.1" y="47.186" width="29.8" height="29.8" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="1.8" color-interpolation-filters="linearRGB"/></filter>
+    <radialGradient id="radial-gradient-1" cx="27" cy="62.086" r="7.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff00" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#00ff00" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#00f000" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#00e800" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="27" cy="62.086" r="6.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00ff00" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#00ff00" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#00f000" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#00e800" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="25.895" cy="60.556" r="6.715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d0ffd0"/>
+      <stop offset="0.25" stop-color="#91ff80"/>
+      <stop offset="0.58" stop-color="#0fff05"/>
+      <stop offset="0.88" stop-color="#00e500"/>
+      <stop offset="1" stop-color="#009a00"/>
+    </radialGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="19.45" y="53.936" width="14.6" height="12.376" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.65" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-4" x1="23.4" y1="57.886" x2="26.452" y2="63.595" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.87"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="3.5" y1="85.827" x2="3.5" y2="105.273" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eaeaea" stop-opacity="0.8"/>
+      <stop offset="0.292" stop-color="#fefefe" stop-opacity="0.9"/>
+      <stop offset="0.319" stop-color="#fdfdfd" stop-opacity="0.898"/>
+      <stop offset="0.597" stop-color="#dedede" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#999999"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="3.5" y1="87.447" x2="3.5" y2="103.653" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#ffffff" stop-opacity="0.49"/>
+      <stop offset="0.88" stop-color="#ffffff" stop-opacity="0.49"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="3.5" y1="87.447" x2="3.5" y2="103.653" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#93989d" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#93989d" stop-opacity="0.25"/>
+      <stop offset="0.88" stop-color="#93989d" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#93989d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="3.5" y1="82.586" x2="3.5" y2="108.514" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8cf498"/>
+      <stop offset="0.302" stop-color="#91faa5"/>
+      <stop offset="0.427" stop-color="#7dec96"/>
+      <stop offset="0.573" stop-color="#66dd86"/>
+      <stop offset="0.802" stop-color="#34c272"/>
+      <stop offset="1" stop-color="#11ae5b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="3.5" y1="82.586" x2="3.5" y2="108.514" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4de753"/>
+      <stop offset="0.177" stop-color="#51ea58"/>
+      <stop offset="0.302" stop-color="#51f55c"/>
+      <stop offset="0.573" stop-color="#39bf4b"/>
+      <stop offset="0.802" stop-color="#198c3a"/>
+      <stop offset="1" stop-color="#0d7435"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-10" x1="3.5" y1="82.586" x2="3.5" y2="108.514" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#66eb6e"/>
+      <stop offset="0.177" stop-color="#67ee70"/>
+      <stop offset="0.302" stop-color="#68f776"/>
+      <stop offset="0.365" stop-color="#62ee71"/>
+      <stop offset="0.573" stop-color="#49ca5f"/>
+      <stop offset="0.802" stop-color="#26a350"/>
+      <stop offset="1" stop-color="#098242"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-11" x1="3.5" y1="82.586" x2="3.5" y2="108.514" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4ce652"/>
+      <stop offset="0.177" stop-color="#4dea54"/>
+      <stop offset="0.302" stop-color="#4ef558"/>
+      <stop offset="0.573" stop-color="#36bd48"/>
+      <stop offset="0.802" stop-color="#1c8c3c"/>
+      <stop offset="1" stop-color="#066332"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-12" x1="3.5" y1="82.586" x2="3.5" y2="108.514" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#80f089"/>
+      <stop offset="0.177" stop-color="#81f28c"/>
+      <stop offset="0.302" stop-color="#82f993"/>
+      <stop offset="0.573" stop-color="#5bd778"/>
+      <stop offset="0.802" stop-color="#30ba64"/>
+      <stop offset="1" stop-color="#09a253"/>
+    </linearGradient>
+  </defs>
+  <title>drive-harddisk.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g filter="url(#filter-1)">
+      <path d="M7.3 44.786 L120.7 44.786 C121.708 44.786 122.674 45.186 123.387 45.899 C124.1 46.611 124.5 47.578 124.5 48.586 L124.5 78.986 C124.5 79.994 124.1 80.96 123.387 81.673 C122.674 82.385 121.708 82.786 120.7 82.786 L7.3 82.786 C6.292 82.786 5.326 82.385 4.613 81.673 C3.9 80.96 3.5 79.994 3.5 78.986 L3.5 48.586 C3.5 46.487 5.201 44.786 7.3 44.786 Z" class="cls-1"/>
+    </g>
+    <path d="M5.2 45.286 L28.9 20.786 C29.9 19.919 30.967 19.486 32.1 19.486 L96 19.486 C97.267 19.486 98.367 19.986 99.3 20.986 L123.2 45.286 Z" class="cls-2"/>
+    <path d="M29.7 20.986 C30.567 20.252 31.433 19.886 32.3 19.886 L95.6 19.886 C97 19.886 98 20.252 98.6 20.986" class="cls-3"/>
+    <path d="M7.2 44.886 L120.7 44.886 C122.633 44.886 124.2 46.453 124.2 48.386 L124.2 79.086 C124.2 81.019 122.633 82.586 120.7 82.586 L7.2 82.586 C5.267 82.586 3.7 81.019 3.7 79.086 L3.7 48.386 C3.7 46.453 5.267 44.886 7.2 44.886 Z" class="cls-4"/>
+    <path d="M10.9 45.086 L117.1 45.086 C118.002 45.086 118.867 45.444 119.504 46.082 C120.142 46.719 120.5 47.584 120.5 48.486 L120.5 75.286 C120.5 76.187 120.142 77.052 119.504 77.69 C118.867 78.327 118.002 78.686 117.1 78.686 L10.9 78.686 C9.022 78.686 7.5 77.163 7.5 75.286 L7.5 48.486 C7.5 46.608 9.022 45.086 10.9 45.086 Z" class="cls-5"/>
+    <line x1="10.9" y1="45.386" x2="117.1" y2="45.386" class="cls-6"/>
+    <g filter="url(#filter-2)">
+      <circle cx="27" cy="62.086" r="7.5" class="cls-7"/>
+    </g>
+    <circle cx="27" cy="62.086" r="6.5" class="cls-8"/>
+    <circle cx="27" cy="62.086" r="4.8" class="cls-9"/>
+    <circle cx="27" cy="62.086" r="4.25" class="cls-10"/>
+    <g filter="url(#filter-3)">
+      <path d="M23.4 60.886 C23.9 58.586 25.4 57.886 27 57.886 C28.6 57.886 29.8 58.686 30.1 59.686 C29 59.286 27.9 59.786 27.4 60.986 C26.5 62.686 24.9 62.986 23.4 60.886 Z" class="cls-11"/>
+    </g>
+  </g>
+  <g id="Layer_2" data-name="Layer 2">
+    <path d="M6.741 85.827 L121.259 85.827 C123.285 85.827 124.5 87.339 124.5 89.338 L124.5 101.438 C124.5 103.653 123.285 105.273 121.259 105.273 L6.741 105.273 C4.715 105.273 3.5 103.653 3.5 101.438 L3.5 89.338 C3.5 87.339 4.715 85.827 6.741 85.827 Z" class="cls-12"/>
+    <path d="M4.137 87.447 C3.727 88.025 3.5 88.647 3.5 89.338 L3.5 101.438 C3.5 102.318 3.694 103.08 4.051 103.653 L4.213 103.653 L4.213 87.447 Z" class="cls-13"/>
+    <path d="M123.863 87.447 C124.273 88.025 124.5 88.647 124.5 89.338 L124.5 101.438 C124.5 102.318 124.306 103.08 123.949 103.653 L123.787 103.653 L123.787 87.447 Z" class="cls-14"/>
+    <path d="M19.873 84.206 C19.544 84.743 19.37 85.36 19.37 85.989 L19.37 105.111 C19.37 105.74 19.544 106.357 19.873 106.894 C20.343 106.402 20.516 105.754 20.516 105.111 L20.516 85.989 C20.516 85.346 20.343 84.698 19.873 84.206 Z" class="cls-15"/>
+    <path d="M108.127 84.206 C108.456 84.743 108.63 85.36 108.63 85.989 L108.63 105.111 C108.63 105.74 108.456 106.357 108.127 106.894 C107.657 106.402 107.484 105.754 107.484 105.111 L107.484 85.989 C107.484 85.346 107.657 84.698 108.127 84.206 Z" class="cls-16"/>
+    <path d="M22.774 82.586 L105.226 82.586 C106.409 82.585 107.508 83.199 108.127 84.206 C107.884 84.638 107.754 85.135 107.754 85.989 L107.754 105.111 C107.754 105.965 107.884 106.462 108.127 106.894 C107.508 107.901 106.409 108.515 105.226 108.514 L22.774 108.514 C21.591 108.515 20.492 107.901 19.873 106.894 C20.116 106.462 20.246 105.965 20.246 105.111 L20.246 85.989 C20.246 85.135 20.116 84.638 19.873 84.206 C20.492 83.199 21.591 82.585 22.774 82.586 Z" class="cls-17"/>
+    <path d="M24.567 82.586 L25.107 82.586 L25.107 108.514 L24.567 108.514 Z M102.353 82.586 L102.893 82.586 L102.893 108.514 L102.353 108.514 Z" class="cls-18"/>
+    <path d="M25.107 82.586 L25.647 82.586 L25.647 108.514 L25.107 108.514 Z M102.893 82.586 L103.433 82.586 L103.433 108.514 L102.893 108.514 Z" class="cls-19"/>
+  </g>
+</svg>

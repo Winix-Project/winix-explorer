@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-25 10:58",
+  "timezone": "Africa/Tunis",
+  "scope": "Optional Virtual Machine Manager local file chooser routing",
+  "application": {
+    "name": "virt-manager",
+    "installed_version": "1:5.0.0-5+deb13u1",
+    "chooser": "Installed vmmErrorDialog.browse_local using Gtk.FileChooserNative",
+    "upstream_application_files_modified": false
+  },
+  "integration": {
+    "option": "Include more applications that use standard file dialogs",
+    "user_launcher": "applications/virt-manager.desktop",
+    "prefix": "/usr/bin/env GTK_USE_PORTAL=1 ",
+    "default_for_new_installations": "off",
+    "current_enabled": true,
+    "current_toolkits_enabled": true,
+    "prior_user_launcher_restored_on_disable": true,
+    "later_unrelated_launcher_edits_preserved": true,
+    "current_manager_needs_quit_and_reopen": true
+  },
+  "checks": {
+    "python_results": 37,
+    "chooser_results": 16,
+    "settings_results": 4,
+    "native_results": 18,
+    "failures": 0,
+    "skips": 0,
+    "installed_manager_local_iso_selected": true,
+    "installed_manager_folder_selected": true,
+    "installed_manager_cancelled": true,
+    "real_manager_launcher_started_with_portal_environment": true,
+    "launcher_probe_connection": "test:///default",
+    "launcher_probe_private_bus": true,
+    "current_desktop_wayland_request_reached_winix": true,
+    "wayland_probe_closed_only_its_own_request": true,
+    "existing_user_manager_untouched": true,
+    "system_desktop_entry_unchanged": true,
+    "reconstructed_build_source_matching_files": 973,
+    "public_source_inventory": {
+      "files_checked": 681,
+      "markdown_links_checked": 198,
+      "errors": []
+    },
+    "installed_helper_and_rollback_checksums_verified": true
+  },
+  "installation": {
+    "integration_helper_updated": true,
+    "user_local_only": true,
+    "rollback_receipts_updated": true,
+    "desktop_application_cache_refreshed": true
+  },
+  "limits": [
+    "A previously running manager keeps its old environment. File → Quit and reopen from the application menu once.",
+    "The custom storage-pool/volume browser is unchanged; local Browse Local selection uses Winix.",
+    "Native selection/folder/cancel were tested on private X11; actual desktop Wayland routing and owned-request cancellation were checked separately.",
+    "The complete Debian archive was not rebuilt.",
+    "The actual user manager and real virtual machines were not stopped or reconfigured."
+  ],
+  "commit": null
+}

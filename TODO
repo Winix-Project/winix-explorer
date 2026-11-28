@@ -1,0 +1,35 @@
+Winix Explorer TODO
+
+This PC
+- Add a shortcut visibility manager with a way to restore hidden built-in folders from This PC.
+
+KDE file chooser
+- After verifying the Winix Explorer package on Debian 13 and stabilizing This PC, add navigation from This PC to local drives and folders in KDE's file chooser. Start with selecting local files for upload using the chooser's existing confirmation and file handoff.
+
+0.2.0
+- Ribbon > Contextual tabs (V2): Implement and verify the following deferred tabs, then re-enable their context-driven appearance and add them back to Settings > Configure Toolbars. Keep their names, stable IDs and saved action layouts for future implementation; they remain hidden from the Ribbon and toolbar chooser until ready:
+  - Network
+  - Recycle Bin Tools
+  - Drive Tools
+  - Picture Tools
+  - Music Tools
+  - Video Tools
+  - Compressed Folder Tools
+  - Disc Image Tools
+  - Shortcut Tools
+  - Application Tools
+  - Library Tools
+  - HomeGroup
+- Ribbon > Search Tools: Implement and verify the deferred Windows-style Location, Refine, Options and Close commands (current folder/subfolders/search again, date modified, kind, size, other properties, recent searches, advanced options, save search, open file location and close search). Keep these placeholder commands hidden until supported; the native search controls are the primary Search Ribbon in 0.1.
+- Ribbon > Share > Print: Restore the printing command after defining and verifying supported file types, selection rules and the print dialog. Keep the button absent until this integration is ready.
+- This PC > Format: Research a simple graphical tool for formatting disks and partitions, suitable for opening from the selected drive’s context menu.
+- Sorting > Sort by Size: Use actual byte sizes for both files and folders instead of sorting folders by their immediate item count. For folders, calculate the complete recursive logical size, including hidden contents independently of visibility; do not present depth-limited totals as complete. Start folder-size calculation when size sorting is requested, in the background with cancellation and cache reuse with validity checks. Show a calculating state instead of zero or an item count, distinguish incomplete results when contents cannot be read, and avoid continuously moving rows while calculating before applying the final order. Verify large item counts, slow disks and network locations. Keep item-count sorting a separate, explicitly named criterion if retained.
+- Context Menu > A2 and A5 > Print: Add direct printing for one file and multiple selected files. Prioritize images and show Print only when the printing integration supports the selection.
+- Ribbon > Home > History: Use Kup's versioned backups (bup). Open Kup settings (`systemsettings kcm_kup`) when no backup plan is configured. Once backups exist, open the saved versions of the selected file or folder for browsing and restoration.
+- Context Menu > A1 and A6 > Activities: Investigate how KDE's file-linking plugin discovers the Plasma activity database under the isolated development profile and in the installed package. Verify linking and unlinking with one and several activities, and menu behavior when the plugin, service, or database is unavailable. Decide whether to restore the command in either menu based on those results.
+- Ubuntu/GNOME > Recent: Provide consistent Recent Files and Recent Locations behavior, labels and bundled icons across desktops. Investigate KFilePlacesModel's KDE_FULL_SESSION/protocol checks and the fallback to Modified Today/Modified Yesterday. Choose suitable history sources for files and visited folders outside Plasma; keep usage history distinct from modification-date searches. Diagnose empty timeline results against actual Baloo availability, index contents and scope, and show an understandable unavailable/empty state. Verify in both a live Ubuntu session and an installed system.
+- This PC > System drive identification: Investigate System (C:) appearing without a Linux device name on Ubuntu. Distinguish an unavailable backing device in a live/overlay root from a disabled display option or failed device discovery. Show the actual device name when available, including VirtIO and NVMe names, without inventing one for a temporary root. Confirm the guest's root mount and display settings before treating the live-session explanation as proven.
+- This PC > Optical drives: Support virtual drive letters for optical drives and display their Linux device names independently of letter allocation. Review the current OpticalDrive/OpticalDisc exclusions in DriveLetterDevices::discover()/isDataVolume(), which leave both pieces of display metadata absent. Define stable assignments for the drive across media changes; verify inserted/ejected media and the independent Show Drive Letters / Show Linux Device Names options.
+- This PC > Add Network Location: Make network-location creation available on Ubuntu/GNOME when KNetAttach is absent. Evaluate a Winix-owned wizard using the existing KIO connection support or another compatible provider, including saving the resulting location into This PC. Define clear behavior when no provider is available and verify the chosen integration without requiring a full Plasma desktop installation.
+- This PC > Add Encrypted Drive or Partition: Review the command disappearing when manualEncryptedDevices() has no eligible undisplayed device. Make the availability reason clear, considering a visible disabled command with an explanation. Preserve the distinction between registering an existing encrypted drive/partition, registering a container file and creating new encryption. Verify eligible/ineligible devices and existing VeraCrypt/TrueCrypt registration outside KDE.
+- This PC > Desktop system tools: Add suitable GNOME integrations for disk management (GNOME Disks) and computer Properties (the system About page). Select providers using the current desktop and installed applications, retaining KDE integrations where appropriate; verify Ubuntu/GNOME, KDE, mixed installations and missing-provider behavior. Keep computer/system information separate from file/folder properties. Record supported tool versions, launch routes and any capability differences before implementation is considered complete.

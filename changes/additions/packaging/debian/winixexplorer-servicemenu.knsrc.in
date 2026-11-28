@@ -1,0 +1,8 @@
+[KNewStuff3]
+ProvidersUrl=https://autoconfig.kde.org/ocs/providers.xml
+Categories=WinixExplorer Service Menus
+ContentWarning=Executables
+TargetDir=winixexplorer-servicemenu-download
+Uncompress=never
+InstallationCommand="@winixexplorer_servicemenuinstaller@" install %f
+UninstallCommand="@winixexplorer_servicemenuinstaller@" uninstall %f

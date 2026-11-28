@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="367"
+     height="483"
+     viewBox="0 0 367 483">
+
+  <title>Smartphone Device Icon</title>
+
+  <defs>
+    <!-- Blue screen gradient -->
+    <linearGradient id="screenGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#40E1E5"/>
+      <stop offset="50%" stop-color="#22A7D0"/>
+      <stop offset="100%" stop-color="#076BBC"/>
+    </linearGradient>
+
+    <!-- Device frame gradient -->
+    <linearGradient id="frameGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#555A5F"/>
+      <stop offset="100%" stop-color="#383B3F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left upper button -->
+  <rect x="60.5" y="95"
+        width="4" height="32"
+        rx="1"
+        fill="#51565A"/>
+
+  <!-- Left lower button -->
+  <rect x="60.5" y="133"
+        width="4" height="33"
+        rx="1"
+        fill="#51565A"/>
+
+  <!-- Right side button -->
+  <rect x="312" y="94"
+        width="6" height="57"
+        rx="1"
+        fill="#474B50"/>
+
+  <!-- Main device body -->
+  <rect x="62.5" y="13"
+        width="253" height="461"
+        rx="16"
+        fill="url(#frameGradient)"
+        stroke="#92999D"
+        stroke-width="1"/>
+
+  <!-- Inner frame -->
+  <rect x="67.5" y="18"
+        width="243" height="451"
+        rx="12"
+        fill="#45494D"/>
+
+  <!-- Display -->
+  <rect x="74" y="24"
+        width="230" height="439"
+        rx="8"
+        fill="url(#screenGradient)"
+        stroke="#37616C"
+        stroke-width="1.5"/>
+
+</svg>

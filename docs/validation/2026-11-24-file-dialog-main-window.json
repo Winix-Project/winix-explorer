@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-24 21:25",
+  "timezone": "Africa/Tunis",
+  "scope": "Replace the standalone chooser shell with the existing Explorer main window",
+  "implementation": {
+    "window": "WinixExplorerMainWindow(WindowMode::FileChooser)",
+    "same_main_window_source": true,
+    "same_ribbon_plugin": true,
+    "same_search_implementation": true,
+    "same_preview_and_details_panels": true,
+    "shared_application_ui_initialization": true,
+    "new_selection_controls_only": true,
+    "manager_tab_session_and_main_window_autosave_disabled_in_chooser": true,
+    "file_activation_returns_selection": true
+  },
+  "checks": {
+    "chooser_qttest_results": 16,
+    "settings_qttest_results": 4,
+    "native_x11_qttest_results": 15,
+    "installed_provider_native_x11_qttest_results": 15,
+    "live_wayland_ui_qttest_results": 3,
+    "selected_manager_regression_results": 7,
+    "python_results": 31,
+    "failures": 0,
+    "skips_in_these_checks": 0,
+    "public_source_inventory": {
+      "files_checked": 679,
+      "markdown_links_checked": 195,
+      "errors": []
+    }
+  },
+  "scenarios": [
+    "Compare the real manager and chooser Ribbon tabs and Preview widget class.",
+    "Submit a query through the existing Ribbon search field and return its selected local result.",
+    "Render a text fixture in the real Preview panel using the desktop systemd user session.",
+    "Open/save/folder/cancel from GTK 3 and Qt 6; upload/download/cancel from Brave.",
+    "Activate the installed service on a private bus; verify the existing Ribbon, Preview and Experience modules load.",
+    "Cancel six alternating open/save requests without changing the installed provider process.",
+    "Observe an actual desktop-session disposable browser request handled by the updated provider with those existing modules.",
+    "Existing manager tab, split-view, file selection and session-save regressions."
+  ],
+  "source": {
+    "reconstructed_files": 972,
+    "effective_build_source_match": true,
+    "host_patch_sha256": "41c61d2e77f6c0e72c7a4387e2135d07b4b345d29bb943f49528cb8fc468f4e3",
+    "commit": null
+  },
+  "installation": {
+    "user_local": true,
+    "existing_plugin_artifacts_reused": true,
+    "updated_files": 9,
+    "checksums_verified": true,
+    "rollback_receipts_preserved": true,
+    "original_user_browser_profile_untouched": true,
+    "portal_broker_restarted": false,
+    "previous_provider_stopped_only_when_idle": true,
+    "saved_integration_preferences_preserved": {
+      "enabled": false,
+      "toolkits": false
+    }
+  },
+  "limits": [
+    "The complete Debian package was not rebuilt.",
+    "Live Wayland functional and visual checks used the local desktop; this is not certification of every compositor or display scale.",
+    "Custom/forced internal application pickers remain outside scope; raw remote selections, Qt 5 and Flatpak/Snap-specific grants remain unverified.",
+    "Integration remains opt-in. Saved settings were already disabled before this correction; the running broker still had its prior cached provider selection."
+  ]
+}

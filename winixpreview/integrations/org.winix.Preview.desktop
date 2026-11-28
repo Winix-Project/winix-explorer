@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Winix Preview
+Comment=Preview files in an isolated process
+Exec=winixpreview %f
+Icon=document-preview
+Terminal=false
+Categories=Utility;Viewer;

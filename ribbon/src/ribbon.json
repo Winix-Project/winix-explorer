@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "ribbon",
+        "Name": "Ribbon",
+        "Description": "Explorer-style command ribbon for Winix Explorer",
+        "Version": "0.1.0",
+        "License": "GPL-2.0-or-later"
+    }
+}

@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/winixpreview">
+        <file alias="settings.svg">settings.svg</file>
+    </qresource>
+</RCC>

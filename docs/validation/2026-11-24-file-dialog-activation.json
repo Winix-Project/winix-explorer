@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-24 17:48",
+  "saved_preferences": {
+    "enabled": true,
+    "toolkits": true
+  },
+  "root_cause": "The broker predated the installed provider and had not reloaded the saved backend choice. Browser reopening was insufficient.",
+  "download_prompt": "Not explicitly enabled in the inspected Brave profile; Chromium default is false. Browser preferences unchanged.",
+  "live_broker_reload": {
+    "completed": true,
+    "active_requests_before_reload": 0,
+    "active_sessions_before_reload": 0
+  },
+  "live_open_save": {
+    "requests": 6,
+    "methods": [
+      "OpenFile",
+      "SaveFile"
+    ],
+    "handled_by": "Winix",
+    "same_provider_process_after_each_cancellation": true,
+    "no_files_written": true
+  },
+  "live_browser": {
+    "browser": "Brave",
+    "disposable_profile": true,
+    "existing_desktop_session": true,
+    "unchanged_toolkit_environment": true,
+    "handled_by": "Winix",
+    "fixture_request_closed_when_its_browser_exited": true
+  },
+  "checks": {
+    "python_tests_passed": 31,
+    "chooser_cases_passed": 13,
+    "settings_cases_passed": 4,
+    "native_cases_passed": 15,
+    "registered_ctest": "passed"
+  },
+  "changes": [
+    "Disable provider quit locks/session restoration.",
+    "Require provider residency through six cancellations.",
+    "Show saved-but-session-restart notice after Apply."
+  ],
+  "limits": [
+    "More GTK/Qt launchers need a new desktop session to inherit routing variables.",
+    "Automatic browser downloads do not call FileChooser; enable its save-location prompt if desired."
+  ],
+  "commit": null
+}

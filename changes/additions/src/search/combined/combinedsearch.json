@@ -1,0 +1,21 @@
+{
+    "KDE-KIO-Protocols": {
+        "winixexplorersearch": {
+            "Class": ":local",
+            "Icon": "edit-find",
+            "deleting": true,
+            "determineMimetypeFromExtension": false,
+            "input": "none",
+            "linking": false,
+            "listing": ["Name", "Type", "Size", "Date", "AccessDate", "Access", "Owner", "Group", "Link"],
+            "makedir": false,
+            "maxInstances": 10,
+            "moving": false,
+            "output": "filesystem",
+            "protocol": "winixexplorersearch",
+            "reading": true,
+            "source": false,
+            "writing": false
+        }
+    }
+}

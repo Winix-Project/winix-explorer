@@ -1,0 +1,4 @@
+File=winixexplorer_tilesmodesettings.kcfg
+ClassName=TilesModeSettings
+Singleton=yes
+Mutators=true

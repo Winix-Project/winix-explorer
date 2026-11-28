@@ -1,0 +1,12 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+set -eu
+case "${1:-}" in
+    remove|purge)
+        if command -v apparmor_parser >/dev/null 2>&1 \
+            && [ -r /sys/kernel/security/apparmor/profiles ] \
+            && grep -q '^winix-preview-bwrap ' /sys/kernel/security/apparmor/profiles; then
+            printf 'profile winix-preview-bwrap {}\n' | apparmor_parser --remove
+        fi
+        ;;
+esac

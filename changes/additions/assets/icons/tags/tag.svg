@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="12.557" y1="4.172" x2="16.234" y2="31.648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3ab59e"/>
+      <stop offset="0.25" stop-color="#33b097"/>
+      <stop offset="0.5" stop-color="#16ab8e"/>
+      <stop offset="1" stop-color="#16a68a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="8.221" y1="11.727" x2="22.029" y2="25.479" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#138770"/>
+      <stop offset="1" stop-color="#137a65"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="11.99" y1="0.533" x2="23.901" y2="25.545" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#45c9af"/>
+      <stop offset="0.25" stop-color="#38c2a4"/>
+      <stop offset="0.5" stop-color="#1abf9f"/>
+      <stop offset="1" stop-color="#1abc9c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="12.43" y1="7.119" x2="25.237" y2="19.875" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17a387"/>
+      <stop offset="1" stop-color="#17967d"/>
+    </linearGradient>
+  </defs>
+  <title>tag.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M1.25 4.728 L1.25 15.85 L16.205 30.865 L27.284 19.743 L12.328 4.728 Z M6.789 7.508 C8.319 7.508 9.559 8.753 9.559 10.289 C9.559 11.825 8.319 13.07 6.789 13.07 C5.26 13.07 4.02 11.825 4.02 10.289 C4.02 8.753 5.26 7.508 6.789 7.508 Z" fill="url(#linear-gradient-1)"/>
+    <path d="M14.544 11.727 L8.221 18.075 L9.005 18.861 L15.327 12.513 Z M17.867 15.064 L11.545 21.411 L12.328 22.198 L18.65 15.85 Z M21.191 18.4 L14.868 24.748 L15.652 25.534 L21.974 19.187 Z" fill="url(#linear-gradient-2)"/>
+    <path d="M11.94 1.135 L1.392 4.532 L4.776 15.122 L23.586 24.833 L30.75 10.845 Z M8.36 5.347 C9.889 5.347 11.129 6.592 11.129 8.127 C11.129 9.663 9.889 10.908 8.36 10.908 C6.83 10.908 5.59 9.663 5.59 8.127 C5.59 6.592 6.83 5.347 8.36 5.347 Z" fill="url(#linear-gradient-3)"/>
+    <path d="M8.36 5.347 C7.595 5.347 6.901 5.658 6.4 6.162 C6.149 6.413 5.947 6.713 5.807 7.046 C5.737 7.212 5.684 7.386 5.647 7.567 C5.637 7.612 5.628 7.658 5.621 7.704 C5.615 7.744 5.61 7.785 5.606 7.826 C5.972 7.632 6.376 7.524 6.789 7.508 C8.319 7.508 9.559 8.753 9.559 10.289 C9.533 10.423 9.498 10.555 9.453 10.684 C9.489 10.669 9.525 10.651 9.561 10.634 C9.601 10.615 9.641 10.595 9.68 10.574 C9.758 10.531 9.833 10.484 9.907 10.434 C10.054 10.335 10.193 10.219 10.318 10.093 C10.819 9.59 11.13 8.895 11.13 8.127 C11.13 7.36 10.819 6.665 10.318 6.161 C9.817 5.658 9.125 5.347 8.36 5.347 Z" fill="#15947a" fill-rule="evenodd"/>
+    <path d="M16.181 7.119 L12.092 15.102 L13.077 15.61 L17.166 7.627 Z M20.361 9.277 L16.272 17.26 L17.257 17.768 L21.346 9.785 Z M24.541 11.434 L20.452 19.418 L21.437 19.926 L25.526 11.943 Z" fill="url(#linear-gradient-4)"/>
+  </g>
+</svg>

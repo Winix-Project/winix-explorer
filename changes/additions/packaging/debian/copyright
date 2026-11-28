@@ -1,0 +1,20 @@
+Winix Explorer is founded and developed by JokanderX.
+Copyright (C) 2026 JokanderX, for the Winix Explorer contributions.
+
+Winix Explorer is based on KDE Dolphin and the Debian 13 Dolphin maintenance
+patches. The upstream Dolphin source is at https://invent.kde.org/system/dolphin.
+The source files record the authors and licenses for individual contributions.
+
+The combined application is distributed under the GNU General Public License, version 3
+or (at your option) any later version. The full license text is installed as
+/usr/share/doc/winix-explorer/LICENSE and is also available on Debian at
+/usr/share/common-licenses/GPL-3.
+
+Original Dolphin and other third-party authors retain their copyrights.
+Per-file SPDX notices and the bundled source-notices.txt and component-licenses.md
+record the original licensing options, including GPL-2.0-or-later and LGPL/BSD/MIT
+material. Distribution under GPL version 3 uses compatible existing permissions;
+it does not replace the original notices or claim authorship of third-party work.
+
+Bundled icon artwork uses the terms recorded in icons/ATTRIBUTION.txt.
+The corresponding license texts are in icons/licenses.

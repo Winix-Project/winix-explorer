@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "date": "2026-11-26",
+  "timezone": "Africa/Tunis",
+  "completed_local": "2026-11-26T12:06:09+01:00",
+  "task": {
+    "number": 1,
+    "scope": "Build and test Fedora only",
+    "status": "complete",
+    "task_2_arch": "deferred",
+    "task_3_unified_build": "deferred"
+  },
+  "candidate": {
+    "version": "0.1.0",
+    "target": "Fedora 45 x86_64",
+    "package": "winix-explorer-0.1.0-1.fc45.x86_64.rpm",
+    "source_rpm": "winix-explorer-0.1.0-1.fc45.src.rpm",
+    "sha256": {
+      "winix-explorer-0.1.0-1.fc45.x86_64.rpm": "86e8ddc377c183007e2179534d069bb9d681897efd3caf69abdbcb7e41f61a72",
+      "winix-explorer-0.1.0-1.fc45.src.rpm": "4471d2aef27ea05c6f32def9b903988e481ee2b909a6fd79287be1fb11b67c30"
+    },
+    "verified_development_candidate": true,
+    "official_release": false,
+    "signed": false,
+    "uploaded": false,
+    "installed_on_workstation": false,
+    "commit": null
+  },
+  "bundle": {
+    "directory": "work/packages/fedora45-x86_64",
+    "checksums": "SHA256SUMS",
+    "source_archive": "winix-explorer-0.1.0-fedora-source.tar.xz",
+    "source_manifest": "build-receipt.json",
+    "build_versions": "environment-versions.txt"
+  },
+  "build": {
+    "native_components": 7,
+    "required_suites_passed": 29,
+    "failed": 0,
+    "permitted_case_skips": [
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SortDirectionTest::processPreferences()",
+            "reason": "Run through the separate-process persistence test"
+          }
+        ],
+        "test": "sortdirectiontest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "ViewPropertiesTest::testExtendedAttributeFull()",
+            "reason": "File system supports metadata bigger than file system block size"
+          }
+        ],
+        "test": "viewpropertiestest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "IconSelectionSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "iconselectionsettingstest"
+      },
+      {
+        "cases": 3,
+        "component": "host",
+        "details": [
+          {
+            "case": "ExperienceSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedAltPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedCreationNamingPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "experiencesettingstest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SameFolderPasteSettingTest::savedPreference()",
+            "reason": "Persistence subprocess only"
+          }
+        ],
+        "test": "samefolderpastesettingtest"
+      }
+    ],
+    "python_tool_tests_passed": 87,
+    "elf_files_checked": 21,
+    "archive_paths_checked": 645,
+    "archive_identity_permissions_licenses_private_library_policy": "passed",
+    "rpm_stages": "build/install/check/package all executed; RPM 6 --noprep used after checked source refresh",
+    "source_consistency": {
+      "build_manifest_files": 1701,
+      "compiled_inputs_unchanged": true,
+      "later_documentation": [
+        "docs/development-log.md",
+        "docs/fedora-packaging.md",
+        "winixpreview/docs/development-log.md"
+      ],
+      "host_source": "Fresh reconstructed host used for this build; canonical additions retained",
+      "note": "Completion receipts and guide updates postdate the frozen source archive."
+    }
+  },
+  "environment": {
+    "build_image": "registry.fedoraproject.org/fedora:45",
+    "oci_manifest": "sha256:7b291c298af2446c1d9de3fae5eecfb4eb985b94f65de5752a6e3542a3b1c150",
+    "cloud_image": "Fedora-Cloud-Base-Generic-45-1.4.x86_64.qcow2",
+    "cloud_image_sha256": "50bdc5e70f6a24f540932d15411c1c6ae9fcfa40fb990d876d83c5cc823b2ad0",
+    "cloud_checksum_signature_key": "4F50A6114CD5C6976A7F1179655A4B02F577861E",
+    "guest_kernel": "7.2.11-300.fc45.x86_64",
+    "systemd": "262-3.fc45",
+    "selinux_policy": "45.23-1.fc45",
+    "selinux": "Enforcing",
+    "weston": "15.0.1-3.fc45",
+    "qt": "6.11.2",
+    "kf6_kio": "6.32.0",
+    "imagemagick": "7.1.2.36 Q16 HDRI",
+    "ffmpeg": "9.0.2",
+    "rust": "1.100.0"
+  },
+  "installed": {
+    "clean_runtime_declared_dependencies_only": true,
+    "weak_dependencies": false,
+    "elf_files_checked": 21,
+    "addons_loaded": 5,
+    "ordinary_user": true,
+    "offscreen_startup": "passed",
+    "headless_wayland_startup": "passed",
+    "no_library_path_override_in_startup_checks": true,
+    "preview_integration_tests_passed": 40,
+    "real_systemd_user_manager": true,
+    "chooser": {
+      "unit": {
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0
+      },
+      "settings": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0
+      },
+      "native": {
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    "live_worker_security": {
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "CapEff": "0000000000000000",
+      "limits": {
+        "memory.max": "536870912",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "cpu.max": "100000 100000"
+      },
+      "selinux": "Enforcing"
+    },
+    "lifecycle": {
+      "candidate_sha256": "86e8ddc377c183007e2179534d069bb9d681897efd3caf69abdbcb7e41f61a72",
+      "stock_dolphin_files": 375,
+      "synthetic_config_files": 3,
+      "steps": [
+        {
+          "step": "after_install_and_runtime_tests",
+          "preserved_files": 378,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        },
+        {
+          "step": "after_reinstall",
+          "preserved_files": 378,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        },
+        {
+          "step": "after_remove",
+          "preserved_files": 378,
+          "dolphin_rpm_verify": "passed",
+          "selinux": "Enforcing"
+        }
+      ],
+      "status": "passed",
+      "owned_paths": 645,
+      "remaining_owned_paths": [],
+      "stock_dolphin_retained": true,
+      "workstation_install": false
+    }
+  },
+  "debian_regressions": {
+    "magickwand_compile_link_pixel_probe": "passed: Q16 HDRI=0, red=255 alpha=255",
+    "new_file_template_case_with_rebuilt_library": "passed in separate Debian 13 build/runtime clone",
+    "approved_bundle_checksums": "all eight entries passed; bundle unchanged"
+  },
+  "test_fixture_notes": [
+    "Minimal builder uses all RPM installation languages and the real Arabic kio6.mo catalog.",
+    "Guest Preview font fixture maps the existing Debian-style DejaVu path to the Fedora font.",
+    "Only the deliberately relocated executable negative fixture needs the installed private-library search override; independent installed/live-worker checks use native RPATH.",
+    "Relocated chooser test binaries map original build/source paths and link their sibling helper to the exact installed helper.",
+    "GTK test clients require python3-gobject, gtk3 and gobject-introspection; these are test requirements.",
+    "Earlier fixture failures remain retained separately; final runs have no Preview/chooser skips."
+  ],
+  "not_verified": [
+    "Interactive GNOME or Plasma desktop sessions",
+    "Physical privileged storage operations",
+    "Live SMB/SFTP fixtures",
+    "Browser and Virtual Machine Manager chooser clients",
+    "Other Fedora releases or architectures",
+    "Offline Mock rebuild or Fedora repository acceptance"
+  ],
+  "evidence": {
+    "private_task_logs": "work/qa-fedora-20261126",
+    "matrix": "test-matrix.json",
+    "archive": "archive-check.json",
+    "clean_runtime": "clean-installed.json",
+    "guest_startup": "guest-installed.json",
+    "wayland": "wayland.json",
+    "preview": "preview.json",
+    "sandbox": "sandbox.json",
+    "reinstall": "reinstalled.json",
+    "lifecycle": "lifecycle.json"
+  }
+}

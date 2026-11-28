@@ -1,0 +1,177 @@
+QTabBar#ribbonTabs, QLabel#ribbonGroupCaption, QToolButton[ribbonCommand="true"],
+QWidget#ribbonPage QCheckBox, QLineEdit#ribbonSearchBox,
+QSplitter#ribbonLocationBar QAbstractButton, QSplitter#ribbonLocationBar QLineEdit {
+    font-size: @fontSize@;
+}
+QToolBar#ribbonTabsRow, QToolBar#mainToolBar[ribbonNavigation="true"] {
+    background: @tabs@;
+    border: 0;
+    spacing: 4px;
+}
+QToolBar#mainToolBar[ribbonNavigation="true"] {
+    border-bottom: 1px solid @navigationLine@;
+    spacing: 0;
+    padding: 0 14px 0 6px;
+}
+QToolBar#mainToolBar[ribbonNavigation="true"][ribbonRtl="true"] {
+    padding: 0 6px 0 14px;
+}
+QToolBar#ribbonCommandRow, QWidget#ribbonPage, QWidget#ribbonPageContent {
+    background: @surface@;
+    border: 0;
+}
+QToolBar#ribbonCommandRow {
+    padding: 0;
+}
+QTabBar#ribbonTabs::tab {
+    color: @text@;
+    min-width: 26px;
+    padding: 1px 10px;
+    border-bottom: 2px solid transparent;
+}
+QTabBar#ribbonTabs::tab:selected {
+    border-bottom: 2px solid @accent@;
+}
+QTabBar#ribbonTabs::tab:hover {
+    background: @hover@;
+    color: @hoverText@;
+}
+QFrame[ribbonGroup="true"] {
+    border: 0;
+    border-right: 1px solid @line@;
+}
+QFrame#ribbonGallery {
+    background: @surface@;
+    border: 1px solid @line@;
+}
+QLabel#ribbonGroupCaption {
+    color: @muted@;
+    border: 0;
+}
+QToolButton[ribbonCommand="true"], QToolBar#ribbonTabsRow QToolButton,
+QToolBar#mainToolBar[ribbonNavigation="true"] QToolButton {
+    color: @text@;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    padding: 1px 3px;
+}
+QToolButton[ribbonCommand="true"] {
+    padding: 0 3px;
+}
+QToolButton[ribbonCommand="true"]:hover,
+QToolBar#ribbonTabsRow QToolButton:hover, QToolBar#mainToolBar[ribbonNavigation="true"] QToolButton:hover {
+    background: @hover@;
+    color: @hoverText@;
+}
+QToolButton[ribbonCommand="true"]:checked, QToolButton[ribbonCommand="true"]:pressed {
+    background: @selected@;
+    color: @hoverText@;
+}
+QToolButton[ribbonCommand="true"]:disabled, QCheckBox:disabled {
+    color: @disabled@;
+}
+QToolButton[ribbonLarge="true"] {
+    padding: 1px 4px;
+    min-width: 32px;
+}
+QToolButton[ribbonGallery="true"] {
+    text-align: left;
+}
+QToolButton[ribbonLayoutButton="true"] {
+    padding: 2px 4px;
+}
+QToolButton[ribbonCommand="true"]::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+    image: url(:/winixexplorer/ribbon/icons/@icons@/down.svg);
+    width: 9px;
+    height: 9px;
+    right: 3px;
+}
+QToolButton[ribbonLarge="false"][hasMenu="true"] {
+    padding-right: 13px;
+}
+QToolButton[ribbonLarge="true"][hasMenu="true"] {
+    padding: 0 11px 0 3px;
+}
+QToolButton[ribbonLarge="true"]::menu-indicator {
+    subcontrol-origin: content;
+    subcontrol-position: bottom right;
+    width: 7px;
+    height: 7px;
+    right: -8px;
+    bottom: 4px;
+}
+QToolButton[ribbonCommand="true"]:focus, QWidget#ribbonPage QCheckBox:focus {
+    border: 1px dashed @muted@;
+}
+QCheckBox {
+    color: @text@;
+    border: 1px solid transparent;
+    spacing: 4px;
+    padding: 0 2px;
+}
+QCheckBox::indicator {
+    width: 11px;
+    height: 11px;
+    border: 1px solid @fieldline@;
+    border-radius: 3px;
+}
+QCheckBox::indicator:checked {
+    background: @accent@;
+    image: url(:/winixexplorer/ribbon/icons/@icons@/check.svg);
+}
+QLineEdit#ribbonSearchBox, QSplitter#ribbonLocationBar,
+QToolBar#mainToolBar QToolButton[ribbonLocationControl="true"] {
+    color: @text@;
+    background: @field@;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+QSplitter#ribbonLocationBar KComboBox, QSplitter#ribbonLocationBar QLineEdit {
+    background: transparent;
+    border: 0;
+}
+QSplitter#ribbonLocationBar KComboBox {
+    padding-bottom: 3px;
+}
+QSplitter#ribbonLocationBar KComboBox#thisPcLocationEditor {
+    /* Match the vertical position of the combo box nested inside the file navigator. */
+    padding: 2px 0 1px;
+}
+QSplitter#ribbonLocationBar KComboBox::drop-down {
+    border: 0;
+    width: 0;
+}
+QSplitter#ribbonLocationBar KComboBox::down-arrow {
+    image: none;
+}
+QLineEdit#ribbonSearchBox {
+    padding: 4px 18px 4px 8px;
+    min-height: 26px;
+}
+QToolBar[ribbonNavigation="true"][ribbonRtl="true"] QLineEdit#ribbonSearchBox {
+    padding: 4px 8px 4px 18px;
+}
+QToolBar#mainToolBar QToolButton[ribbonNavIcon="true"] {
+    padding: 0;
+}
+QToolBar#mainToolBar QToolButton[ribbonLocationControl="true"]:hover {
+    background: @hover@;
+    color: @hoverText@;
+}
+QSplitter#ribbonLocationBar[ribbonJoinRight="true"], QToolBar#mainToolBar QToolButton[ribbonJoinRight="true"] {
+    border-right: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+QSplitter#ribbonLocationBar[ribbonJoinLeft="true"], QToolBar#mainToolBar QToolButton[ribbonJoinLeft="true"] {
+    border-left: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+QToolBar#ribbonTabsRow QToolButton::menu-indicator, QToolButton[ribbonNavIcon="true"]::menu-indicator {
+    image: none;
+    width: 0;
+}

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Drawn in VectorCraft using https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/user-trash-full.svg
+     as a visual reference. Source artwork licensed under GPL version 3. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="33" y1="25" x2="223" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6dee4" stop-opacity="0.75"/>
+      <stop offset="0.055" stop-color="#c9d1d7" stop-opacity="0.66"/>
+      <stop offset="0.115" stop-color="#b7c0c7" stop-opacity="0.58"/>
+      <stop offset="0.155" stop-color="#c9d1d7" stop-opacity="0.502"/>
+      <stop offset="0.845" stop-color="#c9d1d7" stop-opacity="0.502"/>
+      <stop offset="0.885" stop-color="#b7c0c7" stop-opacity="0.58"/>
+      <stop offset="0.945" stop-color="#c9d1d7" stop-opacity="0.66"/>
+      <stop offset="1" stop-color="#d6dee4" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="128" y1="15" x2="128" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c2cc" stop-opacity="0.78"/>
+      <stop offset="0.52" stop-color="#edf3f7" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="70" y1="40" x2="133" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3f5f6" stop-opacity="0.815"/>
+      <stop offset="0.46" stop-color="#e6e9ed" stop-opacity="0.67"/>
+      <stop offset="0.92" stop-color="#dfe4e7" stop-opacity="0.624"/>
+      <stop offset="1" stop-color="#dfe4e7" stop-opacity="0.624"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="33.3" y1="39.7" x2="62.5" y2="35.9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c1c9ce" stop-opacity="0.47"/>
+      <stop offset="0.14" stop-color="#edf1f4" stop-opacity="0.4"/>
+      <stop offset="0.3" stop-color="#ffffff" stop-opacity="0.41"/>
+      <stop offset="0.52" stop-color="#f9fafb" stop-opacity="0.24"/>
+      <stop offset="0.69" stop-color="#c5ccd2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c5ccd2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="222.7" y1="39.7" x2="193.5" y2="35.9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#afb9c0" stop-opacity="0.36"/>
+      <stop offset="0.25" stop-color="#dfe4e7" stop-opacity="0.32"/>
+      <stop offset="0.47" stop-color="#d1d8dd" stop-opacity="0.27"/>
+      <stop offset="0.69" stop-color="#bfc7cd" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#dfe4e7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="128" y1="208" x2="128" y2="226.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a7adb3"/>
+      <stop offset="1" stop-color="#b8bec5"/>
+    </linearGradient>
+  </defs>
+  <title>RecycleBin-full</title>
+  <g id="wastebasket" data-name="Wastebasket">
+    <g id="back-rim" data-name="Back rim">
+      <path d="M33 39.6 L53.7 17.1 C54.633 16.1 55.8 15.6 57.2 15.6 L198.8 15.6 C200.2 15.6 201.367 16.1 202.3 17.1 L223 39.6 Z" fill="url(#linear-gradient-1)"/>
+      <path d="M33 39.2 L53.7 17.1 C54.567 16.1 55.667 15.6 57 15.6 L199 15.6 C200.333 15.6 201.433 16.1 202.3 17.1 L223 39.2 L221.5 39.2 L201.3 17.9 C200.633 17.167 199.867 16.8 199 16.8 L57 16.8 C56.133 16.8 55.367 17.167 54.7 17.9 L34.5 39.2 Z" fill="url(#linear-gradient-2)"/>
+    </g>
+    <g id="glass-and-base-bevel" data-name="Glass and base bevel">
+      <polygon points="33.3,39.4 222.7,39.4 198.5,226.4 57.5,226.4" fill="url(#linear-gradient-3)"/>
+      <polygon points="33.3,39.7 65,39.7 89.5,224 57.5,226.4" fill="url(#linear-gradient-4)"/>
+      <polygon points="191,39.7 222.7,39.7 198.5,226.4 166.5,224" fill="url(#linear-gradient-5)"/>
+      <polygon points="57.5,226.4 73.6,208 182.4,208 198.5,226.4" fill="url(#linear-gradient-6)"/>
+    </g>
+    <g id="crumpled-paper" data-name="Crumpled paper">
+      <path d="M49 9 C59 11.667 70.167 13 82.5 13 L91 24 L103.9 5.7 C108.633 7.233 116 13.333 126 24 L137 16 C135 12 137.667 10 145 10 C156.333 14 165 13.9 171 9.7 L175 33 L192 18 L194.8 10 C198.933 11.333 202 19.667 204 35 L207 46 L204 60 L195 89 C198.333 93.667 202 97.333 206 100 C204 108 200 117.333 194 128 C196 137.333 199.333 144.333 204 149 L189 159 C187.667 165.667 189.333 171 194 175 L200 182 C195.333 190 190 199 184 209 C183.333 214.333 180.667 216.333 176 215 C175.333 217.667 166.333 221.333 149 226 L119 226 L108 217 C102 222.333 90.667 225.333 74 226 L62 222 L61 203 L56 194 L62 188 L60 161 L63 132 L56 118 L57 88 L51 90 L55 75 L63 65 L44 52 L43 48 L51 41 L50 27 Z" fill="#e8edef"/>
+      <path d="M49 9 C59 11.667 70.167 13 82.5 13 C78.167 18.333 74.667 26.333 72 37 L67 42 L55 38 L50 27 Z" fill="#dce3e7"/>
+      <polygon points="57,26 69,39 62,48 48,52 43,48 50,41" fill="#abbac2"/>
+      <path d="M82.5 13 L91 24 L99 17 L95 32 L99 39 L89 43 L71 36 C74.333 24.667 78.167 17 82.5 13 Z" fill="#ffffff"/>
+      <polygon points="71,36 90,35 99,39 86,47 71,55 64,47" fill="#ece9e6"/>
+      <path d="M104 5.7 C111.333 9.9 119.667 17 129 27 L123 33 L104 38 L96 32 Z" fill="#cdcccb"/>
+      <polygon points="97,31 111,29 126,28 123,34 106,38 103,42" fill="#bfc9ca"/>
+      <polygon points="123,34 136,16 147,23 139,34" fill="#faf9f8"/>
+      <path d="M137 10.4 C142.333 8.8 149.333 9.933 158 13.8 C162.667 13.533 167 12.167 171 9.7 L167 20 L150 23 Z" fill="#d9e2e7"/>
+      <polygon points="149,22 171,9.7 175,33 183,31 184,47 156,45 137,34" fill="#c6c9c9"/>
+      <polygon points="148,22 168,38 153,46 139,33" fill="#bfcacb"/>
+      <polygon points="175,33 192,18 194.8,10 193,39 180,40" fill="#eceae8"/>
+      <path d="M194.8 10 C198.933 11.333 202 19.667 204 35 L207 43 L192 46 L192 33 Z" fill="#ffffff"/>
+      <polygon points="43,48 65,39 71,49 82,48 65,64 51,56" fill="#eef1f2"/>
+      <path d="M90 38 C95.333 38 99.667 40.667 103 46 L93 49 L84 48 Z" fill="#f5f6f6"/>
+      <polygon points="100,37 106,35 125,37 133,52 112,46 107,40 112,48 102,46" fill="#f8f9fa"/>
+      <path d="M138 34 C143.333 37.333 147.667 42.333 151 49 L184 57 L174 70 L158 76 L145 69 L137 56 Z" fill="#e0e5e5"/>
+      <path d="M176 57 L204 43 C205.333 57.667 202 70.333 194 81 L187 93 L186 69 Z" fill="#e1e4e5"/>
+      <path d="M64 68 L79 60 L84 68 L68 73 L96 81 L93 89 L81 95 L76 85 L61 85 L51 90 C53.667 80.667 58 73.333 64 68 Z" fill="#fdfdfd"/>
+      <polygon points="85,52 103,59 124,60 114,71 104,66 97,61 98,71" fill="#fcfcfb"/>
+      <path d="M126 60 C136 66 146.667 68.667 158 68 L161 78 L149 83 L126 77 Z" fill="#e1e3e3"/>
+      <path d="M166 78 C173.333 77.333 179.667 70.667 185 58 L187 82 L195 91 L183 84 L173 90 Z" fill="#f8fafb"/>
+      <path d="M57 88 C63 89.333 68.333 97 73 111 L74 120 L56 118 Z" fill="#fbfcfb"/>
+      <polygon points="80,96 89,95 96,103 88,109 84,102 85,110 81,106" fill="#f9fbfb"/>
+      <polygon points="96,111 117,109 123,121 137,124 150,122 144,135 127,137 113,127" fill="#eef2f3"/>
+      <polygon points="184,90 206,100 194,128 189,139 186,114" fill="#d5ddde"/>
+      <polygon points="63,130 76,143 75,160 61,160" fill="#fcfcfc"/>
+      <polygon points="104,142 120,132 112,143 122,148 115,155 99,152" fill="#fcfcfb"/>
+      <polygon points="123,134 139,147 126,160 117,176 116,157" fill="#e3e8e9"/>
+      <polygon points="144,134 151,123 168,122 157,132 149,134 153,139" fill="#f9fbfc"/>
+      <polygon points="188,142 204,149 190,155 176,157" fill="#d6dfdf"/>
+      <polygon points="58,194 77,193 94,188 86,210 72,209 62,202" fill="#fafbf9"/>
+      <polygon points="62,202 76,209 91,215 70,226 62,222" fill="#bfc6c7"/>
+      <polygon points="91,215 103,211 110,217 99,223 73,225" fill="#e0e4e4"/>
+      <polygon points="97,183 117,178 120,217 109,205" fill="#d0d8db"/>
+      <polygon points="120,178 130,200 120,217" fill="#fcfcfb"/>
+      <polygon points="120,220 129,195 144,192 142,224 128,226 116,225" fill="#d4dcdb"/>
+      <polygon points="145,181 159,187 168,178 180,177 172,202 149,225 143,225" fill="#e8eded"/>
+      <polygon points="146,222 163,196 171,205 176,217 154,224" fill="#cdd7d8"/>
+      <polygon points="180,170 200,182 184,209 183,217 180,216" fill="#d4dcdc"/>
+      <polygon points="167,176 176,165 175,181 169,188 162,185" fill="#f6f8f9"/>
+    </g>
+    <g id="front-rim-and-base" data-name="Front rim and base">
+      <polygon points="33.6,39 222.4,39 222.1,40.3 33.9,40.3" fill="#ffffff"/>
+      <path d="M57.5 226.2 L198.5 226.2 L198.5 237.9 C198.5 239.033 197.933 239.6 196.8 239.6 L59.2 239.6 C58.067 239.6 57.5 239.033 57.5 237.9 Z" fill="#9ca2a6"/>
+    </g>
+    <g id="recycling-arrows" data-name="Recycling arrows">
+      <path d="M95.5 100.2 L103.7 84 C105.633 79.8 108.767 77.7 113.1 77.7 L126 77.7 L131.1 91.3 L118.2 111.6 Z" fill="#0068ba"/>
+      <path d="M120.5 77.7 L147 77.7 C151.333 77.7 154.533 79.9 156.6 84.3 L161.2 96.3 L170.1 92.2 L159.5 123.5 L127.8 113.1 L137.1 108.7 Z" fill="#0091e6"/>
+      <path d="M88.8 153.1 L115 153.1 L115 179.3 L94.2 179.3 C90.667 179.3 88.033 177.467 86.3 173.8 L82.4 166.8 Z" fill="#0068ba"/>
+      <path d="M70.6 124.7 L102.2 114.1 L112.8 145.7 L103.5 141.1 L87.3 174.9 L74.6 149.9 C72.867 146.433 72.933 143 74.8 139.6 L80.7 129.7 Z" fill="#0091e6"/>
+      <path d="M151.1 137.4 L175.3 126.2 L182.3 140.2 C184.033 143.933 183.967 147.6 182.1 151.2 L179.6 156.6 L160 156.6 Z" fill="#0068ba"/>
+      <path d="M147.8 143.6 L147.8 153.3 L181 153.3 L170.8 173.2 C168.8 177.267 165.733 179.3 161.6 179.3 L147.8 179.3 L147.8 189.3 L124.9 166.4 Z" fill="#0091e6"/>
+    </g>
+  </g>
+</svg>

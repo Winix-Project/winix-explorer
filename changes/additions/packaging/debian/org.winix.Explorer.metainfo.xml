@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.winix.Explorer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Winix Explorer</name>
+  <developer id="org.winix">
+    <name>JokanderX</name>
+  </developer>
+  <pkgname>winix-explorer</pkgname>
+  <url type="help">https://docs.kde.org/stable_kf6/en/dolphin/dolphin/index.html</url>
+  <summary>Dolphin-based file manager with an Explorer-inspired interface and enhanced previews</summary>
+  <summary xml:lang="ar">مدير ملفات مبني على Dolphin بواجهة مستوحاة من Explorer ومعاينة محسّنة</summary>
+  <description>
+    <p>Winix Explorer is a file manager for Linux built on KDE Dolphin, with substantial UI and UX enhancements over the official Dolphin application and a Windows Explorer-inspired interface. Browse and organize local and network files using familiar navigation, tabs, split views, a command Ribbon and classic context menus.</p>
+    <p>Integrated Winix Preview brings enhanced previews for documents, images, source code and media. A dedicated This PC page brings folders, drives and network locations together, while flexible appearance and layout settings let you shape your workspace.</p>
+  </description>
+  <launchable type="desktop-id">org.winix.Explorer.desktop</launchable>
+  <releases>
+    <release version="0.1.0" date="2026-11-28" type="development">
+      <description>
+        <p>First public 0.1.0 Beta release.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+  <url type="homepage">https://github.com/Winix-Project</url>
+  <url type="vcs-browser">https://github.com/Winix-Project/winix-explorer</url>
+  <url type="bugtracker">https://github.com/Winix-Project/winix-explorer/issues</url>
+  <update_contact>abrt2551@gmail.com</update_contact>
+</component>

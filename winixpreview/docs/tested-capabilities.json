@@ -1,0 +1,3734 @@
+{
+  "additionalImageFormats": [
+    "3FR",
+    "3G2",
+    "3GP",
+    "AAI",
+    "AI",
+    "APNG",
+    "ART",
+    "ARW",
+    "ASHLAR",
+    "AVCI",
+    "AVI",
+    "AVIF",
+    "AVS",
+    "BAYER",
+    "BAYERA",
+    "BGR",
+    "BGRA",
+    "BGRO",
+    "BIE",
+    "BMP",
+    "BMP2",
+    "BMP3",
+    "BRF",
+    "CAL",
+    "CALS",
+    "CANVAS",
+    "CAPTION",
+    "CIN",
+    "CIP",
+    "CLIP",
+    "CMYK",
+    "CMYKA",
+    "CR2",
+    "CR3",
+    "CRW",
+    "CUBE",
+    "CUR",
+    "CUT",
+    "DATA",
+    "DCM",
+    "DCR",
+    "DCRAW",
+    "DCX",
+    "DDS",
+    "DFONT",
+    "DJVU",
+    "DNG",
+    "DOT",
+    "DPX",
+    "DXT1",
+    "DXT5",
+    "EPDF",
+    "EPI",
+    "EPS",
+    "EPS2",
+    "EPS3",
+    "EPSF",
+    "EPSI",
+    "EPT",
+    "EPT2",
+    "EPT3",
+    "ERF",
+    "EXR",
+    "FARBFELD",
+    "FAX",
+    "FF",
+    "FFF",
+    "FILE",
+    "FITS",
+    "FL32",
+    "FLV",
+    "FRACTAL",
+    "FTP",
+    "FTS",
+    "FTXT",
+    "G3",
+    "G4",
+    "GIF",
+    "GIF87",
+    "GRADIENT",
+    "GRAY",
+    "GRAYA",
+    "GROUP4",
+    "GV",
+    "HALD",
+    "HDR",
+    "HEIC",
+    "HEIF",
+    "HISTOGRAM",
+    "HRZ",
+    "HTM",
+    "HTML",
+    "HTTP",
+    "HTTPS",
+    "ICB",
+    "ICO",
+    "ICON",
+    "IIQ",
+    "INFO",
+    "INLINE",
+    "IPL",
+    "ISOBRL",
+    "ISOBRL6",
+    "J2C",
+    "J2K",
+    "JBG",
+    "JBIG",
+    "JNG",
+    "JNX",
+    "JP2",
+    "JPC",
+    "JPE",
+    "JPEG",
+    "JPG",
+    "JPM",
+    "JPS",
+    "JPT",
+    "JSON",
+    "K25",
+    "KDC",
+    "KERNEL",
+    "LABEL",
+    "M2V",
+    "M4V",
+    "MAC",
+    "MAP",
+    "MASK",
+    "MAT",
+    "MATTE",
+    "MDC",
+    "MEF",
+    "MIFF",
+    "MKV",
+    "MNG",
+    "MONO",
+    "MOS",
+    "MOV",
+    "MP4",
+    "MPC",
+    "MPEG",
+    "MPG",
+    "MPO",
+    "MRW",
+    "MSL",
+    "MSVG",
+    "MTV",
+    "MVG",
+    "NEF",
+    "NRW",
+    "NULL",
+    "ORA",
+    "ORF",
+    "OTB",
+    "OTF",
+    "PAL",
+    "PALM",
+    "PAM",
+    "PANGO",
+    "PATTERN",
+    "PBM",
+    "PCD",
+    "PCDS",
+    "PCL",
+    "PCT",
+    "PCX",
+    "PDB",
+    "PDF",
+    "PDFA",
+    "PEF",
+    "PES",
+    "PFA",
+    "PFB",
+    "PFM",
+    "PGM",
+    "PGX",
+    "PHM",
+    "PICON",
+    "PICT",
+    "PIX",
+    "PJPEG",
+    "PLASMA",
+    "PNG",
+    "PNG00",
+    "PNG24",
+    "PNG32",
+    "PNG48",
+    "PNG64",
+    "PNG8",
+    "PNM",
+    "POCKETMOD",
+    "PPM",
+    "PS",
+    "PS2",
+    "PS3",
+    "PSB",
+    "PSD",
+    "PTIF",
+    "PWP",
+    "QOI",
+    "RADIAL-GRADIENT",
+    "RAF",
+    "RAS",
+    "RAW",
+    "RGB",
+    "RGB565",
+    "RGBA",
+    "RGBO",
+    "RGF",
+    "RLA",
+    "RLE",
+    "RMF",
+    "RW2",
+    "RWL",
+    "SCR",
+    "SCT",
+    "SFW",
+    "SGI",
+    "SHTML",
+    "SIX",
+    "SIXEL",
+    "SPARSE-COLOR",
+    "SR2",
+    "SRF",
+    "SRW",
+    "STEGANO",
+    "STI",
+    "STRIMG",
+    "SUN",
+    "SVG",
+    "SVGZ",
+    "TEXT",
+    "TGA",
+    "THUMBNAIL",
+    "TIFF",
+    "TIFF64",
+    "TILE",
+    "TIM",
+    "TM2",
+    "TTC",
+    "TTF",
+    "TXT",
+    "UBRL",
+    "UBRL6",
+    "UIL",
+    "UYVY",
+    "VDA",
+    "VICAR",
+    "VID",
+    "VIFF",
+    "VIPS",
+    "VST",
+    "WBMP",
+    "WEBM",
+    "WEBP",
+    "WMF",
+    "WMV",
+    "WMZ",
+    "WPG",
+    "X",
+    "X3F",
+    "XBM",
+    "XC",
+    "XCF",
+    "XPM",
+    "XPS",
+    "XV",
+    "XWD",
+    "YAML",
+    "YCBCR",
+    "YCBCRA",
+    "YUV"
+  ],
+  "backends": [
+    {
+      "id": "pdf",
+      "mimeTypes": [
+        "application/pdf"
+      ]
+    },
+    {
+      "id": "markdown",
+      "mimeTypes": [
+        "text/markdown"
+      ]
+    },
+    {
+      "id": "image",
+      "mimeTypes": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "font",
+      "mimeTypes": [
+        "font/*",
+        "application/x-font-*"
+      ]
+    },
+    {
+      "id": "epub",
+      "mimeTypes": [
+        "application/epub+zip"
+      ]
+    },
+    {
+      "id": "comic",
+      "mimeTypes": [
+        "application/vnd.comicbook+zip",
+        "application/vnd.comicbook-rar"
+      ]
+    },
+    {
+      "id": "archive",
+      "mimeTypes": [
+        "application/zip",
+        "application/x-tar",
+        "application/x-7z-compressed",
+        "application/vnd.rar",
+        "application/x-compressed-tar"
+      ]
+    },
+    {
+      "id": "imagemagick",
+      "mimeTypes": [
+        "image/*"
+      ]
+    },
+    {
+      "id": "media",
+      "mimeTypes": [
+        "audio/*",
+        "video/*"
+      ]
+    },
+    {
+      "id": "text",
+      "mimeTypes": [
+        "text/*",
+        "application/json",
+        "application/xml",
+        "content-detected text"
+      ]
+    },
+    {
+      "id": "hex",
+      "mimeTypes": [
+        "application/octet-stream"
+      ]
+    }
+  ],
+  "capabilityStatus": "Declared by the installed libraries. Per-file decoding can still fail.",
+  "externalDecoders": false,
+  "imageFormatKeys": [
+    "3fr",
+    "ani",
+    "arw",
+    "avif",
+    "avifs",
+    "bmp",
+    "bw",
+    "cr2",
+    "cr3",
+    "crw",
+    "cur",
+    "dcr",
+    "dds",
+    "dng",
+    "eps",
+    "epsf",
+    "epsi",
+    "erf",
+    "exr",
+    "fff",
+    "gif",
+    "hdr",
+    "heic",
+    "heif",
+    "hej2",
+    "icns",
+    "ico",
+    "iiq",
+    "im1",
+    "im24",
+    "im32",
+    "im8",
+    "j2k",
+    "jfif",
+    "jp2",
+    "jpeg",
+    "jpf",
+    "jpg",
+    "jxl",
+    "k25",
+    "kdc",
+    "kra",
+    "mdc",
+    "mef",
+    "mng",
+    "mos",
+    "mrw",
+    "nef",
+    "nrw",
+    "ora",
+    "orf",
+    "pbm",
+    "pcx",
+    "pdd",
+    "pef",
+    "pfm",
+    "pgm",
+    "phm",
+    "pic",
+    "png",
+    "ppm",
+    "psb",
+    "psd",
+    "psdt",
+    "pxr",
+    "qoi",
+    "raf",
+    "ras",
+    "raw",
+    "rgb",
+    "rgba",
+    "rw2",
+    "rwl",
+    "sct",
+    "sgi",
+    "sr2",
+    "srf",
+    "srw",
+    "sti",
+    "sun",
+    "svg",
+    "svgz",
+    "tga",
+    "tif",
+    "tiff",
+    "wbmp",
+    "webp",
+    "x3f",
+    "xbm",
+    "xcf",
+    "xpm"
+  ],
+  "inputLimitBytes": 1073741824,
+  "mediaDemuxers": [
+    "aa",
+    "aac",
+    "aax",
+    "ac3",
+    "ac4",
+    "ace",
+    "acm",
+    "act",
+    "adf",
+    "adp",
+    "ads",
+    "adx",
+    "aea",
+    "afc",
+    "aiff",
+    "aix",
+    "alp",
+    "amr",
+    "amrnb",
+    "amrwb",
+    "anm",
+    "apac",
+    "apc",
+    "ape",
+    "apm",
+    "apng",
+    "aptx",
+    "aptx_hd",
+    "aqtitle",
+    "argo_asf",
+    "argo_brp",
+    "argo_cvg",
+    "asf",
+    "asf_o",
+    "ass",
+    "ast",
+    "au",
+    "av1",
+    "avi",
+    "avr",
+    "avs",
+    "avs2",
+    "avs3",
+    "bethsoftvid",
+    "bfi",
+    "bin",
+    "bink",
+    "binka",
+    "bit",
+    "bitpacked",
+    "bmv",
+    "bfstm",
+    "brstm",
+    "boa",
+    "bonk",
+    "c93",
+    "caf",
+    "cavsvideo",
+    "cdg",
+    "cdxl",
+    "cine",
+    "codec2",
+    "codec2raw",
+    "concat",
+    "dash",
+    "data",
+    "daud",
+    "dcstr",
+    "derf",
+    "dfa",
+    "dfpwm",
+    "dhav",
+    "dirac",
+    "dnxhd",
+    "dsf",
+    "dsicin",
+    "dss",
+    "dts",
+    "dtshd",
+    "dv",
+    "dvbsub",
+    "dvbtxt",
+    "dvdvideo",
+    "dxa",
+    "ea",
+    "ea_cdata",
+    "eac3",
+    "epaf",
+    "evc",
+    "ffmetadata",
+    "filmstrip",
+    "fits",
+    "flac",
+    "flic",
+    "flv",
+    "live_flv",
+    "4xm",
+    "frm",
+    "fsb",
+    "fwse",
+    "g722",
+    "g723_1",
+    "g726",
+    "g726le",
+    "g729",
+    "gdv",
+    "genh",
+    "gif",
+    "gsm",
+    "gxf",
+    "h261",
+    "h263",
+    "h264",
+    "hca",
+    "hcom",
+    "hevc",
+    "hls",
+    "hnm",
+    "iamf",
+    "ico",
+    "idcin",
+    "idf",
+    "iff",
+    "ifv",
+    "ilbc",
+    "image2",
+    "image2pipe",
+    "alias_pix",
+    "brender_pix",
+    "imf",
+    "ingenient",
+    "ipmovie",
+    "ipu",
+    "ircam",
+    "iss",
+    "iv8",
+    "ivf",
+    "ivr",
+    "jacosub",
+    "jv",
+    "jpegxl_anim",
+    "kux",
+    "kvag",
+    "laf",
+    "lc3",
+    "lmlm4",
+    "loas",
+    "luodat",
+    "lrc",
+    "lvf",
+    "lxf",
+    "m4v",
+    "mca",
+    "mcc",
+    "matroska,webm",
+    "mgsts",
+    "microdvd",
+    "mjpeg",
+    "mjpeg_2000",
+    "mlp",
+    "mlv",
+    "mm",
+    "mmf",
+    "mods",
+    "moflex",
+    "mov,mp4,m4a,3gp,3g2,mj2",
+    "mp3",
+    "mpc",
+    "mpc8",
+    "mpeg",
+    "mpegts",
+    "mpegtsraw",
+    "mpegvideo",
+    "mpjpeg",
+    "mpl2",
+    "mpsub",
+    "msf",
+    "msnwctcp",
+    "msp",
+    "mtaf",
+    "mtv",
+    "musx",
+    "mv",
+    "mvi",
+    "mxf",
+    "mxg",
+    "nc",
+    "nistsphere",
+    "nsp",
+    "nsv",
+    "nut",
+    "nuv",
+    "obu",
+    "ogg",
+    "oma",
+    "osq",
+    "paf",
+    "alaw",
+    "mulaw",
+    "vidc",
+    "f64be",
+    "f64le",
+    "f32be",
+    "f32le",
+    "s32be",
+    "s32le",
+    "s24be",
+    "s24le",
+    "s16be",
+    "s16le",
+    "s8",
+    "u32be",
+    "u32le",
+    "u24be",
+    "u24le",
+    "u16be",
+    "u16le",
+    "u8",
+    "pdv",
+    "pjs",
+    "pmp",
+    "pp_bnk",
+    "pva",
+    "pvf",
+    "qcp",
+    "qoa",
+    "r3d",
+    "rawvideo",
+    "rcwt",
+    "realtext",
+    "redspark",
+    "rka",
+    "rl2",
+    "rm",
+    "roq",
+    "rpl",
+    "rsd",
+    "rso",
+    "rtp",
+    "rtsp",
+    "s337m",
+    "sami",
+    "sap",
+    "sbc",
+    "sbg",
+    "scc",
+    "scd",
+    "sdns",
+    "sdp",
+    "sdr2",
+    "sds",
+    "sdx",
+    "film_cpk",
+    "ser",
+    "sga",
+    "shn",
+    "siff",
+    "simbiosis_imx",
+    "sln",
+    "smk",
+    "smjpeg",
+    "smush",
+    "sol",
+    "sox",
+    "spdif",
+    "srt",
+    "psxstr",
+    "stl",
+    "subviewer1",
+    "subviewer",
+    "sup",
+    "svag",
+    "svs",
+    "swf",
+    "tak",
+    "tedcaptions",
+    "thp",
+    "3dostr",
+    "tiertexseq",
+    "tmv",
+    "truehd",
+    "tta",
+    "txd",
+    "tty",
+    "ty",
+    "usm",
+    "v210",
+    "v210x",
+    "vag",
+    "vc1",
+    "vc1test",
+    "vividas",
+    "vivo",
+    "vmd",
+    "vobsub",
+    "voc",
+    "vpk",
+    "vplayer",
+    "vqf",
+    "vvc",
+    "w64",
+    "wady",
+    "wavarc",
+    "wav",
+    "wc3movie",
+    "webm_dash_manifest",
+    "webvtt",
+    "wsaud",
+    "wsd",
+    "wsvqa",
+    "wtv",
+    "wve",
+    "wv",
+    "xa",
+    "xbin",
+    "xmd",
+    "xmv",
+    "xvag",
+    "xwma",
+    "yop",
+    "yuv4mpegpipe",
+    "bmp_pipe",
+    "cri_pipe",
+    "dds_pipe",
+    "dpx_pipe",
+    "exr_pipe",
+    "gem_pipe",
+    "gif_pipe",
+    "hdr_pipe",
+    "j2k_pipe",
+    "jpeg_pipe",
+    "jpegls_pipe",
+    "jpegxl_pipe",
+    "pam_pipe",
+    "pbm_pipe",
+    "pcx_pipe",
+    "pfm_pipe",
+    "pgmyuv_pipe",
+    "pgm_pipe",
+    "pgx_pipe",
+    "phm_pipe",
+    "photocd_pipe",
+    "pictor_pipe",
+    "png_pipe",
+    "ppm_pipe",
+    "psd_pipe",
+    "qdraw_pipe",
+    "qoi_pipe",
+    "sgi_pipe",
+    "svg_pipe",
+    "sunrast_pipe",
+    "tiff_pipe",
+    "vbn_pipe",
+    "webp_pipe",
+    "xbm_pipe",
+    "xpm_pipe",
+    "xwd_pipe",
+    "libgme",
+    "libopenmpt"
+  ],
+  "network": false,
+  "protocol": 1,
+  "syntaxDefinitions": [
+    {
+      "fileNamePatterns": [],
+      "name": "None"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ngc",
+        "*.gcode"
+      ],
+      "name": "G-Code"
+    },
+    {
+      "fileNamePatterns": [
+        "*.glsl",
+        "*.vert",
+        "*.vs",
+        "*.frag",
+        "*.fs",
+        "*.geom",
+        "*.gs",
+        "*.tcs",
+        "*.tes"
+      ],
+      "name": "GLSL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg"
+      ],
+      "name": "Klipper Config"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gcode"
+      ],
+      "name": "Klipper G-Code"
+    },
+    {
+      "fileNamePatterns": [
+        "*.scad"
+      ],
+      "name": "OpenSCAD"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ply"
+      ],
+      "name": "PLY"
+    },
+    {
+      "fileNamePatterns": [
+        "*.inc",
+        "*.pov"
+      ],
+      "name": "POV-Ray"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rib"
+      ],
+      "name": "RenderMan RIB"
+    },
+    {
+      "fileNamePatterns": [
+        "*.stl"
+      ],
+      "name": "STL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.wrl"
+      ],
+      "name": "VRML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.obj"
+      ],
+      "name": "Wavefront OBJ"
+    },
+    {
+      "fileNamePatterns": [
+        "*.arm",
+        "*.asm-arm"
+      ],
+      "name": "ARM Assembler"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asm"
+      ],
+      "name": "Asm6502"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asm",
+        "*.ASM",
+        "*.asm-avr"
+      ],
+      "name": "AVR Assembler"
+    },
+    {
+      "fileNamePatterns": [
+        "*.il"
+      ],
+      "name": "Common Intermediate Language (CIL)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.s",
+        "*.S"
+      ],
+      "name": "GNU Assembler"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asm",
+        "*.inc",
+        "*.fasm"
+      ],
+      "name": "Intel x86 (FASM)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asm"
+      ],
+      "name": "Intel x86 (NASM)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.s"
+      ],
+      "name": "MIPS Assembler"
+    },
+    {
+      "fileNamePatterns": [
+        "*.s",
+        "*.i",
+        "*.S",
+        "*.I"
+      ],
+      "name": "Motorola 68k (VASM/Devpac)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asm",
+        "*.inc",
+        "*.ASM",
+        "*.INC"
+      ],
+      "name": "Motorola DSP56k"
+    },
+    {
+      "fileNamePatterns": [
+        "*.src",
+        "*.SRC",
+        "*.asm",
+        "*.ASM",
+        "*.pic",
+        "*.PIC"
+      ],
+      "name": "PicAsm"
+    },
+    {
+      "fileNamePatterns": [
+        "*.desktop",
+        "*.kdelnk",
+        "*.desktop.cmake"
+      ],
+      "name": ".desktop"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Adblock Plus"
+    },
+    {
+      "fileNamePatterns": [
+        "httpd.conf",
+        "httpd2.conf",
+        "apache.conf",
+        "apache2.conf",
+        ".htaccess*",
+        ".htpasswd*"
+      ],
+      "name": "Apache Configuration"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cabal",
+        "cabal.config",
+        "cabal.project",
+        "cabal.project.freeze",
+        "cabal.project.local"
+      ],
+      "name": "Cabal"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cis"
+      ],
+      "name": "Cisco"
+    },
+    {
+      "fileNamePatterns": [
+        "Doxyfile",
+        "Doxyfile.*"
+      ],
+      "name": "Doxyfile"
+    },
+    {
+      "fileNamePatterns": [
+        "fstab",
+        "mtab"
+      ],
+      "name": "fstab"
+    },
+    {
+      "fileNamePatterns": [
+        ".gitignore*"
+      ],
+      "name": "Git Ignore"
+    },
+    {
+      "fileNamePatterns": [
+        "gitolite.conf"
+      ],
+      "name": "Gitolite"
+    },
+    {
+      "fileNamePatterns": [
+        "*.hjson"
+      ],
+      "name": "Hjson"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ini",
+        "*.cfg",
+        "*.pls",
+        "*.kcfgc",
+        ".gitattributes*",
+        ".gitconfig*",
+        ".gitmodules*",
+        ".editorconfig*"
+      ],
+      "name": "INI Files"
+    },
+    {
+      "fileNamePatterns": [
+        "*.jsonnet",
+        "*.libsonnet"
+      ],
+      "name": "Jsonnet"
+    },
+    {
+      "fileNamePatterns": [
+        ".kateconfig"
+      ],
+      "name": "Kate Config"
+    },
+    {
+      "fileNamePatterns": [
+        "Kconfig*",
+        "Config.*"
+      ],
+      "name": "Kconfig"
+    },
+    {
+      "fileNamePatterns": [
+        ".kdesrc-buildrc",
+        "kdesrc-buildrc"
+      ],
+      "name": "kdesrc-buildrc"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mtt"
+      ],
+      "name": "mergetag text"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg"
+      ],
+      "name": "Nagios"
+    },
+    {
+      "fileNamePatterns": [
+        "nginx.conf",
+        "*.nginx"
+      ],
+      "name": "nginx Configuration"
+    },
+    {
+      "fileNamePatterns": [
+        "*.qdocconf"
+      ],
+      "name": "QDoc Configuration"
+    },
+    {
+      "fileNamePatterns": [
+        "*.automount",
+        "*.device",
+        "*.mount",
+        "*.path",
+        "*.service",
+        "*.slice",
+        "*.socket",
+        "*.swap",
+        "*.target",
+        "*.timer"
+      ],
+      "name": "systemd unit"
+    },
+    {
+      "fileNamePatterns": [
+        "Cargo.lock",
+        "*.toml",
+        "*.rc",
+        "*.conf",
+        "*.cfg",
+        "*.cf",
+        "*.cnf",
+        "*.ini",
+        "mirrorlist"
+      ],
+      "name": "TOML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vcl"
+      ],
+      "name": "Varnish Configuration Language"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vtc"
+      ],
+      "name": "Varnish Test Case language"
+    },
+    {
+      "fileNamePatterns": [
+        "*.reg"
+      ],
+      "name": "WINE Config"
+    },
+    {
+      "fileNamePatterns": [
+        "xorg.conf"
+      ],
+      "name": "x.org Configuration"
+    },
+    {
+      "fileNamePatterns": [
+        "*.4gl",
+        "*.4GL",
+        "*.err"
+      ],
+      "name": "4GL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.per",
+        "*.PER",
+        "*.per.err"
+      ],
+      "name": "4GL-PER"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ldif"
+      ],
+      "name": "LDIF"
+    },
+    {
+      "fileNamePatterns": [
+        "*.p",
+        "*.w",
+        "*.i",
+        "*.cls"
+      ],
+      "name": "progress"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sql",
+        "*.SQL",
+        "*.ddl",
+        "*.DDL"
+      ],
+      "name": "SQL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sql",
+        "*.SQL",
+        "*.ddl",
+        "*.DDL"
+      ],
+      "name": "SQL (MySQL)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sql",
+        "*.SQL",
+        "*.ddl",
+        "*.DDL",
+        "*.trg",
+        "*.TRG",
+        "*.spc",
+        "*.SPC",
+        "*.bdy",
+        "*.DBY"
+      ],
+      "name": "SQL (Oracle)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sql",
+        "*.SQL",
+        "*.ddl",
+        "*.DDL"
+      ],
+      "name": "SQL (PostgreSQL)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ahdl",
+        "*.tdf"
+      ],
+      "name": "AHDL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sp",
+        "*.hsp",
+        "*.cir"
+      ],
+      "name": "Spice"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c++",
+        "*.cxx",
+        "*.cpp",
+        "*.cc",
+        "*.C",
+        "*.h",
+        "*.hh",
+        "*.H",
+        "*.h++",
+        "*.hxx",
+        "*.hpp",
+        "*.hcc",
+        "*.moc"
+      ],
+      "name": "SystemC"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sv",
+        "*.svh"
+      ],
+      "name": "SystemVerilog"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vr",
+        "*.vri",
+        "*.vrh"
+      ],
+      "name": "Vera"
+    },
+    {
+      "fileNamePatterns": [
+        "*.v",
+        "*.V",
+        "*.vl"
+      ],
+      "name": "Verilog"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vhdl",
+        "*.vhd"
+      ],
+      "name": "VHDL"
+    },
+    {
+      "fileNamePatterns": [
+        "usr.bin.*",
+        "usr.sbin.*",
+        "bin.*",
+        "sbin.*",
+        "usr.lib.*",
+        "usr.lib64.*",
+        "usr.lib32.*",
+        "usr.libx32.*",
+        "usr.libexec.*",
+        "usr.local.bin.*",
+        "usr.local.sbin.*",
+        "usr.local.lib*",
+        "opt.*",
+        "etc.cron.*",
+        "snap.*",
+        "snap-update-ns.*",
+        "snap-confine.*"
+      ],
+      "name": "AppArmor Security Profile"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ad",
+        "*.adoc",
+        "*.asciidoc"
+      ],
+      "name": "AsciiDoc"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asn",
+        "*.asn1"
+      ],
+      "name": "ASN.1"
+    },
+    {
+      "fileNamePatterns": [
+        "*.asp"
+      ],
+      "name": "ASP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.bib"
+      ],
+      "name": "BibTeX"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mml"
+      ],
+      "name": "CartoCSS MML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mss"
+      ],
+      "name": "CartoCSS MSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ccss"
+      ],
+      "name": "CleanCSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfm",
+        "*.cfc",
+        "*.cfml",
+        "*.dbm"
+      ],
+      "name": "ColdFusion"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ctx",
+        "*.mkiv",
+        "*.mkvi",
+        "*.mkxl",
+        "*.mklx"
+      ],
+      "name": "ConTeXt"
+    },
+    {
+      "fileNamePatterns": [
+        "*.css"
+      ],
+      "name": "CSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.feature"
+      ],
+      "name": "Cucumber Gherkin feature"
+    },
+    {
+      "fileNamePatterns": [
+        "*.htm",
+        "*.html"
+      ],
+      "name": "Django HTML Template"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dox",
+        "*.doxygen"
+      ],
+      "name": "Doxygen"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "DoxygenLua"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dtd"
+      ],
+      "name": "DTD"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ftl"
+      ],
+      "name": "Fluent"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ftl"
+      ],
+      "name": "FTL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gdf"
+      ],
+      "name": "GlossTex"
+    },
+    {
+      "fileNamePatterns": [
+        "*.po",
+        "*.pot"
+      ],
+      "name": "GNU Gettext"
+    },
+    {
+      "fileNamePatterns": [
+        "*.haml"
+      ],
+      "name": "Haml"
+    },
+    {
+      "fileNamePatterns": [
+        "*.hamlet"
+      ],
+      "name": "Hamlet"
+    },
+    {
+      "fileNamePatterns": [
+        "*.htm",
+        "*.html",
+        "*.shtml",
+        "*.shtm",
+        "*.aspx"
+      ],
+      "name": "HTML"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Javadoc"
+    },
+    {
+      "fileNamePatterns": [
+        "*.jira"
+      ],
+      "name": "Jira"
+    },
+    {
+      "fileNamePatterns": [
+        "*.json",
+        "*.jsonl",
+        ".kateproject",
+        ".arcconfig",
+        "*.geojson",
+        "*.gltf",
+        "*.theme",
+        "*.cast"
+      ],
+      "name": "JSON"
+    },
+    {
+      "fileNamePatterns": [
+        "*.jsp",
+        "*.JSP"
+      ],
+      "name": "JSP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tex",
+        "*.ltx",
+        "*.dtx",
+        "*.sty",
+        "*.cls",
+        "*.bbx",
+        "*.cbx",
+        "*.lbx",
+        "*.tikz",
+        "*.pgf"
+      ],
+      "name": "LaTeX"
+    },
+    {
+      "fileNamePatterns": [
+        "*.less"
+      ],
+      "name": "LESSCSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mab",
+        "*.MAB",
+        "*.Mab"
+      ],
+      "name": "MAB-DB"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mako",
+        "*.mak"
+      ],
+      "name": "Mako"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mapcss"
+      ],
+      "name": "MapCSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.md",
+        "*.mmd",
+        "*.markdown",
+        "*.md.html"
+      ],
+      "name": "Markdown"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mediawiki"
+      ],
+      "name": "MediaWiki"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mp",
+        "*.mps",
+        "*.mpost",
+        "*.mf"
+      ],
+      "name": "Metapost/Metafont"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mustache",
+        "*.handlebars",
+        "*.hbs",
+        "*.ractive",
+        "*.hogan",
+        "*.hulk",
+        "*.html.mst",
+        "*.html.mu",
+        "*.html.rac"
+      ],
+      "name": "Mustache/Handlebars (HTML)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.org"
+      ],
+      "name": "Org Mode"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Pango"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ps",
+        "*.ai",
+        "*.eps"
+      ],
+      "name": "PostScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ppd"
+      ],
+      "name": "PostScript Printer Description"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pug",
+        "*.jade"
+      ],
+      "name": "Pug"
+    },
+    {
+      "fileNamePatterns": [
+        "*.Rd"
+      ],
+      "name": "R documentation"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rmd",
+        "*.Rmd",
+        "*.RMD"
+      ],
+      "name": "R Markdown"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rng",
+        "*.RNG"
+      ],
+      "name": "RELAX NG"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rnc"
+      ],
+      "name": "RelaxNG-Compact"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rst"
+      ],
+      "name": "reStructuredText"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rtf"
+      ],
+      "name": "Rich Text Format"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Roff"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rhtml",
+        "*.RHTML",
+        "*.erb"
+      ],
+      "name": "Ruby/Rails/RHTML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sass"
+      ],
+      "name": "SASS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.scss"
+      ],
+      "name": "SCSS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sgml"
+      ],
+      "name": "SGML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sst",
+        "*.ssm",
+        "*.ssi",
+        "*._sst",
+        "*.-sst"
+      ],
+      "name": "SiSU"
+    },
+    {
+      "fileNamePatterns": [
+        "*.texi"
+      ],
+      "name": "Texinfo"
+    },
+    {
+      "fileNamePatterns": [
+        "*.textile"
+      ],
+      "name": "Textile"
+    },
+    {
+      "fileNamePatterns": [
+        "*.1",
+        "*.2",
+        "*.3",
+        "*.4",
+        "*.5",
+        "*.6",
+        "*.7",
+        "*.8",
+        "*.1m",
+        "*.3x",
+        "*.tmac"
+      ],
+      "name": "Troff Mandoc"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tt*"
+      ],
+      "name": "TT2"
+    },
+    {
+      "fileNamePatterns": [
+        "*.twig"
+      ],
+      "name": "Twig/Twig"
+    },
+    {
+      "fileNamePatterns": [
+        "*.t2t"
+      ],
+      "name": "txt2tags"
+    },
+    {
+      "fileNamePatterns": [
+        "*.typ"
+      ],
+      "name": "Typst"
+    },
+    {
+      "fileNamePatterns": [
+        "*.iCal",
+        "*.iCalendar",
+        ".ics",
+        "*.ifb",
+        "*.iFBf",
+        "*.vcal",
+        "*.vcalendar",
+        "*.vcard",
+        "*.vcf"
+      ],
+      "name": "vCard, vCalendar, iCalendar"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vue"
+      ],
+      "name": "Vue"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg",
+        "*.pbl",
+        "*.CFG",
+        "*.PBL"
+      ],
+      "name": "Wesnoth Markup Language"
+    },
+    {
+      "fileNamePatterns": [
+        "*.page",
+        "*.docbook",
+        "*.xml",
+        "*ui.rc",
+        "*.daml",
+        "*.rdf",
+        "*.rss",
+        "*.xspf",
+        "*.xsd",
+        "*.svg",
+        "*.ui",
+        "*.kcfg",
+        "*.qrc",
+        "*.wsdl",
+        "*.scxml",
+        "*.xbel",
+        "*.dae",
+        "*.sch",
+        "*.brd",
+        "*.fb2"
+      ],
+      "name": "XML"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "XML (Debug)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.xsl",
+        "*.xslt"
+      ],
+      "name": "xslt"
+    },
+    {
+      "fileNamePatterns": [
+        "*.xul",
+        "*.xbl"
+      ],
+      "name": "XUL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.yaml",
+        "*.yml",
+        ".clang-format",
+        ".clang-tidy"
+      ],
+      "name": "YAML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.yang"
+      ],
+      "name": "YANG"
+    },
+    {
+      "fileNamePatterns": [
+        "*.abc",
+        "*.ABC"
+      ],
+      "name": "ABC"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Alerts"
+    },
+    {
+      "fileNamePatterns": [
+        "ChangeLog"
+      ],
+      "name": "ChangeLog"
+    },
+    {
+      "fileNamePatterns": [
+        "CMakeLists.txt",
+        "*.cmake",
+        "*.cmake.in"
+      ],
+      "name": "CMake"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Comments"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "CSS/PHP"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "CSS/Twig"
+    },
+    {
+      "fileNamePatterns": [
+        "*.csv"
+      ],
+      "name": "CSV"
+    },
+    {
+      "fileNamePatterns": [
+        "*.csv"
+      ],
+      "name": "CSV (pipe)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.csv"
+      ],
+      "name": "CSV (semicolon)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.csv"
+      ],
+      "name": "CSV (whitespace)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cue"
+      ],
+      "name": "CUE Sheet"
+    },
+    {
+      "fileNamePatterns": [
+        "changelog"
+      ],
+      "name": "Debian Changelog"
+    },
+    {
+      "fileNamePatterns": [
+        "control"
+      ],
+      "name": "Debian Control"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dts",
+        "*.dtsi"
+      ],
+      "name": "Devicetree Source (DTS)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.diff",
+        "*patch",
+        "*.rej"
+      ],
+      "name": "Diff"
+    },
+    {
+      "fileNamePatterns": [
+        "Dockerfile",
+        "Containerfile"
+      ],
+      "name": "Dockerfile"
+    },
+    {
+      "fileNamePatterns": [
+        "Earthfile"
+      ],
+      "name": "Earthfile"
+    },
+    {
+      "fileNamePatterns": [
+        "*.eml",
+        "*.email",
+        "*.emlx",
+        "*.mbox",
+        "*.mbx"
+      ],
+      "name": "Email"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gdb"
+      ],
+      "name": "GDB"
+    },
+    {
+      "fileNamePatterns": [
+        "*.kcrash",
+        "*.crash",
+        "*.bt"
+      ],
+      "name": "GDB Backtrace"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gdbinit"
+      ],
+      "name": "GDB Init"
+    },
+    {
+      "fileNamePatterns": [
+        "git-rebase-todo"
+      ],
+      "name": "Git Rebase"
+    },
+    {
+      "fileNamePatterns": [
+        "*.graphql"
+      ],
+      "name": "GraphQL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.aff"
+      ],
+      "name": "Hunspell Affix File"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dic"
+      ],
+      "name": "Hunspell Dictionary File"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dat"
+      ],
+      "name": "Hunspell Thesaurus File"
+    },
+    {
+      "fileNamePatterns": [
+        "*.idx"
+      ],
+      "name": "Hunspell Thesaurus Index File"
+    },
+    {
+      "fileNamePatterns": [
+        "*.iss"
+      ],
+      "name": "InnoSetup"
+    },
+    {
+      "fileNamePatterns": [
+        "*.hex",
+        "*.ihx"
+      ],
+      "name": "Intel HEX"
+    },
+    {
+      "fileNamePatterns": [
+        "Jam*",
+        "*.jam"
+      ],
+      "name": "Jam"
+    },
+    {
+      "fileNamePatterns": [
+        "*.properties"
+      ],
+      "name": "Java Properties"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "JavaScript React (JSX)/PHP"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "JavaScript React (JSX)/Twig"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "JavaScript/PHP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.js.twig",
+        "*.mjs.twig",
+        "*.cjs.twig"
+      ],
+      "name": "JavaScript/Twig"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "KMail Template"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ly",
+        "*.LY",
+        "*.ily",
+        "*.ILY",
+        "*.lyi",
+        "*.LYI"
+      ],
+      "name": "LilyPond"
+    },
+    {
+      "fileNamePatterns": [
+        "*.log",
+        "*.log.*",
+        "syslog",
+        "syslog.*"
+      ],
+      "name": "Log File (advanced)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.log",
+        "*.log.*",
+        "syslog",
+        "syslog.*"
+      ],
+      "name": "Log File (simplified)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.logcat"
+      ],
+      "name": "Logcat"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m3u"
+      ],
+      "name": "M3U"
+    },
+    {
+      "fileNamePatterns": [
+        "GNUmakefile",
+        "Makefile",
+        "makefile",
+        "GNUmakefile.*",
+        "Makefile.*",
+        "makefile.*",
+        "*.mk"
+      ],
+      "name": "Makefile"
+    },
+    {
+      "fileNamePatterns": [
+        "meson.build",
+        "meson_options.txt"
+      ],
+      "name": "Meson"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mib"
+      ],
+      "name": "MIB"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Modelines"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mup",
+        "*.not"
+      ],
+      "name": "Music Publisher"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Mustache/Handlebars (HTML)/PHP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ninja"
+      ],
+      "name": "Ninja"
+    },
+    {
+      "fileNamePatterns": [
+        "*.overpassql"
+      ],
+      "name": "Overpass QL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pgn",
+        "*.PGN"
+      ],
+      "name": "PGN"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pro",
+        "*.pri",
+        "*.prf"
+      ],
+      "name": "QMake"
+    },
+    {
+      "fileNamePatterns": [
+        "*.spec"
+      ],
+      "name": "RPM Spec"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fc",
+        "file_contexts",
+        "file_contexts_*",
+        "file_contexts.local",
+        "file_contexts.homedirs",
+        "file_contexts.template",
+        "homedir_template",
+        "property_contexts",
+        "service_contexts",
+        "hwservice_contexts",
+        "initial_sid_contexts",
+        "genfs_contexts",
+        "fs_use"
+      ],
+      "name": "SELinux File Contexts"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rules",
+        "*.snort",
+        "*.suricata"
+      ],
+      "name": "Snort/Suricata"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "SPDX-Comments"
+    },
+    {
+      "fileNamePatterns": [
+        "*.srt"
+      ],
+      "name": "SubRip Subtitles"
+    },
+    {
+      "fileNamePatterns": [
+        "*.textproto",
+        "*.textpb",
+        "*.pbtxt"
+      ],
+      "name": "TextProto"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tig"
+      ],
+      "name": "Tiger"
+    },
+    {
+      "fileNamePatterns": [
+        "todo.txt"
+      ],
+      "name": "Todo.txt"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tsv",
+        "*.tab"
+      ],
+      "name": "TSV"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "TypeScript/PHP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ts.twig",
+        "*.mts.twig",
+        "*.cts.twig"
+      ],
+      "name": "TypeScript/Twig"
+    },
+    {
+      "fileNamePatterns": [
+        "*.supp"
+      ],
+      "name": "Valgrind Suppression"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "Wayland Trace"
+    },
+    {
+      "fileNamePatterns": [
+        "*.yar",
+        "*.yara"
+      ],
+      "name": "YARA"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ans"
+      ],
+      "name": "Ansys"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mch",
+        "*.imp",
+        "*.ref"
+      ],
+      "name": "B-Method"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dot"
+      ],
+      "name": "dot"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fastq",
+        "*.fq",
+        "*.fastq.gz",
+        "*.fq.gz"
+      ],
+      "name": "FASTQ"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gd",
+        "*.gi",
+        "*.g"
+      ],
+      "name": "GAP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gdl",
+        "*.vcg",
+        "*.GDL",
+        "*.VCG"
+      ],
+      "name": "GDL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gnuplot",
+        "*.gp",
+        "*.gplt",
+        "*.plt"
+      ],
+      "name": "Gnuplot"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m",
+        "*.mag"
+      ],
+      "name": "Magma"
+    },
+    {
+      "fileNamePatterns": [
+        "*.nb"
+      ],
+      "name": "Mathematica"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m",
+        "*.M"
+      ],
+      "name": "Matlab"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mac",
+        "*.MAC",
+        "*.dem",
+        "*.DEM"
+      ],
+      "name": "Maxima"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mm"
+      ],
+      "name": "Metamath"
+    },
+    {
+      "fileNamePatterns": [
+        "*.octave",
+        "*.m",
+        "*.M"
+      ],
+      "name": "Octave"
+    },
+    {
+      "fileNamePatterns": [
+        "*.R",
+        "*.r",
+        "*.S",
+        "*.s",
+        "*.q"
+      ],
+      "name": "R Script"
+    },
+    {
+      "fileNamePatterns": [
+        "*.replicode"
+      ],
+      "name": "Replicode"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sci",
+        "*.sce"
+      ],
+      "name": "scilab"
+    },
+    {
+      "fileNamePatterns": [
+        "*.stan",
+        "*.stanfunctions"
+      ],
+      "name": "Stan"
+    },
+    {
+      "fileNamePatterns": [
+        "*.do",
+        "*.ado",
+        "*.doh",
+        "*.DO",
+        "*.ADO",
+        "*.DOH"
+      ],
+      "name": "Stata"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "TI Basic"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ys"
+      ],
+      "name": "yacas"
+    },
+    {
+      "fileNamePatterns": [
+        "*.btm"
+      ],
+      "name": "4DOS BatchToMemory"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ample",
+        "*.menu",
+        "*.startup"
+      ],
+      "name": "AMPLE"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ahk",
+        "*.iahk"
+      ],
+      "name": "AutoHotKey"
+    },
+    {
+      "fileNamePatterns": [
+        "*.awk"
+      ],
+      "name": "AWK"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sh",
+        "*.bash",
+        "*.ebuild",
+        "*.eclass",
+        "*.exlib",
+        "*.exheres-0",
+        ".bashrc",
+        ".bash_profile",
+        ".bash_login",
+        ".profile",
+        "PKGBUILD",
+        "APKBUILD"
+      ],
+      "name": "Bash"
+    },
+    {
+      "fileNamePatterns": [
+        "*.brs"
+      ],
+      "name": "BrightScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.clist",
+        "*.CLIST"
+      ],
+      "name": "CLIST"
+    },
+    {
+      "fileNamePatterns": [
+        "Cakefile",
+        "*.coffee",
+        "*.coco",
+        "*.cson"
+      ],
+      "name": "CoffeeScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg"
+      ],
+      "name": "CubeScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.eex"
+      ],
+      "name": "Elixir/EEx"
+    },
+    {
+      "fileNamePatterns": [
+        "*.html.heex",
+        "*.heex"
+      ],
+      "name": "Elixir/HEEx"
+    },
+    {
+      "fileNamePatterns": [
+        "*.elv"
+      ],
+      "name": "Elvish"
+    },
+    {
+      "fileNamePatterns": [
+        "*.erl"
+      ],
+      "name": "Erlang"
+    },
+    {
+      "fileNamePatterns": [
+        "*.e",
+        "*.ex",
+        "*.exw",
+        "*.exu"
+      ],
+      "name": "Euphoria"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fe",
+        "*.feh"
+      ],
+      "name": "ferite"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fish",
+        "fishd.*"
+      ],
+      "name": "Fish"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ld"
+      ],
+      "name": "GNU Linker Script"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gd"
+      ],
+      "name": "Godot"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ijs",
+        "*.ijt",
+        "*.IJS",
+        "*.IJT"
+      ],
+      "name": "J"
+    },
+    {
+      "fileNamePatterns": [
+        "*.js",
+        "*.mjs",
+        "*.cjs",
+        "*.kwinscript",
+        "*.julius"
+      ],
+      "name": "JavaScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.jsx"
+      ],
+      "name": "JavaScript React (JSX)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.JCL",
+        "*.jcl"
+      ],
+      "name": "JCL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.k"
+      ],
+      "name": "k"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lsl"
+      ],
+      "name": "LSL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lua",
+        "*.rockspec"
+      ],
+      "name": "Lua"
+    },
+    {
+      "fileNamePatterns": [
+        "*.html"
+      ],
+      "name": "Mason"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mel"
+      ],
+      "name": "MEL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.bat",
+        "*.cmd"
+      ],
+      "name": "MS-DOS Batch"
+    },
+    {
+      "fileNamePatterns": [
+        "*.nix"
+      ],
+      "name": "Nix"
+    },
+    {
+      "fileNamePatterns": [
+        "*.nsi"
+      ],
+      "name": "NSIS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pl",
+        "*.PL",
+        "*.pm"
+      ],
+      "name": "Perl"
+    },
+    {
+      "fileNamePatterns": [
+        "*.php",
+        "*.php3",
+        "*.wml",
+        "*.phtml",
+        "*.phtm",
+        "*.inc",
+        "*.ctp"
+      ],
+      "name": "PHP (HTML)"
+    },
+    {
+      "fileNamePatterns": [],
+      "name": "PHP/PHP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pig"
+      ],
+      "name": "Pig"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pike"
+      ],
+      "name": "Pike"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ps1",
+        "*.psm1",
+        "*.psd1"
+      ],
+      "name": "PowerShell"
+    },
+    {
+      "fileNamePatterns": [
+        "*.Praat",
+        "*.praat",
+        "*.psc",
+        "*.praat-script",
+        "*.praatscript",
+        "*.proc"
+      ],
+      "name": "Praat"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pp"
+      ],
+      "name": "Puppet"
+    },
+    {
+      "fileNamePatterns": [
+        "*.py",
+        "*.pyw",
+        "*.pyi",
+        "SConstruct",
+        "SConscript",
+        "*.FCMacro"
+      ],
+      "name": "Python"
+    },
+    {
+      "fileNamePatterns": [
+        "*.q"
+      ],
+      "name": "q"
+    },
+    {
+      "fileNamePatterns": [
+        "*.qface"
+      ],
+      "name": "QFace"
+    },
+    {
+      "fileNamePatterns": [
+        "*.qml",
+        "*.qmltypes"
+      ],
+      "name": "QML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg"
+      ],
+      "name": "Quake Script"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rkt",
+        "*.scrbl"
+      ],
+      "name": "Racket"
+    },
+    {
+      "fileNamePatterns": [
+        "*.raku",
+        "*.rakumod",
+        "*.rakudoc",
+        "*.rakutest",
+        "*.pl6",
+        "*.PL6",
+        "*.p6",
+        "*.pm6",
+        "*.pod6"
+      ],
+      "name": "Raku"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rex",
+        "*.rx",
+        "*.rexx"
+      ],
+      "name": "REXX"
+    },
+    {
+      "fileNamePatterns": [
+        "*.robot"
+      ],
+      "name": "Robot"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rb",
+        "*.rjs",
+        "*.rxml",
+        "*.xml.erb",
+        "*.js.erb",
+        "*.rake",
+        "Rakefile",
+        "Gemfile",
+        "*.gemspec",
+        "Vagrantfile"
+      ],
+      "name": "Ruby"
+    },
+    {
+      "fileNamePatterns": [
+        "*.scm",
+        "*.ss",
+        "*.scheme",
+        "*.guile",
+        "*.chicken",
+        "*.meta"
+      ],
+      "name": "Scheme"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sed"
+      ],
+      "name": "sed"
+    },
+    {
+      "fileNamePatterns": [
+        "*.siv",
+        "*.sieve"
+      ],
+      "name": "Sieve"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tjp",
+        "*.tji"
+      ],
+      "name": "TaskJuggler"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tcl",
+        "*.tk"
+      ],
+      "name": "Tcl/Tk"
+    },
+    {
+      "fileNamePatterns": [
+        "*.csh",
+        "*.tcsh",
+        "csh.cshrc",
+        "csh.login",
+        ".tcshrc",
+        ".cshrc",
+        ".login"
+      ],
+      "name": "Tcsh"
+    },
+    {
+      "fileNamePatterns": [
+        "*.twig",
+        "*.html.twig",
+        "*.htm.twig"
+      ],
+      "name": "Twig (HTML)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ts",
+        "*.mts",
+        "*.cts"
+      ],
+      "name": "TypeScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tsx"
+      ],
+      "name": "TypeScript React (TSX)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.uc"
+      ],
+      "name": "UnrealScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vm"
+      ],
+      "name": "Velocity"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cfg"
+      ],
+      "name": "Xonotic Script"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sh",
+        "*.zsh",
+        ".zshrc",
+        ".zprofile",
+        ".zlogin",
+        ".zlogout",
+        ".profile"
+      ],
+      "name": "Zsh"
+    },
+    {
+      "fileNamePatterns": [
+        "*.abap",
+        "*.ABAP"
+      ],
+      "name": "ABAP"
+    },
+    {
+      "fileNamePatterns": [
+        "*.as"
+      ],
+      "name": "ActionScript 2.0"
+    },
+    {
+      "fileNamePatterns": [
+        "*.adb",
+        "*.ads",
+        "*.ada",
+        "*.a"
+      ],
+      "name": "Ada"
+    },
+    {
+      "fileNamePatterns": [
+        "*.agda"
+      ],
+      "name": "Agda"
+    },
+    {
+      "fileNamePatterns": [
+        "*.4th",
+        "*.4TH",
+        "*.f",
+        "*.F",
+        "*.frt",
+        "*.FRT",
+        "*.fs",
+        "*.FS",
+        "*.fth",
+        "*.FTH",
+        "*.seq",
+        "*.SEQ"
+      ],
+      "name": "ANS-Forth94"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c",
+        "*.C",
+        "*.h"
+      ],
+      "name": "ANSI C89"
+    },
+    {
+      "fileNamePatterns": [
+        "*.g4"
+      ],
+      "name": "ANTLR"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dats",
+        "*.sats",
+        "*.hats"
+      ],
+      "name": "ATS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.bb",
+        "*.bbappend",
+        "*.bbclass",
+        "*.inc"
+      ],
+      "name": "Bitbake"
+    },
+    {
+      "fileNamePatterns": [
+        "*.boo"
+      ],
+      "name": "Boo"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c",
+        "*.C",
+        "*.h"
+      ],
+      "name": "C"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cs",
+        "*.ashx"
+      ],
+      "name": "C#"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c++",
+        "*.cxx",
+        "*.cpp",
+        "*.cc",
+        "*.C",
+        "*.h",
+        "*.hh",
+        "*.H",
+        "*.h++",
+        "*.hxx",
+        "*.hpp",
+        "*.hcc",
+        "*.inl",
+        "*.pde",
+        "*.moc",
+        "*.mpp",
+        "*.ixx",
+        "*.cppm",
+        "*.cxxm",
+        "*.c++m",
+        "*.ccm"
+      ],
+      "name": "C++"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cash"
+      ],
+      "name": "CashScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cg",
+        "*.cgfx"
+      ],
+      "name": "Cg"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cgis"
+      ],
+      "name": "CGiS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.prg",
+        "*.PRG",
+        "*.ch"
+      ],
+      "name": "Clipper"
+    },
+    {
+      "fileNamePatterns": [
+        "*.clj",
+        "*.cljs",
+        "*.cljc"
+      ],
+      "name": "Clojure"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cob",
+        "*.cbl",
+        "*.cpy",
+        "*.copy",
+        "*.lst",
+        "*.pco",
+        "*.scb",
+        "*.sqb"
+      ],
+      "name": "COBOL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lisp",
+        "*.cl",
+        "*.lsp",
+        "*.el"
+      ],
+      "name": "Common Lisp"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cp",
+        "*.bro"
+      ],
+      "name": "Component-Pascal"
+    },
+    {
+      "fileNamePatterns": [
+        "*.crk"
+      ],
+      "name": "Crack"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cr"
+      ],
+      "name": "Crystal"
+    },
+    {
+      "fileNamePatterns": [
+        "*.curry"
+      ],
+      "name": "Curry"
+    },
+    {
+      "fileNamePatterns": [
+        "*.d",
+        "*.D",
+        "*.di",
+        "*.DI"
+      ],
+      "name": "D"
+    },
+    {
+      "fileNamePatterns": [
+        "*.dart"
+      ],
+      "name": "Dart"
+    },
+    {
+      "fileNamePatterns": [
+        "*.e"
+      ],
+      "name": "E Language"
+    },
+    {
+      "fileNamePatterns": [
+        "*.e"
+      ],
+      "name": "Eiffel"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ex",
+        "*.exs"
+      ],
+      "name": "Elixir"
+    },
+    {
+      "fileNamePatterns": [
+        "*.elm"
+      ],
+      "name": "Elm"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fbs"
+      ],
+      "name": "FlatBuffers"
+    },
+    {
+      "fileNamePatterns": [
+        "*.f",
+        "*.F",
+        "*.for",
+        "*.FOR",
+        "*.fpp",
+        "*.FPP"
+      ],
+      "name": "Fortran (Fixed Format)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.f90",
+        "*.F90",
+        "*.f95",
+        "*.F95",
+        "*.f03",
+        "*.F03",
+        "*.f08",
+        "*.F08"
+      ],
+      "name": "Fortran (Free Format)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.bas",
+        "*.bi",
+        "*.BAS",
+        "*.BI"
+      ],
+      "name": "FreeBASIC"
+    },
+    {
+      "fileNamePatterns": [
+        "*.fs",
+        "*.fsi",
+        "*.fsx"
+      ],
+      "name": "FSharp"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c++",
+        "*.cxx",
+        "*.cpp",
+        "*.cc",
+        "*.C",
+        "*.h",
+        "*.hh",
+        "*.H",
+        "*.h++",
+        "*.hxx",
+        "*.hpp",
+        "*.hcc"
+      ],
+      "name": "GCCExtensions"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gleam"
+      ],
+      "name": "Gleam"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m4"
+      ],
+      "name": "GNU M4"
+    },
+    {
+      "fileNamePatterns": [
+        "*.go"
+      ],
+      "name": "Go"
+    },
+    {
+      "fileNamePatterns": [
+        "*.gpr"
+      ],
+      "name": "GPRBuild"
+    },
+    {
+      "fileNamePatterns": [
+        "*.groovy",
+        "*.gradle",
+        "*.gvy",
+        "Jenkinsfile"
+      ],
+      "name": "Groovy"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ha"
+      ],
+      "name": "Hare"
+    },
+    {
+      "fileNamePatterns": [
+        "*.hs",
+        "*.chs",
+        "*.hs-boot"
+      ],
+      "name": "Haskell"
+    },
+    {
+      "fileNamePatterns": [
+        "*.hx",
+        "*.Hx",
+        "*.hX",
+        "*.HX"
+      ],
+      "name": "Haxe"
+    },
+    {
+      "fileNamePatterns": [
+        "*.idl"
+      ],
+      "name": "IDL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.idr"
+      ],
+      "name": "Idris"
+    },
+    {
+      "fileNamePatterns": [
+        "QRPG*.*",
+        "qrpg*.*"
+      ],
+      "name": "ILERPG"
+    },
+    {
+      "fileNamePatterns": [
+        "*.inf",
+        "*.h"
+      ],
+      "name": "Inform"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c++",
+        "*.cxx",
+        "*.cpp",
+        "*.cc",
+        "*.C",
+        "*.cu",
+        "*.h",
+        "*.hh",
+        "*.H",
+        "*.h++",
+        "*.hxx",
+        "*.hpp",
+        "*.hcc",
+        "*.cuh",
+        "*.inl",
+        "*.ino",
+        "*.pde",
+        "*.moc",
+        "*.mpp",
+        "*.ixx",
+        "*.cppm",
+        "*.cxxm",
+        "*.c++m",
+        "*.ccm"
+      ],
+      "name": "ISO C++"
+    },
+    {
+      "fileNamePatterns": [
+        "*.java"
+      ],
+      "name": "Java"
+    },
+    {
+      "fileNamePatterns": [
+        "module-info.java",
+        "module-info.jav"
+      ],
+      "name": "Java Module"
+    },
+    {
+      "fileNamePatterns": [
+        "*.jl"
+      ],
+      "name": "Julia"
+    },
+    {
+      "fileNamePatterns": [
+        "*.kbasic"
+      ],
+      "name": "KBasic"
+    },
+    {
+      "fileNamePatterns": [
+        "*.g"
+      ],
+      "name": "KDev-PG[-Qt] Grammar"
+    },
+    {
+      "fileNamePatterns": [
+        "*.kt",
+        "*.kts"
+      ],
+      "name": "Kotlin"
+    },
+    {
+      "fileNamePatterns": [
+        "*.l",
+        "*.lex",
+        "*.flex"
+      ],
+      "name": "Lex/Flex"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lcurry"
+      ],
+      "name": "Literate Curry"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lhs"
+      ],
+      "name": "Literate Haskell"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ll"
+      ],
+      "name": "LLVM"
+    },
+    {
+      "fileNamePatterns": [
+        "*.lgt",
+        ".logtalk"
+      ],
+      "name": "Logtalk"
+    },
+    {
+      "fileNamePatterns": [
+        "*.c",
+        "*.h",
+        "*.inc",
+        "*.o"
+      ],
+      "name": "LPC"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mo"
+      ],
+      "name": "Modelica"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mod",
+        "*.def"
+      ],
+      "name": "Modula-2"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mod",
+        "*.def"
+      ],
+      "name": "Modula-2 (ISO only)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mod",
+        "*.def"
+      ],
+      "name": "Modula-2 (PIM only)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mod",
+        "*.def"
+      ],
+      "name": "Modula-2 (R10 only)"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m3",
+        "*.i3",
+        "*.ig",
+        "*.mg"
+      ],
+      "name": "Modula-3"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vb"
+      ],
+      "name": "MonoBasic"
+    },
+    {
+      "fileNamePatterns": [
+        "*.n"
+      ],
+      "name": "Nemerle"
+    },
+    {
+      "fileNamePatterns": [
+        "*.nc"
+      ],
+      "name": "nesC"
+    },
+    {
+      "fileNamePatterns": [
+        "*.nim",
+        "*.nims",
+        "*.nimble"
+      ],
+      "name": "Nim"
+    },
+    {
+      "fileNamePatterns": [
+        "*.w",
+        "*.nw"
+      ],
+      "name": "noweb"
+    },
+    {
+      "fileNamePatterns": [
+        "*.ml",
+        "*.mli"
+      ],
+      "name": "Objective Caml"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mll"
+      ],
+      "name": "Objective Caml Ocamllex"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mly"
+      ],
+      "name": "Objective Caml Ocamlyacc"
+    },
+    {
+      "fileNamePatterns": [
+        "*.m",
+        "*.h"
+      ],
+      "name": "Objective-C"
+    },
+    {
+      "fileNamePatterns": [
+        "*.mm",
+        "*.M",
+        "*.h"
+      ],
+      "name": "Objective-C++"
+    },
+    {
+      "fileNamePatterns": [
+        "*.odin"
+      ],
+      "name": "Odin"
+    },
+    {
+      "fileNamePatterns": [
+        "*.oors"
+      ],
+      "name": "OORS"
+    },
+    {
+      "fileNamePatterns": [
+        "*.impl",
+        "*.sign"
+      ],
+      "name": "OPAL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cl"
+      ],
+      "name": "OpenCL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.opsiinc",
+        "*.opsiscript"
+      ],
+      "name": "opsi-script"
+    },
+    {
+      "fileNamePatterns": [
+        "*.p",
+        "*.pas",
+        "*.pp"
+      ],
+      "name": "Pascal"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pli",
+        "*.pl1"
+      ],
+      "name": "PL/I"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pony"
+      ],
+      "name": "Pony"
+    },
+    {
+      "fileNamePatterns": [
+        "*.prolog",
+        "*.dcg",
+        "*.pro"
+      ],
+      "name": "Prolog"
+    },
+    {
+      "fileNamePatterns": [
+        "*.proto"
+      ],
+      "name": "Protobuf"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pure"
+      ],
+      "name": "Pure"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pb",
+        "*.pbi"
+      ],
+      "name": "PureBasic"
+    },
+    {
+      "fileNamePatterns": [
+        "*.purs"
+      ],
+      "name": "PureScript"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rqb"
+      ],
+      "name": "RapidQ"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rpy"
+      ],
+      "name": "RenPy"
+    },
+    {
+      "fileNamePatterns": [
+        "*.retro"
+      ],
+      "name": "RETRO"
+    },
+    {
+      "fileNamePatterns": [
+        "*.pro"
+      ],
+      "name": "RSI IDL"
+    },
+    {
+      "fileNamePatterns": [
+        "*.rs"
+      ],
+      "name": "Rust"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sa"
+      ],
+      "name": "Sather"
+    },
+    {
+      "fileNamePatterns": [
+        "*.scala",
+        "*.sbt"
+      ],
+      "name": "Scala"
+    },
+    {
+      "fileNamePatterns": [
+        "*.cil"
+      ],
+      "name": "SELinux CIL Policy"
+    },
+    {
+      "fileNamePatterns": [
+        "*.te",
+        "*.if",
+        "*.spt",
+        "policy.conf",
+        "access_vectors",
+        "mls",
+        "mcs",
+        "mls_macros",
+        "te_macros",
+        "policy_capabilities",
+        "seapp_contexts",
+        "port_contexts"
+      ],
+      "name": "SELinux Policy"
+    },
+    {
+      "fileNamePatterns": [
+        "*.smali"
+      ],
+      "name": "Smali"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sml",
+        "*.ml"
+      ],
+      "name": "SML"
+    },
+    {
+      "fileNamePatterns": [
+        "*.sol"
+      ],
+      "name": "Solidity"
+    },
+    {
+      "fileNamePatterns": [
+        "*.swift"
+      ],
+      "name": "Swift"
+    },
+    {
+      "fileNamePatterns": [
+        "*.t",
+        "*.h"
+      ],
+      "name": "TADS 3"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tf",
+        "*.tfvars"
+      ],
+      "name": "Terraform"
+    },
+    {
+      "fileNamePatterns": [
+        "*.tla"
+      ],
+      "name": "TLA+"
+    },
+    {
+      "fileNamePatterns": [
+        "*.v",
+        "*.vh",
+        "*.vsh"
+      ],
+      "name": "V"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vala"
+      ],
+      "name": "Vala"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vcc"
+      ],
+      "name": "Varnish module spec file"
+    },
+    {
+      "fileNamePatterns": [
+        "*.vpr"
+      ],
+      "name": "Viper"
+    },
+    {
+      "fileNamePatterns": [
+        "*.prg",
+        "*.PRG",
+        "*.ch"
+      ],
+      "name": "xHarbour"
+    },
+    {
+      "fileNamePatterns": [
+        "*.y",
+        "*.yy",
+        "*.ypp",
+        "*.y++"
+      ],
+      "name": "Yacc/Bison"
+    },
+    {
+      "fileNamePatterns": [
+        "*.zig"
+      ],
+      "name": "Zig"
+    },
+    {
+      "fileNamePatterns": [
+        "*.znn"
+      ],
+      "name": "Zonnon"
+    }
+  ],
+  "validationTarget": "Debian 13, Qt 6.8.2, KDE Frameworks 6.13; 2026-11-09"
+}

@@ -1,0 +1,310 @@
+{
+  "schema": 1,
+  "completed_local": "2026-11-27T11:32:41.317674+01:00",
+  "status": "causes reproduced and corrected; all ten follow-up GUI runs passed",
+  "scope": "Follow-up to the two initial GUI automation timeouts; does not expand the original full-desktop/hardware coverage",
+  "candidate": {
+    "filename": "winix-explorer-0.1.0-3.x86_64.rpm",
+    "sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+    "bytes": 24142078,
+    "rebuilt": false,
+    "same_binary_as_all_five_original_targets": true
+  },
+  "causes": {
+    "43": {
+      "classification": "Test VM storage latency",
+      "reproduced_failure": "Same 20-second visible-window timeout",
+      "evidence": {
+        "process_wait_samples": {
+          "read_extent_buffer_pages": 48,
+          "folio_wait_bit_common": 72,
+          "0": 1
+        },
+        "sample_count": 121,
+        "main_thread": "access -> QFileInfo::exists -> KIconLoader/KIconTheme icon lookup",
+        "old_chain_layers": 4,
+        "old_storage": "Only the writable overlay was on SSD; three backing files still resided on the rotating disk",
+        "raw_stack_sha256": "9ec60342219878a69c45d681d90445f3639ef395de8c7c3bdd6328c3c8ca8878",
+        "timeline_sha256": "173d102bddc7526ae67c6bab7960954630b152df81109fe7e954f325368fcdd5"
+      },
+      "fix": "Stop the disposable guest, flatten its entire virtual filesystem to a standalone local SSD qcow2, verify identical virtual contents and absence of external backing files, then restart with the same RAM/vCPU settings",
+      "disk_contents_before_after": "qemu-img compare: identical",
+      "production_code_change": false
+    },
+    "45": {
+      "classification": "GUI automation readiness/selection race",
+      "reproduced_failure": "Visible window; controller sent Ctrl+A/C and navigated away while the clipboard remained without an owner, then timed out waiting for a copy it had not validly requested",
+      "evidence": {
+        "first_ctrl_c_seconds": 15.5359,
+        "subsequent_clipboard_samples_without_owner": 192,
+        "main_thread_at_failure": "Normal QCoreApplication event loop, responsive; empty destination screenshot retained",
+        "raw_stack_sha256": "036a895724675ba9a79d7c187ff8ef6518f8afcca210c9cbf101061416117e2b",
+        "timeline_sha256": "b607dd2c16d7ea62641b3c1c81a2e95c58553eef9c7cc631bf741021e4319e4c"
+      },
+      "fix": "Focus the file view and wait for the exact selected file URI in the clipboard before navigating or pasting. Check actual destination title and selected-file readiness before F2, Cut and Delete. Preserve byte comparisons, original-file preservation checks and the 20-second deadlines.",
+      "production_code_change": false
+    }
+  },
+  "controlled_delayed_listing_regression": {
+    "file_published_seconds_after_visible_window": 2.3,
+    "old_checker": "copy timeout",
+    "fixed_checker": "all GUI operations passed",
+    "fixed_selection_attempts": 3,
+    "original_deadlines_unchanged": true
+  },
+  "followup_targets": {
+    "43": {
+      "status": "passed",
+      "cold_runs_passed": 5,
+      "cold_runs_failed": 0,
+      "deadline_seconds": 20,
+      "ram_mib": 1536,
+      "vcpus": 2,
+      "application_uid": 1000,
+      "kernel_cache_cleared_before_every_run": true,
+      "host_image_cache_evicted_before_every_run": true,
+      "disk": "Standalone local SSD, no external backing files",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "main_window_seconds": 3.007,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "93539c54bcac16850efeb9a9f61204a09c526eed2142125033eb4f605ceaf3c8"
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "main_window_seconds": 3.998,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "f84101b9cd20ac6d3b7bff5bde1021f9bb94978b59f848591a26b9c4bce0b24a"
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "main_window_seconds": 2.088,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "d30b7e67b94bd331d3e333060afcfaf90978213b65f568bf76cf51785cfce7b3"
+        },
+        {
+          "run": 4,
+          "passed": true,
+          "main_window_seconds": 1.248,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "a046b3e3da1853a5fce2c995f38c90328bae35b7d6a90aa25c183a2cb9768a84"
+        },
+        {
+          "run": 5,
+          "passed": true,
+          "main_window_seconds": 1.238,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "59eed0d75e84a3ea2a348fedcc84158e9aebf93c4f2adca594ed653e7bad4546"
+        }
+      ]
+    },
+    "45": {
+      "status": "passed",
+      "cold_runs_passed": 5,
+      "cold_runs_failed": 0,
+      "deadline_seconds": 20,
+      "ram_mib": 1536,
+      "vcpus": 2,
+      "application_uid": 1000,
+      "kernel_cache_cleared_before_every_run": true,
+      "host_image_cache_evicted_before_every_run": false,
+      "disk": "Original externally backed disk retained to isolate the GUI checker change",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "main_window_seconds": 5.539,
+          "copy_selection_attempts": 3,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "cec67a09a80b2804e65c4a9dcc6c40a6ed584bda0b01ebec2ac2beef42ddd464"
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "main_window_seconds": 0.831,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "a7d8dbb92aa44769ba8b115b3d57fd90e114e12a5b8cd4bd1ebb9188ecdb6a5e"
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "main_window_seconds": 0.636,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "8d881e50d72dee7c9449ce1136b9c7c064f15816a1204cbfcef4d1a521ca039e"
+        },
+        {
+          "run": 4,
+          "passed": true,
+          "main_window_seconds": 0.656,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "4ea1def48ea742635b70a9a6c944b5cc60b1aa4979278f2f98f57ffb857150a6"
+        },
+        {
+          "run": 5,
+          "passed": true,
+          "main_window_seconds": 0.63,
+          "copy_selection_attempts": 1,
+          "rename_route": "F2",
+          "checks": [
+            "copy",
+            "copy-readiness",
+            "cut-clipboard",
+            "cut-readiness",
+            "delete",
+            "delete-readiness",
+            "move",
+            "rename",
+            "rename-readiness",
+            "startup"
+          ],
+          "result_sha256": "dab1f97d9fc93b9a0b864bdf345d79192f8fe418c3f2404d53425b387cb1066b"
+        }
+      ]
+    }
+  },
+  "python_tool_tests": {
+    "passed": 97,
+    "failed": 0,
+    "new_readiness_regressions": 6
+  },
+  "qa_source_sha256": {
+    "tools/check-gui-file-operations.py": "ee5dd45494d1352a0e3dd28a30d547bc8bf8ef1731008cfd8db5b6327c2cf708",
+    "tools/gui_test_support.py": "3764f05382ad8aa69aa717bead70498426fe79ccf7bbf1dc2588dc8aff3937ed",
+    "tests/test_gui_file_operations.py": "8a17d363156dcae96825d0ae2fac579bfda7dfaf950256c8d2ef735ae52529b1"
+  },
+  "qa_source_archive": "gui-test-source.tar.gz",
+  "qa_source_archive_sha256": "b45238cf0a7333ee0e084667f9e214ef63088f027921f433017f6bb7149c4782",
+  "product_and_library_code_changed": false,
+  "source_rpm_rebuilt": false,
+  "test_source_snapshot": "Updated QA tools are supplied separately; the original source RPM and build receipt retain their frozen original inputs",
+  "initial_logs": "Original failed-attempt evidence remains retained. The initial records were insufficient; the root causes above were reproduced with additional tracing on the identical RPM.",
+  "raw_evidence_directory": "work/qa-fedora-gui-races-20261127",
+  "source_publication_check": {
+    "status": "passed",
+    "files_checked": 745,
+    "markdown_links_checked": 287,
+    "errors": [],
+    "changed_file_whitespace_check": "passed"
+  },
+  "tested_qa_sources_match_current": true
+}

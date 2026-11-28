@@ -1,0 +1,96 @@
+{
+  "recorded": "2026-11-25 18:54",
+  "timezone": "Africa/Tunis",
+  "scope": "Private Bubblewrap source integration and development candidate; not an official release promotion",
+  "bubblewrap": {
+    "version": "0.13.1",
+    "source_sha256": "0e85c8702248b8dd64144f594147553650cdd0e4c951690345faace79c217c4d",
+    "helper_sha256": "898c09ab220f2f42b3fb06687107d5fa5a2531c82e68f2a838fcaf11ed2f0d8a",
+    "helper_bytes": 85320,
+    "selinux_support": true,
+    "system_path_fallback": false
+  },
+  "candidate": {
+    "filename": "winix-explorer_0.1.0_amd64.deb",
+    "bytes": 5715084,
+    "sha256": "6a8c374757787525080e5a4d7477edc7bcd088e7a0383d5a8313dba417b7bbaa",
+    "files": 512,
+    "elf_files": 21,
+    "external_bubblewrap_dependency": false
+  },
+  "tests": {
+    "python_tool_cases": 82,
+    "required_ctest_suites": 29,
+    "approved_existing_case_skips": 7,
+    "packaged_preview_integrations": 40,
+    "failed_final_checks": 0,
+    "upstream_native_suites": 6,
+    "upstream_optional_skips": [
+      "mqueue unavailable in unprivileged user namespace",
+      "strace fault injection unavailable"
+    ]
+  },
+  "runtime_isolation": {
+    "status": {
+      "NoNewPrivs": "1",
+      "Seccomp": "2",
+      "CapEff": "0000000000000000"
+    },
+    "cgroup": {
+      "memory.max": "536870912",
+      "memory.swap.max": "0",
+      "pids.max": "32",
+      "cpu.max": "100000 100000"
+    },
+    "worker_is_descendant_of_qa_viewer": true
+  },
+  "package_lifecycle": {
+    "purge": {
+      "remaining_package_files": 0,
+      "retained_conffiles": [],
+      "stock_dolphin_files_preserved": 149,
+      "synthetic_preferences_preserved": 2
+    },
+    "reinstall": true,
+    "remove": {
+      "remaining_package_files": 0,
+      "retained_conffiles": [
+        "/etc/apparmor.d/winix-preview-bwrap"
+      ],
+      "stock_dolphin_files_preserved": 149,
+      "synthetic_preferences_preserved": 2
+    }
+  },
+  "ubuntu_policy": {
+    "release": "25.04",
+    "kernel": "6.14.0-37-generic",
+    "apparmor": "4.1.0~beta5",
+    "unconfigured_private_helper_blocked": true,
+    "configured_private_helper_passed": true,
+    "global_userns_restriction_unchanged": true,
+    "reinstall_remove_purge_passed": true,
+    "full_explorer_compatibility_certified": false
+  },
+  "desktop": {
+    "installed_startup_with_five_addons": true,
+    "native_wayland_startup": true
+  },
+  "unchanged": {
+    "official_shared_bundle_files": 11,
+    "host_bubblewrap_version": "bubblewrap 0.11.0",
+    "host_packages_changed": false,
+    "local_application_installation_changed": false,
+    "release_version_changed": false
+  },
+  "diagnostics": [
+    "A nested-build upstream mount test inherited nodev from its outer namespace; the same upstream suite passed on the native host.",
+    "The first upstream seccomp attempt lacked its optional Python module; all six seccomp cases passed after installing that test-only module in the disposable environment.",
+    "One Word preview exceeded its deadline in a concurrent run; the full serial 40-test packaged suite subsequently passed. No production deadline or sandbox limit was relaxed."
+  ],
+  "limitations": [
+    "No full Ubuntu/Mint/Zorin/Fedora application certification",
+    "Fedora SELinux runtime not exercised",
+    "No official release workflow certificate for this development candidate"
+  ],
+  "evidence_directory": "work/qa-bundled-bwrap-20261125"
+}

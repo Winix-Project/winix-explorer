@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" color="#d9d9d9">
+  <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+  <g fill="none" stroke="#d9d9d9" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="2" width="12" height="6" rx="1"/><path d="M6 17H3V8h18v9h-3m-3-6h2"/><rect x="6" y="14" width="12" height="8" rx="1"/>
+  </g>
+</svg>

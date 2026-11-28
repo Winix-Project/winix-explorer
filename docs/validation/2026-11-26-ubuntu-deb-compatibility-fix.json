@@ -1,0 +1,1108 @@
+{
+  "created_local": "2026-11-26T20:09:14.556044+01:00",
+  "status": "compatibility candidate; not an official replacement release",
+  "artifact": {
+    "file": "work/packages/ubuntu-compatible-amd64/winix-explorer_0.1.0_amd64.deb",
+    "sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+    "bytes": 23038312,
+    "architecture": "amd64"
+  },
+  "changes": [
+    "Private source-pinned FFmpeg 7.1.5 decode libraries and complete corresponding source in the DEB",
+    "PackageKit 1.x system D-Bus integration instead of Qt wrapper ABI dependency",
+    "Explicit packagekit and qt6-wayland runtime dependencies",
+    "Preserve disabled drag-hover activation across Qt 6.10 timer behavior changes"
+  ],
+  "baseline": {
+    "build": "Debian 13",
+    "candidate_installed_on_debian_13": false,
+    "debian_13_component_test_suites": 31,
+    "minimum_target": "Ubuntu 25.04 / Debian 13 amd64",
+    "distribution_name_pins": false,
+    "exact_Qt_private_ABI_dependency": false
+  },
+  "ubuntu": {
+    "plucky": {
+      "version": "25.04",
+      "artifact_sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+      "checks": {
+        "installed-runtime": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 3.48
+        },
+        "versions": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.02
+        },
+        "preview": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 15.16,
+          "tests": 40,
+          "skips": []
+        },
+        "kwin-help": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.11
+        },
+        "wayland": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 2.83
+        },
+        "packagekit-wire": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.01
+        }
+      },
+      "installed": {
+        "version": "0.1.0",
+        "architecture": "amd64",
+        "elf_dependencies_checked": 26,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "profile": "disposable",
+        "display": "offscreen",
+        "native_desktop_tested": false,
+        "privileged_storage_tested": false,
+        "sandbox_runtime_tested": false,
+        "founder": "JokanderX",
+        "license": "GPL-3.0-or-later",
+        "upstream_authors_retained": true,
+        "package_name": "winix-explorer",
+        "public_command": "winix-explorer",
+        "desktop_command_verified": true
+      },
+      "wayland": {
+        "display": "Wayland",
+        "interactive_file_operations_tested": false,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "version": "winixexplorer 0.1.0"
+      },
+      "payload_identity": {
+        "files_checked": 523,
+        "mismatches": [],
+        "passed": true
+      }
+    },
+    "questing": {
+      "version": "25.10",
+      "artifact_sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+      "checks": {
+        "installed-runtime": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 3.43
+        },
+        "versions": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.02
+        },
+        "preview": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 16.76,
+          "tests": 40,
+          "skips": []
+        },
+        "kwin-help": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.44
+        },
+        "wayland": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 3.37
+        },
+        "packagekit-wire": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.07
+        }
+      },
+      "installed": {
+        "version": "0.1.0",
+        "architecture": "amd64",
+        "elf_dependencies_checked": 26,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "profile": "disposable",
+        "display": "offscreen",
+        "native_desktop_tested": false,
+        "privileged_storage_tested": false,
+        "sandbox_runtime_tested": false,
+        "founder": "JokanderX",
+        "license": "GPL-3.0-or-later",
+        "upstream_authors_retained": true,
+        "package_name": "winix-explorer",
+        "public_command": "winix-explorer",
+        "desktop_command_verified": true
+      },
+      "wayland": {
+        "display": "Wayland",
+        "interactive_file_operations_tested": false,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "version": "winixexplorer 0.1.0"
+      },
+      "payload_identity": {
+        "files_checked": 523,
+        "mismatches": [],
+        "passed": true
+      }
+    },
+    "resolute": {
+      "version": "26.04",
+      "artifact_sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+      "checks": {
+        "installed-runtime": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 2.97
+        },
+        "versions": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.02
+        },
+        "gui-operations": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 14.16
+        },
+        "preview": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 16.82,
+          "tests": 40,
+          "skips": []
+        },
+        "kwin-help": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.11
+        },
+        "wayland": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 2.52
+        },
+        "packagekit-wire": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.01
+        }
+      },
+      "installed": {
+        "version": "0.1.0",
+        "architecture": "amd64",
+        "elf_dependencies_checked": 26,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "profile": "disposable",
+        "display": "offscreen",
+        "native_desktop_tested": false,
+        "privileged_storage_tested": false,
+        "sandbox_runtime_tested": false,
+        "founder": "JokanderX",
+        "license": "GPL-3.0-or-later",
+        "upstream_authors_retained": true,
+        "package_name": "winix-explorer",
+        "public_command": "winix-explorer",
+        "desktop_command_verified": true
+      },
+      "wayland": {
+        "display": "Wayland",
+        "interactive_file_operations_tested": false,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "version": "winixexplorer 0.1.0"
+      },
+      "lifecycle": {
+        "passed": true,
+        "candidate_unchanged": true,
+        "payload_identity": {
+          "files_checked": 523,
+          "mismatches": [],
+          "passed": true
+        },
+        "steps": {
+          "reinstall": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true
+          },
+          "remove": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "expected_conffile_preserved": true
+          },
+          "purge": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "expected_conffile_preserved": null
+          }
+        }
+      },
+      "packagekit-live": {
+        "install": {
+          "exit": 0,
+          "marker_present": true,
+          "passed": true
+        },
+        "uninstall": {
+          "exit": 0,
+          "marker_present": false,
+          "passed": true
+        },
+        "scope": "Actual system PackageKit daemon, disposable fixture; installer run as root, desktop polkit prompt not exercised",
+        "passed": true
+      },
+      "media-live": {
+        "h264": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "passed": true
+      },
+      "live-sandbox-recheck": {
+        "passed": true,
+        "observed": {
+          "pid": 15977,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "2",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p15975-i16082.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "startup_observed_before_filter": {
+          "pid": 15977,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "0",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p15975-i16082.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "inspect_exit": 0,
+        "auditor": "root; application launched as ordinary UID 1000",
+        "library_path_override": false
+      },
+      "chooser": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "gui_operations": {
+        "passed": true,
+        "route": "Ribbon Rename, keyboard copy/cut/paste/permanent delete",
+        "checks": {
+          "startup": {
+            "passed": true,
+            "window_id": "4194311",
+            "title": "source \u2014 Winix Explorer",
+            "active_window": "4194311",
+            "focus_window": "4194311"
+          },
+          "copy": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "rename": {
+            "passed": true
+          },
+          "cut-clipboard": {
+            "passed": true,
+            "uri": "file://$FIXTURE/destination/renamed.txt",
+            "cut_flag": "1"
+          },
+          "move": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "delete": {
+            "passed": true,
+            "original_fixture_preserved": true
+          }
+        }
+      },
+      "timer_regression": "3 passed, no failed/skipped on installed Qt 6.10.2",
+      "f2_gui_followup": {
+        "passed": true,
+        "checks": {
+          "startup": {
+            "passed": true,
+            "window_id": "4194311",
+            "title": "source \u2014 Winix Explorer",
+            "active_window": "4194311",
+            "focus_window": "4194311"
+          },
+          "copy": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "rename": {
+            "passed": true
+          },
+          "cut-clipboard": {
+            "passed": true,
+            "uri": "file://$FIXTURE/destination/renamed.txt",
+            "cut_flag": "1"
+          },
+          "move": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "delete": {
+            "passed": true,
+            "original_fixture_preserved": true
+          }
+        },
+        "rename_route": "F2",
+        "input_tool_version": "xdotool version 4.20260303.1",
+        "system_packages": [
+          "libxdo3:amd64\t1:3.20160805.1-5.1build1",
+          "xdotool\t1:3.20160805.1-5.1build1",
+          "xkb-data\t2.46-2"
+        ],
+        "payload_identity": {
+          "sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+          "payload_files": 523,
+          "mismatches": []
+        }
+      }
+    },
+    "stonking": {
+      "version": "26.10",
+      "artifact_sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+      "checks": {
+        "installed-runtime": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 3.03
+        },
+        "versions": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.02
+        },
+        "gui-operations": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 14.11
+        },
+        "preview": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 16.32,
+          "tests": 40,
+          "skips": []
+        },
+        "kwin-help": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.27
+        },
+        "wayland": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 2.47
+        },
+        "packagekit-wire": {
+          "exit": 0,
+          "passed": true,
+          "seconds": 0.01
+        }
+      },
+      "installed": {
+        "version": "0.1.0",
+        "architecture": "amd64",
+        "elf_dependencies_checked": 26,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "profile": "disposable",
+        "display": "offscreen",
+        "native_desktop_tested": false,
+        "privileged_storage_tested": false,
+        "sandbox_runtime_tested": false,
+        "founder": "JokanderX",
+        "license": "GPL-3.0-or-later",
+        "upstream_authors_retained": true,
+        "package_name": "winix-explorer",
+        "public_command": "winix-explorer",
+        "desktop_command_verified": true
+      },
+      "wayland": {
+        "display": "Wayland",
+        "interactive_file_operations_tested": false,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "version": "winixexplorer 0.1.0"
+      },
+      "lifecycle": {
+        "passed": true,
+        "candidate_unchanged": true,
+        "payload_identity": {
+          "files_checked": 523,
+          "mismatches": [],
+          "passed": true
+        },
+        "steps": {
+          "reinstall": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true
+          },
+          "remove": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "expected_conffile_preserved": true
+          },
+          "purge": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "expected_conffile_preserved": null
+          }
+        }
+      },
+      "packagekit-live": {
+        "install": {
+          "exit": 0,
+          "marker_present": true,
+          "passed": true
+        },
+        "uninstall": {
+          "exit": 0,
+          "marker_present": false,
+          "passed": true
+        },
+        "scope": "Actual system PackageKit daemon, disposable fixture; installer run as root, desktop polkit prompt not exercised",
+        "passed": true
+      },
+      "media-live": {
+        "h264": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "passed": true
+      },
+      "live-sandbox-recheck": {
+        "passed": true,
+        "observed": {
+          "pid": 17765,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "2",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p17763-i20977.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "startup_observed_before_filter": {
+          "pid": 17765,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "0",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p17763-i20977.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "inspect_exit": 0,
+        "auditor": "root; application launched as ordinary UID 1000",
+        "library_path_override": false
+      },
+      "chooser": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "gui_operations": {
+        "passed": true,
+        "route": "Ribbon Rename, keyboard copy/cut/paste/permanent delete",
+        "checks": {
+          "startup": {
+            "passed": true,
+            "window_id": "4194311",
+            "title": "source \u2014 Winix Explorer",
+            "active_window": "4194311",
+            "focus_window": "4194311"
+          },
+          "copy": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "rename": {
+            "passed": true
+          },
+          "cut-clipboard": {
+            "passed": true,
+            "uri": "file://$FIXTURE/destination/renamed.txt",
+            "cut_flag": "1"
+          },
+          "move": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "delete": {
+            "passed": true,
+            "original_fixture_preserved": true
+          }
+        }
+      },
+      "timer_regression": "3 passed, no failed/skipped on installed Qt 6.11.2",
+      "f2_gui_followup": {
+        "passed": true,
+        "checks": {
+          "startup": {
+            "passed": true,
+            "window_id": "4194311",
+            "title": "source \u2014 Winix Explorer",
+            "active_window": "4194311",
+            "focus_window": "4194311"
+          },
+          "copy": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "rename": {
+            "passed": true
+          },
+          "cut-clipboard": {
+            "passed": true,
+            "uri": "file://$FIXTURE/destination/renamed.txt",
+            "cut_flag": "1"
+          },
+          "move": {
+            "passed": true,
+            "bytes_verified": true
+          },
+          "delete": {
+            "passed": true,
+            "original_fixture_preserved": true
+          }
+        },
+        "rename_route": "F2",
+        "input_tool_version": "xdotool version 4.20260303.1",
+        "system_packages": [
+          "libxdo3:amd64\t1:3.20160805.1-5.1build1",
+          "xdotool\t1:3.20160805.1-5.1build1",
+          "xkb-data\t2.48-1"
+        ],
+        "payload_identity": {
+          "sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+          "payload_files": 523,
+          "mismatches": []
+        }
+      }
+    }
+  },
+  "component_tests": {
+    "case_skips": [
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SortDirectionTest::processPreferences()",
+            "reason": "Run through the separate-process persistence test"
+          }
+        ],
+        "test": "sortdirectiontest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "ViewPropertiesTest::testExtendedAttributeFull()",
+            "reason": "File system supports metadata bigger than file system block size"
+          }
+        ],
+        "test": "viewpropertiestest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "IconSelectionSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "iconselectionsettingstest"
+      },
+      {
+        "cases": 3,
+        "component": "host",
+        "details": [
+          {
+            "case": "ExperienceSettingsTest::savedPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedAltPreference()",
+            "reason": "Persistence subprocess only."
+          },
+          {
+            "case": "ExperienceSettingsTest::savedCreationNamingPreference()",
+            "reason": "Persistence subprocess only."
+          }
+        ],
+        "test": "experiencesettingstest"
+      },
+      {
+        "cases": 1,
+        "component": "host",
+        "details": [
+          {
+            "case": "SameFolderPasteSettingTest::savedPreference()",
+            "reason": "Persistence subprocess only"
+          }
+        ],
+        "test": "samefolderpastesettingtest"
+      }
+    ],
+    "failed": 0,
+    "passed": 31,
+    "tests": [
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "startupactivationtest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "recyclebintranslationtest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "recyclebintranslationcposixtest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "detailsheadertest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "sortdirectiontest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "viewpropertiestest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "thispcbreadcrumbsettingstest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "thispcappearancetest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "defaultsettingstest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "renamestyletest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "iconselectionsettingstest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "experiencesettingstest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "samefolderpastesettingtest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "windowtitlebartest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "sidebarlayouttest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "packagekittransactiontest"
+      },
+      {
+        "component": "host",
+        "exit": 0,
+        "test": "autoactivationdelaytest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "driveletterstest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "thispcmodeltest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "thispcmenuactionstest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "networklocationactionstest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "networkmountstest"
+      },
+      {
+        "component": "this-pc",
+        "exit": 0,
+        "test": "networkmounthelpertest"
+      },
+      {
+        "component": "explorer-experience",
+        "exit": 0,
+        "test": "experience-checksums"
+      },
+      {
+        "component": "explorer-experience",
+        "exit": 0,
+        "test": "experience-colors"
+      },
+      {
+        "component": "explorer-experience",
+        "exit": 0,
+        "test": "experience-scrollbars"
+      },
+      {
+        "component": "explorer-experience",
+        "exit": 0,
+        "test": "experience-tabs"
+      },
+      {
+        "component": "winixpreview",
+        "exit": 0,
+        "test": "bubblewrap-version"
+      },
+      {
+        "component": "winixpreview",
+        "exit": 0,
+        "test": "protocol"
+      },
+      {
+        "component": "winixpreview",
+        "exit": 0,
+        "test": "settings"
+      },
+      {
+        "component": "winixpreview",
+        "exit": 0,
+        "test": "markdown-model"
+      }
+    ]
+  },
+  "python_tool_tests": {
+    "passed": 91,
+    "failed": 0
+  },
+  "limits": [
+    "Full interactive GNOME/Plasma desktop sessions not certified",
+    "Physical USB, optical, encrypted devices, audio output and GPU drivers not tested",
+    "Live SMB/SFTP servers not tested",
+    "Browser and Virtual Machine Manager file-chooser clients not tested",
+    "Interactive desktop polkit prompts not exercised: real PackageKit install/remove fixture ran as root",
+    "No guarantee for untested future distribution releases"
+  ],
+  "private_ffmpeg_security_updates": "Winix must rebuild the private libraries for security updates; distribution updates maintain system libraries",
+  "host_installation_performed": false,
+  "official_bundle_replaced": false,
+  "dependency_solvers": {
+    "plucky": {
+      "exit": 0,
+      "passed": true,
+      "dpkg_status_bytes": 0
+    },
+    "questing": {
+      "exit": 0,
+      "passed": true,
+      "dpkg_status_bytes": 0
+    },
+    "resolute": {
+      "exit": 0,
+      "passed": true,
+      "dpkg_status_bytes": 0
+    },
+    "stonking": {
+      "exit": 0,
+      "passed": true,
+      "dpkg_status_bytes": 0
+    }
+  },
+  "unchanged_official_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+  "resolved_findings": {
+    "f2_automation": {
+      "verified_local": "2026-11-26T21:34:59.705157+01:00",
+      "cause": "xdotool 3.20160805.1 injected Alt+F2 rather than F2 with xkb-data >= 2.46",
+      "application_rebuilt": false,
+      "application_sha256_unchanged": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+      "diagnostic_trace": {
+        "system": "Ubuntu 26.10",
+        "old_tool_event": "F2 with AltModifier",
+        "corrected_tool_event": "F2 with NoModifier",
+        "accepted_action": "renamefile",
+        "ambiguous": false
+      },
+      "qa_tool": {
+        "version": "4.20260303.1",
+        "upstream_commit": "d37c16111dbe38ea29194f20ac9de03cff8dfc1c",
+        "source_url": "https://codeload.github.com/jordansissel/xdotool/tar.gz/refs/tags/v4.20260303.1",
+        "sha256": "c1f971a384da588eb99ca0755fc4300316d49c1e612537e3f1de52215e104fa3",
+        "build_target": "make -j4 static",
+        "scope": "QA only; not included in the application DEB",
+        "upstream_function_key_fix": "https://github.com/jordansissel/xdotool/releases/tag/v4.20251130.1",
+        "upstream_followup_fixes": "https://github.com/jordansissel/xdotool/releases/tag/v4.20260303.1"
+      },
+      "production_checks_used_diagnostic_preload": false,
+      "old_tool_rejected_before_GUI_launch": true,
+      "systems": {
+        "resolute": {
+          "passed": true,
+          "checks": {
+            "startup": {
+              "passed": true,
+              "window_id": "4194311",
+              "title": "source \u2014 Winix Explorer",
+              "active_window": "4194311",
+              "focus_window": "4194311"
+            },
+            "copy": {
+              "passed": true,
+              "bytes_verified": true
+            },
+            "rename": {
+              "passed": true
+            },
+            "cut-clipboard": {
+              "passed": true,
+              "uri": "file://$FIXTURE/destination/renamed.txt",
+              "cut_flag": "1"
+            },
+            "move": {
+              "passed": true,
+              "bytes_verified": true
+            },
+            "delete": {
+              "passed": true,
+              "original_fixture_preserved": true
+            }
+          },
+          "rename_route": "F2",
+          "input_tool_version": "xdotool version 4.20260303.1",
+          "system_packages": [
+            "libxdo3:amd64\t1:3.20160805.1-5.1build1",
+            "xdotool\t1:3.20160805.1-5.1build1",
+            "xkb-data\t2.46-2"
+          ],
+          "payload_identity": {
+            "sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+            "payload_files": 523,
+            "mismatches": []
+          }
+        },
+        "stonking": {
+          "passed": true,
+          "checks": {
+            "startup": {
+              "passed": true,
+              "window_id": "4194311",
+              "title": "source \u2014 Winix Explorer",
+              "active_window": "4194311",
+              "focus_window": "4194311"
+            },
+            "copy": {
+              "passed": true,
+              "bytes_verified": true
+            },
+            "rename": {
+              "passed": true
+            },
+            "cut-clipboard": {
+              "passed": true,
+              "uri": "file://$FIXTURE/destination/renamed.txt",
+              "cut_flag": "1"
+            },
+            "move": {
+              "passed": true,
+              "bytes_verified": true
+            },
+            "delete": {
+              "passed": true,
+              "original_fixture_preserved": true
+            }
+          },
+          "rename_route": "F2",
+          "input_tool_version": "xdotool version 4.20260303.1",
+          "system_packages": [
+            "libxdo3:amd64\t1:3.20160805.1-5.1build1",
+            "xdotool\t1:3.20160805.1-5.1build1",
+            "xkb-data\t2.48-1"
+          ],
+          "payload_identity": {
+            "sha256": "a757146daba37aab4bea880a420ce2be31eb4dc1204238333e0ad30bdf65d61e",
+            "payload_files": 523,
+            "mismatches": []
+          }
+        }
+      }
+    }
+  },
+  "last_verified_local": "2026-11-26T21:34:59.705157+01:00"
+}

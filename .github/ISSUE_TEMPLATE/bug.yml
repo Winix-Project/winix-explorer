@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible problem using non-sensitive examples.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Product/Beta version, exact package hash or source revision, component, distribution, Qt/KDE versions and X11/Wayland session.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and expected behavior
+      description: Use synthetic files. Remove personal paths, account names and credentials. Do not attach unreviewed documents or desktop captures.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Observed result and relevant logs
+      description: Redact private information before including any log excerpt.
+    validations:
+      required: true

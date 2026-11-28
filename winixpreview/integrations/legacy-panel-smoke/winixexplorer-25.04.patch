@@ -1,0 +1,153 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -89,6 +89,12 @@
+     GuiAddons
+ )
+ 
++option(WITH_WINIXPREVIEW "Build the independent WinixPreview panel" OFF)
++if(WITH_WINIXPREVIEW)
++    find_package(WinixPreview 0.1 CONFIG REQUIRED)
++    set(HAVE_WINIXPREVIEW TRUE)
++endif()
++
+ find_package(KF6UserFeedback ${KF6_MIN_VERSION})
+ set_package_properties(KF6UserFeedback
+         PROPERTIES TYPE OPTIONAL
+--- a/src/config-winixexplorer.h.cmake
++++ b/src/config-winixexplorer.h.cmake
+@@ -1,4 +1,5 @@
+ /** Set whether to build WinixExplorer with support for these technologies or not. */
++#cmakedefine01 HAVE_WINIXPREVIEW
+ #cmakedefine01 HAVE_BALOO
+ #cmakedefine01 HAVE_KUSERFEEDBACK
+ #cmakedefine01 HAVE_PACKAGEKIT
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -484,6 +484,10 @@
+     )
+ endif()
+ 
++if(HAVE_WINIXPREVIEW)
++    target_link_libraries(winixexplorerstatic WinixPreview::Widgets)
++endif()
++
+ add_executable(winixexplorer)
+ 
+ target_sources(winixexplorer PRIVATE
+--- a/src/winixexplorermainwindow.cpp
++++ b/src/winixexplorermainwindow.cpp
+@@ -7,6 +7,15 @@
+  */
+ 
+ #include "winixexplorermainwindow.h"
++
++#if HAVE_WINIXPREVIEW
++#include <winixpreview/previewwidget.h>
++#include <KIO/PreviewJob>
++#include <KPluginMetaData>
++#include <QMimeDatabase>
++#include <QMimeType>
++#include <QMap>
++#endif
+ 
+ #include "admin/workerintegration.h"
+ #include "winixexplorer_generalsettings.h"
+@@ -2232,6 +2241,67 @@
+     lockLayoutAction->setActive(lock);
+     connect(lockLayoutAction, &KDualAction::triggered, this, &WinixExplorerMainWindow::togglePanelLockState);
+ 
++#if HAVE_WINIXPREVIEW
++    auto previewDock = new WinixExplorerDockWidget(i18nc("@title:window", "Quick Preview"));
++    previewDock->setObjectName(QStringLiteral("winixPreviewDock"));
++    previewDock->setLocked(lock);
++    previewDock->setAllowedAreas(Qt::LeftDockWidgetArea | Qt::RightDockWidgetArea);
++    auto preview = new WinixPreview::PreviewWidget(previewDock);
++    previewDock->setWidget(preview);
++    addDockWidget(Qt::RightDockWidgetArea, previewDock);
++    previewDock->hide();
++    createPanelAction(QIcon::fromTheme(QStringLiteral("document-preview")), Qt::Key_F8,
++                      previewDock, QStringLiteral("show_winixpreview_panel"));
++
++    const auto syncPreview = [this, preview]() {
++        if (!m_activeViewContainer) {
++            preview->clear();
++            return;
++        }
++        const auto items = m_activeViewContainer->view()->selectedItems();
++        if (items.size() == 1 && !items.first().isDir()) {
++            // Resolve the same exact/inherited/wildcard provider as PreviewJob.
++            // The independent engine receives only a bounded selection hint.
++            const KConfigGroup config(KSharedConfig::openConfig(), QStringLiteral("PreviewSettings"));
++            const auto enabled = config.readEntry("Plugins", KIO::PreviewJob::defaultPlugins());
++            QMap<QString, QString> providers;
++            for (const auto &plugin : KIO::PreviewJob::availableThumbnailerPlugins()) {
++                if (!enabled.contains(plugin.pluginId())) { continue; }
++                for (const auto &mime : plugin.mimeTypes()) { providers.insert(mime, plugin.pluginId()); }
++            }
++            const auto mime = QMimeDatabase().mimeTypeForName(items.first().mimetype());
++            auto keys = QStringList{mime.name()};
++            keys.append(mime.allAncestors());
++            keys.append(mime.name().section(QLatin1Char('/'), 0, 0) + QStringLiteral("/*"));
++            QString provider;
++            for (const auto &key : keys) {
++                if (providers.contains(key)) { provider = providers.value(key); break; }
++            }
++            WinixPreview::VideoThumbnailPolicy policy;
++            if (provider == QStringLiteral("totem")) {
++                policy.selection = WinixPreview::VideoFrameSelection::Totem;
++            } else if (provider == QStringLiteral("ffmpegthumbs")) {
++                policy.selection = WinixPreview::VideoFrameSelection::FFmpegThumbs;
++                const KConfigGroup video(KSharedConfig::openConfig(QStringLiteral("ffmpegthumbsrc")), QStringLiteral("General"));
++                const auto positions = video.readEntry("sequenceSeekPercentages", QList<int>{20, 35, 50, 65, 80});
++                policy.seekPercentage = qBound(0, positions.isEmpty() ? 20 : positions.first(), 95);
++            }
++            preview->setVideoThumbnailPolicy(policy);
++            preview->setUrl(items.first().url());
++        } else {
++            preview->clear();
++        }
++    };
++    connect(this, &WinixExplorerMainWindow::selectionChanged, preview, syncPreview);
++    connect(this, &WinixExplorerMainWindow::urlChanged, preview, syncPreview);
++    connect(this, &WinixExplorerMainWindow::fileItemsChanged, preview, syncPreview);
++    connect(previewDock, &QDockWidget::visibilityChanged, preview, [syncPreview](bool visible) {
++        if (visible) {
++            syncPreview();
++        }
++    });
++#endif
++
+     // Setup "Information"
+     WinixExplorerDockWidget *infoDock = new WinixExplorerDockWidget(i18nc("@title:window", "Information"));
+     infoDock->setLocked(lock);
+@@ -2450,6 +2520,9 @@
+     panelsMenu->setPopupMode(QToolButton::InstantPopup);
+     const KActionCollection *ac = actionCollection();
+     panelsMenu->addAction(ac->action(QStringLiteral("show_places_panel")));
++#if HAVE_WINIXPREVIEW
++    panelsMenu->addAction(ac->action(QStringLiteral("show_winixpreview_panel")));
++#endif
+ #if HAVE_BALOO
+     panelsMenu->addAction(ac->action(QStringLiteral("show_information_panel")));
+ #endif
+--- a/src/kitemviews/kfileitemmodelrolesupdater.cpp
++++ b/src/kitemviews/kfileitemmodelrolesupdater.cpp
+@@ -733,9 +733,17 @@
+         const KFileItem item = *it;
+         const int index = m_model->index(item);
+ 
++        // Consume the change after taking it from the sort queue. The remaining
++        // roles are refreshed when startUpdating() schedules the item. It may
++        // be outside that batch, so waiting for a preview would repeat sorting.
++        const bool changed = m_changedItems.remove(item);
++        if (changed) {
++            m_finishedItems.remove(item);
++        }
++
+         // Continue if the sort role has already been determined for the
+         // item, and the item has not been changed recently.
+-        if (!m_changedItems.contains(item) && m_model->data(index).contains(m_model->sortRole())) {
++        if (index < 0 || (!changed && m_model->data(index).contains(m_model->sortRole()))) {
+             it = m_pendingSortRoleItems.erase(it);
+             continue;
+         }

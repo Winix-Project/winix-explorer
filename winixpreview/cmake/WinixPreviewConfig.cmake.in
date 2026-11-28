@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+find_dependency(Qt6 6.6 COMPONENTS Core Concurrent Gui Widgets)
+include("${CMAKE_CURRENT_LIST_DIR}/WinixPreviewTargets.cmake")

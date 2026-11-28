@@ -1,0 +1,48 @@
+--- a/src/xlsx/cells_reader.rs
++++ b/src/xlsx/cells_reader.rs
+@@ -184,6 +184,7 @@
+     styles: &'a [Style],
+     is_1904: bool,
+     dimensions: Dimensions,
++    right_to_left: bool,
+     row_index: u32,
+     col_index: u32,
+     buf: Vec<u8>,
+@@ -206,6 +207,7 @@
+     ) -> Result<Self, XlsxError> {
+         let mut buf = Vec::with_capacity(1024);
+         let mut dimensions = Dimensions::default();
++        let mut right_to_left = None;
+         let mut sh_type = None;
+         'xml: loop {
+             buf.clear();
+@@ -218,6 +220,9 @@
+                         }
+                         return Err(XlsxError::UnexpectedNode("dimension"));
+                     }
++                    "sheetView" if right_to_left.is_none() => {
++                        right_to_left = Some(matches!(e.raw_attr("rightToLeft")?, Some("1" | "true")));
++                    }
+                     "sheetData" => break,
+                     typ => {
+                         if sh_type.is_none() {
+@@ -242,6 +247,7 @@
+             styles,
+             is_1904,
+             dimensions,
++            right_to_left: right_to_left.unwrap_or(false),
+             row_index: 0,
+             col_index: 0,
+             buf: Vec::with_capacity(1024),
+@@ -254,6 +260,11 @@
+     /// Return the worksheet dimensions declared by the sheet XML.
+     pub fn dimensions(&self) -> Dimensions {
+         self.dimensions
++    }
++
++    /// Return the layout direction of the first worksheet view.
++    pub fn right_to_left(&self) -> bool {
++        self.right_to_left
+     }
+ 
+     /// Return the next cell value in XML stream order.

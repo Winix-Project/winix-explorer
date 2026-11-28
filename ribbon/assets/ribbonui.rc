@@ -1,0 +1,251 @@
+<?xml version="1.0"?>
+<!DOCTYPE gui SYSTEM "kpartgui.dtd">
+<gui name="winixexplorer" version="5">
+    <MenuBar>
+        <Menu name="file">
+            <Action name="new_menu" />
+            <Action name="file_new" />
+            <Action name="new_tab" />
+            <Action name="file_close" />
+            <Action name="undo_close_tab" />
+            <Separator/>
+            <Action name="add_to_places" />
+            <Separator/>
+            <Action name="renamefile" />
+            <Action name="duplicate" />
+            <Action name="movetotrash" />
+            <Action name="deletefile" />
+            <Separator/>
+            <Action name="show_target" />
+            <Separator/>
+            <Action name="properties" />
+        </Menu>
+        <Menu name="edit">
+            <Action name="edit_undo" />
+            <Separator />
+            <Action name="edit_cut" />
+            <Action name="edit_copy" />
+            <Action name="copy_location" />
+            <Action name="edit_paste" />
+            <Separator />
+            <Action name="show_filter_bar" />
+            <Action name="edit_find" />
+            <Separator />
+            <Action name="toggle_selection_mode" />
+            <Action name="copy_to_inactive_split_view" />
+            <Action name="move_to_inactive_split_view" />
+            <Action name="edit_select_all" />
+            <Action name="invert_selection" />
+        </Menu>
+        <Menu name="view">
+            <Action name="view_zoom_in"/>
+            <Action name="view_zoom_reset"/>
+            <Action name="view_zoom_out"/>
+            <Separator/>
+            <Action name="sort" />
+            <Action name="view_mode" />
+            <Action name="additional_info" />
+            <Action name="show_preview" />
+            <Action name="group_by" />
+            <Action name="show_hidden_files" />
+            <Action name="act_as_admin" />
+            <Separator/>
+            <Action name="split_view_menu" />
+            <Action name="popout_split_view" />
+            <Action name="split_stash" />
+            <Action name="view_redisplay" />
+            <Action name="stop" />
+            <Separator/>
+            <Action name="panels" />
+            <Menu name="location_bar" icon="edit-select-text">
+                <text context="@title:menu">Location Bar</text>
+                <Action name="editable_location" />
+                <Action name="replace_location" />
+            </Menu>
+            <Separator/>
+            <Action name="view_properties" />
+        </Menu>
+        <Menu name="go">
+            <Action name="bookmarks" />
+            <Action name="closed_tabs" />
+        </Menu>
+        <Menu name="tools">
+            <Action name="open_preferred_search_tool" />
+            <Action name="open_terminal" />
+            <Action name="open_terminal_here" />
+            <Action name="compare_files" />
+            <Action name="change_remote_encoding" />
+        </Menu>
+    </MenuBar>
+    <State name="new_file" >
+        <disable>
+            <Action name="edit_undo" />
+            <Action name="edit_redo" />
+            <Action name="edit_cut" />
+            <Action name="renamefile" />
+            <Action name="movetotrash" />
+            <Action name="deletefile" />
+            <Action name="invert_selection" />
+            <Separator/>
+            <Action name="go_back" />
+            <Action name="go_forward" />
+        </disable>
+    </State>
+    <State name="has_selection" >
+        <enable>
+            <Action name="invert_selection" />
+        </enable>
+    </State>
+    <State name="has_no_selection" >
+        <disable>
+            <Action name="delete_shortcut" />
+            <Action name="invert_selection" />
+        </disable>
+    </State>
+    <ToolBar noMerge="1" name="ribbonView">
+        <text context="@title:menu">Ribbon – View</text>
+        <Action name="ribbon_panes" />
+        <Action name="show_winixpreview_panel" />
+        <Action name="show_information_panel" />
+        <Action name="ribbon_icon_size_256" />
+        <Action name="ribbon_icon_size_16" />
+        <Action name="ribbon_tiles" />
+        <Action name="ribbon_icon_size_96" />
+        <Action name="compact" />
+        <Action name="ribbon_content" />
+        <Action name="ribbon_icon_size_48" />
+        <Action name="explorer_details" />
+        <Action name="details" />
+        <Action name="sort" />
+        <Action name="ribbon_group_by" />
+        <Action name="additional_info" />
+        <Action name="ribbon_fit_columns" />
+        <Action name="ribbon_selection_markers" />
+        <Action name="ribbon_extensions" />
+        <Action name="show_hidden_files" />
+        <Action name="ribbon_compact_density" />
+        <Action name="options_configure" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonHome">
+        <text context="@title:menu">Ribbon – Home</text>
+        <Action name="add_to_places" />
+        <Action name="edit_copy" />
+        <Action name="edit_paste" />
+        <Action name="edit_cut" />
+        <Action name="copy_location" />
+        <Action name="ribbon_paste_shortcut" />
+        <Action name="ribbon_move_to" />
+        <Action name="ribbon_copy_to" />
+        <Action name="movetotrash" />
+        <Action name="renamefile" />
+        <Action name="create_dir" />
+        <Action name="new_menu" />
+        <Action name="properties" />
+        <Action name="ribbon_open_selection" />
+        <Action name="ribbon_open_with" />
+        <Action name="edit_select_all" />
+        <Action name="ribbon_select_none" />
+        <Action name="invert_selection" />
+        <Action name="toggle_filter" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonFile">
+        <text context="@title:menu">Ribbon – File</text>
+        <Action name="file_new" />
+        <Action name="new_tab" />
+        <Action name="open_terminal_here" />
+        <Action name="options_configure" />
+        <Action name="options_configure_toolbars" />
+        <Action name="options_show_menubar" />
+        <Action name="file_quit" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonShare">
+        <text context="@title:menu">Ribbon – Share</text>
+        <Action name="ribbon_share" />
+        <Action name="ribbon_email" />
+        <Action name="ribbon_compress" />
+        <Action name="ribbon_specific_people" />
+        <Action name="ribbon_advanced_security" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonComputer">
+        <text context="@title:menu">Ribbon – Computer</text>
+        <Action name="thispc_add_folder" />
+        <Action name="thispc_add_network_location" />
+        <Action name="thispc_add_encrypted_container" />
+        <Action name="thispc_add_encrypted_drive" />
+        <Action name="thispc_properties" />
+        <Action name="thispc_manage_disks" />
+        <Action name="thispc_refresh" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_network">
+        <text context="@title:menu">Ribbon – Network</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_recycle-bin">
+        <text context="@title:menu">Ribbon – Recycle Bin Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_search">
+        <text context="@title:menu">Ribbon – Search Tools</text>
+        <Action name="ribbon_search_tools" />
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_drive">
+        <text context="@title:menu">Ribbon – Drive Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_picture">
+        <text context="@title:menu">Ribbon – Picture Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_music">
+        <text context="@title:menu">Ribbon – Music Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_video">
+        <text context="@title:menu">Ribbon – Video Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_compressed">
+        <text context="@title:menu">Ribbon – Compressed Folder Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_disc-image">
+        <text context="@title:menu">Ribbon – Disc Image Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_shortcut">
+        <text context="@title:menu">Ribbon – Shortcut Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_application">
+        <text context="@title:menu">Ribbon – Application Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_library">
+        <text context="@title:menu">Ribbon – Library Tools</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="ribbonContext_homegroup">
+        <text context="@title:menu">Ribbon – HomeGroup</text>
+    </ToolBar>
+    <ToolBar noMerge="1" name="mainToolBar" iconSize="16" iconText="IconOnly">
+        <text context="@title:menu">Ribbon – Navigation</text>
+        <Action name="go_back" />
+        <Action name="go_forward" />
+        <Action name="ribbon_history" />
+        <Action name="go_up" />
+        <Action name="url_navigators" />
+        <Action name="ribbon_address_history" />
+        <Action name="view_redisplay" />
+        <Action name="ribbon_copy_folder_path" />
+        <Action name="ribbon_search_box" />
+    </ToolBar>
+    <ActionProperties scheme="Default">
+        <Action priority="0" name="go_back"/>
+        <Action priority="0" name="go_forward"/>
+        <Action priority="0" name="go_up"/>
+        <Action priority="0" name="go_home"/>
+        <Action priority="0" name="stop"/>
+        <Action priority="0" name="icons"/>
+        <Action priority="0" name="compact"/>
+        <Action priority="0" name="explorer_details"/>
+        <Action priority="0" name="details"/>
+        <Action priority="0" name="view_mode" />
+        <Action priority="0" name="view_zoom_in"/>
+        <Action priority="0" name="view_zoom_reset"/>
+        <Action priority="0" name="view_zoom_out"/>
+        <Action priority="0" name="edit_cut"/>
+        <Action priority="0" name="edit_copy"/>
+        <Action priority="0" name="edit_paste"/>
+        <Action priority="0" name="toggle_search"/>
+        <Action priority="0" name="toggle_filter"/>
+    </ActionProperties>
+</gui>

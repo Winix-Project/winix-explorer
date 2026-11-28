@@ -1,0 +1,7 @@
+/build*/
+/install*/
+/runtime/
+*.user
+__pycache__/
+/work/
+/dist/

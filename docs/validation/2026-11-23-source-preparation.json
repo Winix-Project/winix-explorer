@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "completed_at": "2026-11-23T16:07:07.804107+01:00",
+  "scope": "Public-source preparation; local source-only Debian 13 validation, no published revision",
+  "platform": {
+    "distribution": "Debian 13",
+    "architecture": "amd64",
+    "isolation": "Fresh official Debian package filesystem in an unprivileged Linux namespace; no host development prefix or desktop session reused",
+    "key_packages": {
+      "bubblewrap": "0.12.0-1~deb13u1",
+      "cmake": "3.31.6-2",
+      "libkf6kio-dev": "6.13.0-6",
+      "plasma-integration": "6.3.6-1",
+      "qt6-base-dev": "6.8.2+dfsg-9+deb13u2"
+    },
+    "rust": "1.91.1"
+  },
+  "component_builds": {
+    "host": "passed",
+    "this-pc": "passed",
+    "ribbon": "passed",
+    "explorer-experience": "passed",
+    "context-menu": "passed",
+    "winixpreview": "passed",
+    "winixpreview-plugin": "passed"
+  },
+  "verification": {
+    "publication_tool_tests": {
+      "passed": 11,
+      "failed": 0
+    },
+    "ctest_suites": {
+      "components": 10,
+      "selected_host": 5,
+      "preview_protocol_settings": 2,
+      "failed": 0
+    },
+    "open_with_scenarios": {
+      "passed": 8,
+      "failed": 0
+    },
+    "fresh_host_source": {
+      "effective_files_compiled_source": 941,
+      "effective_files_fresh_source": 941,
+      "different": []
+    },
+    "workflow_syntax": "actionlint 1.7.12: passed",
+    "host_package": "Built, inspected and version/loader checked; not installed into a clean desktop"
+  },
+  "privacy": {
+    "historical_non_work_capture_images_excluded": 448,
+    "other_ignored_jpeg_test_files": 6,
+    "personal_photo_files_in_public_source": 0,
+    "project_video_files_found": 0,
+    "new_winix_product_screenshots": "deferred",
+    "upstream_manual_binary_sections_reviewed": 348
+  },
+  "limits": [
+    "The GitHub workflow has not run on GitHub; no repository was created or uploaded.",
+    "The host selection covers five suites, not the complete desktop matrix.",
+    "Sandboxed Preview runtime, real network/storage fixtures, native Wayland/X11 and clean desktop install/upgrade/removal remain release checks.",
+    "Private historical Word review was not opened, hashed, rendered or modified."
+  ]
+}

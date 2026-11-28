@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" viewBox="0 0 22 22">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="11" y1="15.484" x2="11" y2="18.543" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818990"/>
+      <stop offset="1" stop-color="#9fa8b0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.295" y1="9.367" x2="21.705" y2="9.367" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#555a5f"/>
+      <stop offset="1" stop-color="#4b4f53"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0.676" y1="2.485" x2="21.755" y2="15.552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3fe3e7"/>
+      <stop offset="1" stop-color="#066bbc"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="13.303" y1="17.244" x2="21.239" y2="17.244" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f6f6" stop-opacity="0.996"/>
+      <stop offset="1" stop-color="#ebebeb"/>
+    </linearGradient>
+  </defs>
+  <title>folder-open-recent.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g id="g10">
+      <path id="path6" d="M1.442 1.927 C0.806 1.927 0.295 2.439 0.295 3.074 L0.295 3.457 C0.295 2.821 0.806 2.31 1.442 2.31 L20.558 2.31 C21.194 2.31 21.705 2.821 21.705 3.457 L21.705 3.074 C21.705 2.439 21.194 1.927 20.558 1.927 Z" fill="#b8c2cc"/>
+      <g id="g9">
+        <polygon id="path7-2" points="6.667,18.16 15.333,18.16 16.353,19.309 5.647,19.309" fill="#bcc5cf"/>
+        <rect id="path8-9" x="9.471" y="15.57" width="3.058" height="2.973" fill="url(#linear-gradient-1)"/>
+        <rect id="path9-1" x="5.647" y="19.309" width="10.706" height="0.764" fill="#44484c" fill-opacity="0.996"/>
+      </g>
+      <path id="rect9" d="M1.442 2.103 L20.558 2.103 C21.191 2.103 21.705 2.617 21.705 3.251 L21.705 15.484 C21.705 16.118 21.191 16.632 20.558 16.632 L1.442 16.632 C0.809 16.632 0.295 16.118 0.295 15.484 L0.295 3.251 C0.295 2.617 0.809 2.103 1.442 2.103 Z" fill="url(#linear-gradient-2)"/>
+      <path id="rect10" d="M1.442 2.485 L20.558 2.485 C20.98 2.485 21.322 2.828 21.322 3.251 L21.322 15.484 C21.322 15.907 20.98 16.25 20.558 16.25 L1.442 16.25 C1.02 16.25 0.678 15.907 0.678 15.484 L0.678 3.251 C0.678 2.828 1.02 2.485 1.442 2.485 Z" fill="url(#linear-gradient-3)"/>
+    </g>
+    <g>
+      <circle cx="17.271" cy="17.244" r="3.968" fill="url(#linear-gradient-4)"/>
+      <path d="M13.668 14.994 C14.734 13.286 16.852 12.56 18.742 13.256 C20.632 13.952 21.773 15.879 21.476 17.87 C21.179 19.862 19.525 21.372 17.515 21.486 C15.504 21.601 13.69 20.289 13.168 18.343" fill="none" stroke="#56b60e" stroke-width="0.567" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13.303 15.259 L13.303 12.425 C13.303 12.268 13.43 12.141 13.586 12.141 L13.586 12.141 C13.743 12.141 13.87 12.268 13.87 12.425 L13.87 15.259 C13.87 15.416 13.743 15.543 13.586 15.543 L13.586 15.543 C13.43 15.543 13.303 15.416 13.303 15.259 Z" fill="#56b60e"/>
+      <path d="M13.586 14.976 L16.421 14.976 C16.577 14.976 16.704 15.103 16.704 15.259 L16.704 15.259 C16.704 15.416 16.577 15.543 16.421 15.543 L13.586 15.543 C13.43 15.543 13.303 15.416 13.303 15.259 L13.303 15.259 C13.303 15.103 13.43 14.976 13.586 14.976 Z" fill="#56b60e"/>
+      <path d="M17.271 17.527 L17.271 15.259 C17.271 15.103 17.398 14.976 17.555 14.976 L17.555 14.976 C17.711 14.976 17.838 15.103 17.838 15.259 L17.838 17.527 C17.838 17.684 17.711 17.811 17.555 17.811 L17.555 17.811 C17.398 17.811 17.271 17.684 17.271 17.527 Z" fill="#191919"/>
+      <path d="M18.958 19.344 L17.354 17.741 C17.244 17.63 17.244 17.451 17.354 17.34 L17.354 17.34 C17.465 17.229 17.645 17.229 17.755 17.34 L19.359 18.944 C19.469 19.054 19.469 19.234 19.359 19.344 L19.359 19.344 C19.248 19.455 19.069 19.455 18.958 19.344 Z" fill="#191919"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+[package]
+name = "winixpreview-docboss"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+
+[lib]
+path = "@docboss_source@/lib.rs"
+crate-type = ["staticlib"]
+
+[dependencies]
+docboss-core = { path = "@docboss_upstream@/crates/docboss-core" }
+docboss-font = { path = "@docboss_upstream@/crates/docboss-font" }
+docboss-layout = { path = "@docboss_upstream@/crates/docboss-layout" }
+docboss-render = { path = "@docboss_upstream@/crates/docboss-render" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

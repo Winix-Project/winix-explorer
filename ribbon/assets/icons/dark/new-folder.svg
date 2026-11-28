@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" color="#d9d9d9">
+  <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+  <g fill="none" stroke="#d9d9d9" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 17V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v2M2 17a2 2 0 0 0 2 2h7"/><circle fill="#4ac4fb" stroke="none" cx="17.5" cy="17" r="5"/><path stroke="#fff" d="M14.5 17h6m-3-3v6"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "distribution": "13",
+  "architecture": "amd64",
+  "suite": "trixie",
+  "mirror": "https://deb.debian.org/debian",
+  "tests": {
+    "host": ["recyclebintranslationtest", "recyclebintranslationcposixtest", "sortdirectiontest", "viewpropertiestest", "sidebarlayouttest", "defaultsettingstest", "detailsheadertest", "thispcbreadcrumbsettingstest", "thispcappearancetest", "renamestyletest", "iconselectionsettingstest", "experiencesettingstest", "samefolderpastesettingtest", "windowtitlebartest", "startupactivationtest", "packagekittransactiontest", "autoactivationdelaytest"],
+    "this-pc": ["driveletterstest", "thispcmodeltest", "thispcmenuactionstest", "networklocationactionstest", "networkmountstest", "networkmounthelpertest"],
+    "explorer-experience": ["experience-checksums", "experience-colors", "experience-scrollbars", "experience-tabs"],
+    "winixpreview": ["protocol", "settings", "markdown-model", "bubblewrap-version"]
+  },
+  "desktop_checks": ["preview-sandbox", "wayland-startup", "installed-chooser"],
+  "allowed_case_skips": {
+    "host/sortdirectiontest": ["SortDirectionTest::processPreferences()"],
+    "host/viewpropertiestest": ["ViewPropertiesTest::testExtendedAttributeFull()"],
+    "host/iconselectionsettingstest": ["IconSelectionSettingsTest::savedPreference()"],
+    "host/experiencesettingstest": ["ExperienceSettingsTest::savedPreference()", "ExperienceSettingsTest::savedAltPreference()", "ExperienceSettingsTest::savedCreationNamingPreference()"],
+    "host/samefolderpastesettingtest": ["SameFolderPasteSettingTest::savedPreference()"]
+  },
+  "runtime_test_packages": ["ca-certificates", "locales", "python3", "libqt6test6", "qt6-wayland", "xvfb", "python3-gi", "gir1.2-gtk-3.0", "breeze", "breeze-icon-theme"],
+  "documented_optional_checks": ["live SMB/SFTP fixtures", "privileged storage devices", "interactive file operations", "browser and Virtual Machine Manager fixtures", "Qt 5", "application sandbox grants", "other distributions and architectures"]
+}

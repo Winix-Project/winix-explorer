@@ -1,0 +1,584 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Winix Explorer Context Menu 0.1.0\n"
+"PO-Revision-Date: 2026-11-18 18:30+0100\n"
+"Last-Translator: Winix Explorer contributors\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+msgctxt "Menu command"
+msgid "Ribbon – Navigation"
+msgstr "الشريط – التنقّل"
+
+msgctxt "Menu command"
+msgid "Show Drive Letters"
+msgstr "أظهر حروف الأقراص"
+
+msgctxt "Menu command"
+msgid "Show Linux Device Names"
+msgstr "أظهر أسماء أجهزة لينكس"
+
+msgctxt "Menu command"
+msgid "Add Encrypted Container File"
+msgstr "أضف ملف حاوية مشفّرة"
+
+msgctxt "Menu command"
+msgid "Add Encrypted Drive or Partition"
+msgstr "أضف قرصًا أو قسمًا مشفّرًا"
+
+msgctxt "Menu command"
+msgid "Add Folder"
+msgstr "أضف مجلدًا"
+
+msgctxt "Menu command"
+msgid "Add Network Location"
+msgstr "أضف مكان شبكة"
+
+msgctxt "Menu command"
+msgid "Add a network location"
+msgstr "أضف مكان شبكة"
+
+msgctxt "Menu command"
+msgid "Assign Tags"
+msgstr "أسند وسومًا"
+
+msgctxt "Menu command"
+msgid "Audio"
+msgstr "صوت"
+
+msgctxt "Menu command"
+msgid "Automatic Column Widths"
+msgstr "عروض أعمدة تلقائية"
+
+msgctxt "Menu command"
+msgid "Cancel"
+msgstr "ألغِ"
+
+msgctxt "Menu command"
+msgid "Change Drive Letter"
+msgstr "غيّر حرف القرص"
+
+msgctxt "Menu command"
+msgid "Clear"
+msgstr "امسح"
+
+msgctxt "Menu command"
+msgid "Collapse Ribbon"
+msgstr "اطوِ الشريط"
+
+msgctxt "Menu command"
+msgid "Comment"
+msgstr "التعليق"
+
+msgctxt "Menu command"
+msgid "Condensed Date"
+msgstr "تاريخ مختصر"
+
+msgctxt "Menu command"
+msgid "Configure Recycle Bin…"
+msgstr "اضبط سلة المهملات…"
+
+msgctxt "Menu command"
+msgid "Configure…"
+msgstr "اضبط…"
+
+msgctxt "Menu command"
+msgid "Connect"
+msgstr "اتصل"
+
+msgctxt "Menu command"
+msgid "Content"
+msgstr "محتوى"
+
+msgctxt "Menu command"
+msgid "Copy"
+msgstr "انسخ"
+
+msgctxt "Menu command"
+msgid "Copy Here"
+msgstr "انسخ هنا"
+
+msgctxt "Menu command"
+msgid "Copy Local Path"
+msgstr "انسخ المسار المحلي"
+
+msgctxt "Menu command"
+msgid "Copy Network Address"
+msgstr "انسخ عنوان الشبكة"
+
+msgctxt "Menu command"
+msgid "Copy To"
+msgstr "انسخ إلى"
+
+msgctxt "Menu command"
+msgid "Copy as path"
+msgstr "انسخ المسار"
+
+msgctxt "Menu command"
+msgid "Copy to Other View"
+msgstr "انسخ إلى العرض الآخر"
+
+msgctxt "Menu command"
+msgid "Copy to Other View…"
+msgstr "انسخ إلى العرض الآخر…"
+
+msgctxt "Menu command"
+msgid "Create a desktop shortcut (.desktop) to each original item."
+msgstr "أنشئ اختصار سطح مكتب (.desktop) لكل عنصر أصلي."
+
+msgctxt "Menu command"
+msgid "Create a filesystem symbolic link to each original item."
+msgstr "أنشئ رابطًا رمزيًا في نظام الملفات لكل عنصر أصلي."
+
+msgctxt "Menu command"
+msgid "Create shortcut"
+msgstr "أنشئ اختصارًا"
+
+msgctxt "Menu command"
+msgid "Create shortcut here"
+msgstr "أنشئ اختصارًا هنا"
+
+msgctxt "Menu command"
+msgid "Custom Column Widths"
+msgstr "عروض أعمدة مخصصة"
+
+msgctxt "Menu command"
+msgid "Cut"
+msgstr "قصّ"
+
+msgctxt "Menu command"
+msgid "Date accessed"
+msgstr "تاريخ الوصول"
+
+msgctxt "Menu command"
+msgid "Date created"
+msgstr "تاريخ الإنشاء"
+
+msgctxt "Menu command"
+msgid "Date deleted"
+msgstr "تاريخ الحذف"
+
+msgctxt "Menu command"
+msgid "Date modified"
+msgstr "تاريخ التعديل"
+
+msgctxt "Menu command"
+msgid "Delete Permanently"
+msgstr "احذف نهائيًا"
+
+msgctxt "Menu command"
+msgid "Details"
+msgstr "تفاصيل"
+
+msgctxt "Menu command"
+msgid "Details Tree"
+msgstr "تفاصيل شجرية"
+
+msgctxt "Menu command"
+msgid "Disconnect"
+msgstr "اقطع الاتصال"
+
+msgctxt "Menu command"
+msgid "Document"
+msgstr "مستند"
+
+msgctxt "Menu command"
+msgid "Duplicate Here"
+msgstr "كرّر هنا"
+
+msgctxt "Menu command"
+msgid "Edit Connection Settings…"
+msgstr "حرّر إعدادات الاتصال…"
+
+msgctxt "Menu command"
+msgid "Edit Folder…"
+msgstr "حرّر المجلد…"
+
+msgctxt "Menu command"
+msgid "Edit Network Drive…"
+msgstr "حرّر محرك الشبكة…"
+
+msgctxt "Menu command"
+msgid "Edit Network Shortcut…"
+msgstr "حرّر اختصار الشبكة…"
+
+msgctxt "Menu command"
+msgid "Eject"
+msgstr "أخرج"
+
+msgctxt "Menu command"
+msgid "Empty Recycle Bin"
+msgstr "أفرغ سلة المهملات"
+
+msgctxt "Menu command"
+msgid "Excel Worksheet (.xlsx)"
+msgstr "ورقة عمل إكسل (.xlsx)"
+
+msgctxt "Menu command"
+msgid "Extra large icons"
+msgstr "أيقونات كبيرة جدًا"
+
+msgctxt "Menu command"
+msgid "File Extension"
+msgstr "امتداد الملف"
+
+msgctxt "Menu command"
+msgid "Folder"
+msgstr "مجلد"
+
+msgctxt "Menu command"
+msgid "Folders First"
+msgstr "المجلدات أولًا"
+
+msgctxt "Menu command"
+msgid "Forget File"
+msgstr "انسَ الملف"
+
+msgctxt "Menu command"
+msgid "Forget Location"
+msgstr "انسَ المكان"
+
+msgctxt "Menu command"
+msgid "Give access to"
+msgstr "امنح صلاحية الوصول"
+
+msgctxt "Menu command"
+msgid "Group By"
+msgstr "جمّع حسب"
+
+msgctxt "Menu command"
+msgid "Group by"
+msgstr "جمّع حسب"
+
+msgctxt "Menu command"
+msgid "Hidden Files Last"
+msgstr "الملفات المخفية أخيرًا"
+
+msgctxt "Menu command"
+msgid "Hide"
+msgstr "أخفِ"
+
+msgctxt "Menu command"
+msgid "Hide Section"
+msgstr "أخفِ القسم"
+
+msgctxt "Menu command"
+msgid "Image"
+msgstr "صورة"
+
+msgctxt "Menu command"
+msgid "Large icons"
+msgstr "أيقونات كبيرة"
+
+msgctxt "Menu command"
+msgid "Limit to Home Directory"
+msgstr "اقتصر على مجلد المنزل"
+
+msgctxt "Menu command"
+msgid "Link Here"
+msgstr "أنشئ رابطًا هنا"
+
+msgctxt "Menu command"
+msgid "List"
+msgstr "قائمة"
+
+msgctxt "Menu command"
+msgid "Lock Panels"
+msgstr "اقفل اللوحات"
+
+msgctxt "Menu command"
+msgid "Lock Volume"
+msgstr "اقفل الوحدة"
+
+msgctxt "Menu command"
+msgid "Medium icons"
+msgstr "أيقونات متوسطة"
+
+msgctxt "Menu command"
+msgid "Mount"
+msgstr "اربط"
+
+msgctxt "Menu command"
+msgid "Move Here"
+msgstr "انقل هنا"
+
+msgctxt "Menu command"
+msgid "Move To"
+msgstr "انقل إلى"
+
+msgctxt "Menu command"
+msgid "Move to Other View"
+msgstr "انقل إلى العرض الآخر"
+
+msgctxt "Menu command"
+msgid "Move to Other View…"
+msgstr "انقل إلى العرض الآخر…"
+
+msgctxt "Menu command"
+msgid "Move to Recycle Bin"
+msgstr "انقل إلى سلة المهملات"
+
+msgctxt "Menu command"
+msgid "Name"
+msgstr "الاسم"
+
+msgctxt "Menu command"
+msgid "New"
+msgstr "جديد"
+
+msgctxt "Menu command"
+msgid "None"
+msgstr "بلا"
+
+msgctxt "Menu command"
+msgid "Open"
+msgstr "افتح"
+
+msgctxt "Menu command"
+msgid "Open KDE Partition Manager"
+msgstr "افتح مدير أقسام كيدي"
+
+msgctxt "Menu command"
+msgid "Open as Administrator"
+msgstr "افتح كمدير"
+
+msgctxt "Menu command"
+msgid "Open file location"
+msgstr "افتح مكان الملف"
+
+msgctxt "Menu command"
+msgid "Open file location in new tab"
+msgstr "افتح مكان الملف في لسان جديد"
+
+msgctxt "Menu command"
+msgid "Open file location in new window"
+msgstr "افتح مكان الملف في نافذة جديدة"
+
+msgctxt "Menu command"
+msgid "Open folder location"
+msgstr "افتح مكان المجلد"
+
+msgctxt "Menu command"
+msgid "Open in KDE Partition Manager"
+msgstr "افتح في مدير أقسام كيدي"
+
+msgctxt "Menu command"
+msgid "Open in New Tab"
+msgstr "افتح في لسان جديد"
+
+msgctxt "Menu command"
+msgid "Open in New Tabs"
+msgstr "افتح في ألسنة جديدة"
+
+msgctxt "Menu command"
+msgid "Open in New Window"
+msgstr "افتح في نافذة جديدة"
+
+msgctxt "Menu command"
+msgid "Open in Split View"
+msgstr "افتح في عرض منقسم"
+
+msgctxt "Menu command"
+msgid "Open in Terminal"
+msgstr "افتح في الطرفية"
+
+msgctxt "Menu command"
+msgid "Open in new tab"
+msgstr "افتح في لسان جديد"
+
+msgctxt "Menu command"
+msgid "Open in new window"
+msgstr "افتح في نافذة جديدة"
+
+msgctxt "Menu command"
+msgid "Open with"
+msgstr "افتح باستخدام"
+
+msgctxt "Menu command"
+msgid "Other"
+msgstr "أخرى"
+
+msgctxt "Menu command"
+msgid "Paste"
+msgstr "ألصق"
+
+msgctxt "Menu command"
+msgid "Path"
+msgstr "المسار"
+
+msgctxt "Menu command"
+msgid "Permissions"
+msgstr "الصلاحيات"
+
+msgctxt "Menu command"
+msgid "Pin to Places"
+msgstr "ثبّت في الأماكن"
+
+msgctxt "Menu command"
+msgid "Pin to Start"
+msgstr "ثبّت في قائمة البدء"
+
+msgctxt "Menu command"
+msgid "PowerPoint Presentation (.pptx)"
+msgstr "عرض باوربوينت (.pptx)"
+
+msgctxt "Menu command"
+msgid "Properties"
+msgstr "الخصائص"
+
+msgctxt "Menu command"
+msgid "Rating"
+msgstr "التقييم"
+
+msgctxt "Menu command"
+msgid "Reconnect"
+msgstr "أعد الاتصال"
+
+msgctxt "Menu command"
+msgid "Redo"
+msgstr "أعد"
+
+msgctxt "Menu command"
+msgid "Refresh"
+msgstr "حدّث"
+
+msgctxt "Menu command"
+msgid "Remove from Places"
+msgstr "أزل من الأماكن"
+
+msgctxt "Menu command"
+msgid "Rename"
+msgstr "غيّر الاسم"
+
+msgctxt "Menu command"
+msgid "Rename…"
+msgstr "غيّر الاسم…"
+
+msgctxt "Menu command"
+msgid "Restore"
+msgstr "استعد"
+
+msgctxt "Menu command"
+msgid "Ribbon Commands"
+msgstr "أوامر الشريط"
+
+msgctxt "Menu command"
+msgid "Ribbon Tabs"
+msgstr "ألسنة الشريط"
+
+msgctxt "Menu command"
+msgid "Safely Remove"
+msgstr "أزل بأمان"
+
+msgctxt "Menu command"
+msgid "Select All"
+msgstr "حدّد الكل"
+
+msgctxt "Menu command"
+msgid "Share"
+msgstr "شارك"
+
+msgctxt "Menu command"
+msgid "Show Hidden Files"
+msgstr "أظهر الملفات المخفية"
+
+msgctxt "Menu command"
+msgid "Show Network"
+msgstr "أظهر الشبكة"
+
+msgctxt "Menu command"
+msgid "Show Target"
+msgstr "أظهر الهدف"
+
+msgctxt "Menu command"
+msgid "Show This PC"
+msgstr "أظهر هذا الكمبيوتر"
+
+msgctxt "Menu command"
+msgid "Show item on hover"
+msgstr "أظهر العنصر عند التحويم"
+
+msgctxt "Menu command"
+msgid "Size"
+msgstr "الحجم"
+
+msgctxt "Menu command"
+msgid "Size All Columns to Fit"
+msgstr "اضبط عروض كل الأعمدة لتلائم المحتوى"
+
+msgctxt "Menu command"
+msgid "Size Column to Fit"
+msgstr "اضبط عرض العمود ليلائم المحتوى"
+
+msgctxt "Menu command"
+msgid "Small icons"
+msgstr "أيقونات صغيرة"
+
+msgctxt "Menu command"
+msgid "Sort By"
+msgstr "افرز حسب"
+
+msgctxt "Menu command"
+msgid "Sort by"
+msgstr "افرز حسب"
+
+msgctxt "Menu command"
+msgid "Tags"
+msgstr "الوسوم"
+
+msgctxt "Menu command"
+msgid "Text Document"
+msgstr "مستند نصي"
+
+msgctxt "Menu command"
+msgid "Tiles"
+msgstr "مربعات"
+
+msgctxt "Menu command"
+msgid "Type"
+msgstr "النوع"
+
+msgctxt "Menu command"
+msgid "Undo"
+msgstr "تراجع"
+
+msgctxt "Menu command"
+msgid "Unlock and Open in New Tab…"
+msgstr "فكّ القفل وافتح في لسان جديد…"
+
+msgctxt "Menu command"
+msgid "Unlock and Open in New Window…"
+msgstr "فكّ القفل وافتح في نافذة جديدة…"
+
+msgctxt "Menu command"
+msgid "Unlock and Open…"
+msgstr "فكّ القفل وافتح…"
+
+msgctxt "Menu command"
+msgid "Unmount"
+msgstr "افصل"
+
+msgctxt "Menu command"
+msgid "Video"
+msgstr "فيديو"
+
+msgctxt "Menu command"
+msgid "View"
+msgstr "العرض"
+
+msgctxt "Menu command"
+msgid "Word Document (.docx)"
+msgstr "مستند وورد (.docx)"
+
+msgid "File name:"
+msgstr "اسم الملف:"
+
+msgid "Enter a file name without a folder path."
+msgstr "أدخل اسم ملف دون مسار مجلد."
+
+msgid "The bundled template could not be read."
+msgstr "تعذّرت قراءة القالب المرفق."

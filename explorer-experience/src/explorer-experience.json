@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "explorer-experience",
+        "Name": "Explorer Experience",
+        "Description": "Appearance and interaction for Winix Explorer",
+        "Version": "0.3.0",
+        "License": "GPL-2.0-or-later"
+    }
+}

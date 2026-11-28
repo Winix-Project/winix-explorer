@@ -1,0 +1,59 @@
+{
+  "review": "2026-11-23: rendered icons inspected; embedded images are interface artwork, not personal media. Copyright/provenance remains in the icon attribution file.",
+  "embedded_svg_icons": {
+    "changes/additions/assets/icons/legacy-shortcuts/internet-web-browser.svg": "5bd98eb102eda2a55ad711af7efbe866300c1d5772295b89db38aa1d025a1051",
+    "changes/additions/assets/icons/mobile-devices/multimedia-player-apple-ipod-touch.svg": "88a633d450d142a98140adfc94983eafff43124b6eabc19d5121524a22cf8aba",
+    "changes/additions/assets/icons/optical-media/media-optical-audio.svg": "3b8f6e1026ee7e6ab32b3c0da988f66f3ac224181f1c066c4d7c5be5cbc946ab",
+    "changes/additions/assets/icons/optical-media/media-optical-data.svg": "bb86bc309c2836cc79e7e477ffec8f3fec1ce87ed602327f670e8339c60e1f25",
+    "changes/additions/assets/icons/optical-media/media-optical-dvd.svg": "ccb6a8d921371d63d0e34b92fd74a62a69d0fa5d163f2237ce494250eb18a583",
+    "changes/additions/assets/icons/optical-media/media-optical-recordable.svg": "fd4ded16f2f747ded788b5602dbe1cf2d148fb0d4758142f7dfc6661120f06fe",
+    "changes/additions/assets/icons/optical-media/media-optical.svg": "f14a16e58fbe9d6cbfc7bb664dbb2f4851dc07ea39810ff90aac1af29525f09c",
+    "changes/additions/assets/icons/places/Ddownload.svg": "ec39bf3a338e85cad2d5d21a01dd98f8c7b24f8a190688ef30346efe9fdcdfed",
+    "changes/additions/assets/icons/places/Music.svg": "ed934b948c7f1a6396542739d94e846b18d4649bf25b549c4c53286c28b5e4a0",
+    "changes/additions/assets/icons/places/Pictures.svg": "bf29211248703b46bebbf4171a9e32300895b0ed24cf3b7a3dfcffdfa84f709a",
+    "changes/additions/assets/icons/places/Videos.svg": "e263525771065254aed5bfad9581035bcea54396be639fd2b04041b9f518ab22",
+    "changes/additions/assets/icons/remote/network-server.svg": "950902e908b492659c67f2edae7b2522222e4680cdbf49234779c12d19cee27b",
+    "changes/additions/assets/icons/shortcuts/folder-download.svg": "ec39bf3a338e85cad2d5d21a01dd98f8c7b24f8a190688ef30346efe9fdcdfed",
+    "changes/additions/assets/icons/shortcuts/folder-templates.svg": "1001a398284258ed1069d6fab6eae50ae948d952ddf0852653f26206d4758ea3"
+  },
+  "raster_icons": {
+    "changes/additions/assets/branding/64-apps-org.winix.Explorer.png": "49446b8e28b37c2fa4775a7120aeda55beecbacd75de6fceba17a14d1c1e40e6",
+    "changes/additions/assets/branding/16-apps-org.winix.Explorer.png": "def5854c8785694c64326203a609e17b25ad5c5c58fdcbe4940077ace60f2529",
+    "changes/additions/assets/branding/256-apps-org.winix.Explorer.png": "2375f15b9f303b62e23e7b4e2601bb5321b224ce1bb386dc6c650b4b43477a4f",
+    "changes/additions/assets/branding/48-apps-org.winix.Explorer.png": "900e768c93cdb4367cbce991a9e44d327e80cf65965a3114e53851410bba74fc",
+    "changes/additions/assets/branding/22-apps-org.winix.Explorer.png": "3f0ba3bd83ac9749bb232ddea33a805b4a94b61715d15b6d85bb9f350b885d61",
+    "changes/additions/assets/branding/128-apps-org.winix.Explorer.png": "af70ed77641ba17896e7bf0846eea49bb3bf54acaa4ecad947ecf6aadbe0c0ee",
+    "changes/additions/assets/branding/24-apps-org.winix.Explorer.png": "8be7d64426474e01b4a55050af5f80aea445d348aca9d1aabc89f7cb02a72b02",
+    "changes/additions/assets/branding/512-apps-org.winix.Explorer.png": "e968abb9dfe193e71f63da89ae4ad01b7d29e58fbab51379cbdefd7432db84f9",
+    "changes/additions/assets/branding/32-apps-org.winix.Explorer.png": "77eca346ae5402e2b2804e6886228cfb99d7e14e62b6d48d7fd1b09502c63e6b"
+  },
+  "empty_office_templates": {
+    "context-menu/src/templates/blank.docx": "7ed21fab7fff77345e1e9e8483c36f280f8135658ca0beded48dc360bcc57ce3",
+    "context-menu/src/templates/blank.pptx": "fbe0220d5b95d77f43e56c39b5048b7f103d02bbe4dae984df6505674a65b2fd",
+    "context-menu/src/templates/blank.xlsx": "abf5279e476b41500366c5706946bb9787fc413c13331b0143030103bd40f836"
+  },
+  "host_patch_binary_sections_sha256": "ec33f478fbbe46885b2b51ddc31528b322e29a89cd05e12453781e8ed43df842",
+  "host_patch_media_review": "348 binary diff sections reviewed against the pinned Debian source: forward images match upstream or canonical attributed artwork; deleted binary paths exist in that verified upstream. These are upstream KDE manual images, not workstation captures.",
+  "readme_screenshots": {
+    "docs/images/screenshots/dolphin-folder-view.jpg": "cae9c8959071cd4e47269500605fac0a60af7d6bc98fb45ea1d8651e0b7aebf2",
+    "docs/images/screenshots/winix-explorer-folder-view.jpg": "d76b28aad085461c75ddbc5cf037e419317e2b360a440ee9c4a0558948dd8087",
+    "docs/images/screenshots/dolphin-context-menu.jpg": "f218d74d180dddd26e554b66ece5f4f1bff7adc5de699de87e81e6892238fcc1",
+    "docs/images/screenshots/winix-explorer-context-menu.jpg": "2713c4810d59cfda907bc48b78595ec648b02ed7fe1ee291d6d96c57327a1b3d",
+    "docs/images/screenshots/dolphin-docx-information.jpg": "5f222f9469a33594783522ce16c7ca2f10b22c890de16eb7da5a0511de69f8ff",
+    "docs/images/screenshots/winix-preview-docx.jpg": "91015095401ec905b98c652b29deaa173816f0e0558836862b2ddce6f176cc1b",
+    "docs/images/screenshots/winix-explorer-details-pane.jpg": "0b5dc17b91395c101053bff536d083132a1a274e1ab65c0c2e1c458564629524",
+    "docs/images/screenshots/winix-explorer-this-pc.jpg": "54886c1d2e0e3682b4c20b391b90dba74e1c1caaa5ef011d419806a8df803668"
+  },
+  "readme_screenshot_review": {
+    "reviewed_local": "2026-11-28T15:32:58.839491+01:00",
+    "scope": "Eight founder-supplied README captures; only these exact digests are approved.",
+    "content": "The founder replaced the flagged folder reference before inclusion. Reviewed captures contain no observed readable credential values. Visible account, path, tab and storage labels remain as supplied; no anonymization or UI regeneration is claimed.",
+    "metadata": "JPEG marker review accepts standard JFIF/ICC/Adobe headers and rejects EXIF, XMP, IPTC and comment metadata.",
+    "processing": "Byte-identical copies with descriptive filenames; original captures remain unchanged.",
+    "latest_replacement": {
+      "path": "docs/images/screenshots/dolphin-context-menu.jpg",
+      "reviewed_local": "2026-11-28T15:32:58.839491+01:00",
+      "processing": "Founder-supplied replacement copied byte-for-byte over the old public asset; README path retained."
+    }
+  }
+}

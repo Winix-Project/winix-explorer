@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Id": "context-menu",
+        "Name": "Context Menu",
+        "Description": "Windows 10 style context menus for Winix Explorer",
+        "Version": "0.1.0",
+        "License": "GPL-2.0-or-later"
+    }
+}

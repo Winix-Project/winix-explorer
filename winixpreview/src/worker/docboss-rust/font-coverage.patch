@@ -1,0 +1,42 @@
+--- a/crates/docboss-font/src/database.rs
++++ b/crates/docboss-font/src/database.rs
+@@ -45,4 +45,5 @@
+     matches: Mutex<HashMap<(String, bool, bool), Option<FontId>>>,
+     fallbacks: Mutex<HashMap<(char, bool, bool), Option<FontId>>>,
++    system_font_coverage: Option<fn(&Path, u32, char) -> bool>,
+ }
+ 
+@@ -437,4 +438,13 @@
+     }
+ 
++    /// Checks system font coverage using an external index before opening a face.
++    pub fn set_system_font_coverage(&mut self, coverage: fn(&Path, u32, char) -> bool) {
++        self.system_font_coverage = Some(coverage);
++        self.fallbacks
++            .get_mut()
++            .unwrap_or_else(PoisonError::into_inner)
++            .clear();
++    }
++
+     /// A face that has a glyph for `c`, for text the selected face lacks.
+     pub fn fallback(&self, c: char, bold: bool, italic: bool) -> Option<FontId> {
+@@ -452,8 +462,15 @@
+             .filter_map(|name| self.best_in(name, bold, italic));
+         let rest = (0..self.faces.len()).map(|i| FontId(i as u32));
+-        let found = preferred.chain(rest).take(MAX_FALLBACK_PROBES).find(|&id| {
+-            self.font(id)
+-                .is_some_and(|font| font.glyph_index(c).is_some())
+-        });
++        let found = preferred
++            .chain(rest)
++            .filter(|id| {
++                let face = &self.faces[id.0 as usize];
++                match (&face.source, self.system_font_coverage) {
++                    (Source::File(path), Some(covers)) => covers(path, face.index, c),
++                    _ => true,
++                }
++            })
++            .take(MAX_FALLBACK_PROBES)
++            .find(|&id| self.font(id).is_some_and(|font| font.glyph_index(c).is_some()));
+         self.fallbacks
+             .lock()

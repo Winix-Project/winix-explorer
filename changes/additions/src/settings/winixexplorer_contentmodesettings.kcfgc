@@ -1,0 +1,4 @@
+File=winixexplorer_contentmodesettings.kcfg
+ClassName=ContentModeSettings
+Singleton=yes
+Mutators=true

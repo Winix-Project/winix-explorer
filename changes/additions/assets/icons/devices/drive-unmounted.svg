@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <defs>
+    <style>
+      .cls-1{fill:#5f5f5f;opacity:0.29}
+      .cls-2{fill:url(#linear-gradient-1)}
+      .cls-3{fill:none;stroke:#fafafa;stroke-opacity:0.3;stroke-width:0.55}
+      .cls-4{fill:url(#linear-gradient-2)}
+      .cls-5{fill:url(#linear-gradient-3)}
+      .cls-6{fill:none;stroke:#282828;stroke-opacity:0.42;stroke-width:0.65}
+      .cls-7{fill:url(#radial-gradient-1)}
+      .cls-8{fill:url(#radial-gradient-2)}
+      .cls-9{fill:#b95700;opacity:0.75}
+      .cls-10{fill:url(#radial-gradient-3)}
+      .cls-11{fill:url(#linear-gradient-4);opacity:0.66}
+      .cls-12{fill:#f67400}
+    </style>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-0.75" y="53.25" width="129.5" height="46.5" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.75" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-1" x1="5.2" y1="32.2" x2="5.2" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d5d7d9"/>
+      <stop offset="0.1" stop-color="#e0e2e4"/>
+      <stop offset="1" stop-color="#e1e3e6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="3.7" y1="57.6" x2="3.7" y2="95.3" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#797979"/>
+      <stop offset="0.18" stop-color="#949494"/>
+      <stop offset="0.86" stop-color="#a4a4a4"/>
+      <stop offset="1" stop-color="#b5b5b5"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="7.5" y1="57.8" x2="7.5" y2="91.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#303030"/>
+      <stop offset="0.3" stop-color="#3f3f3f"/>
+      <stop offset="0.7" stop-color="#565656"/>
+      <stop offset="1" stop-color="#656565"/>
+    </linearGradient>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="12.1" y="59.9" width="29.8" height="29.8" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="1.8" color-interpolation-filters="linearRGB"/></filter>
+    <radialGradient id="radial-gradient-1" cx="27" cy="74.8" r="7.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f67400" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#f67400" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#e76d00" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#e36b00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="27" cy="74.8" r="6.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f67400" stop-opacity="0.87"/>
+      <stop offset="0.44" stop-color="#f67400" stop-opacity="0.55"/>
+      <stop offset="0.76" stop-color="#e76d00" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#e36b00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="25.895" cy="73.27" r="6.715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe6ce"/>
+      <stop offset="0.25" stop-color="#ffb775"/>
+      <stop offset="0.58" stop-color="#f67400"/>
+      <stop offset="0.88" stop-color="#df6800"/>
+      <stop offset="1" stop-color="#984700"/>
+    </radialGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="19.45" y="66.65" width="14.6" height="12.376" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="0.65" color-interpolation-filters="linearRGB"/></filter>
+    <linearGradient id="linear-gradient-4" x1="23.4" y1="70.6" x2="26.452" y2="76.31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.87"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <title>drive-harddisk.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g filter="url(#filter-1)">
+      <path d="M7.3 57.5 L120.7 57.5 C121.708 57.5 122.674 57.9 123.387 58.613 C124.1 59.326 124.5 60.292 124.5 61.3 L124.5 91.7 C124.5 92.708 124.1 93.674 123.387 94.387 C122.674 95.1 121.708 95.5 120.7 95.5 L7.3 95.5 C6.292 95.5 5.326 95.1 4.613 94.387 C3.9 93.674 3.5 92.708 3.5 91.7 L3.5 61.3 C3.5 59.201 5.201 57.5 7.3 57.5 Z" class="cls-1"/>
+    </g>
+    <path d="M5.2 58 L28.9 33.5 C29.9 32.633 30.967 32.2 32.1 32.2 L96 32.2 C97.267 32.2 98.367 32.7 99.3 33.7 L123.2 58 Z" class="cls-2"/>
+    <path d="M29.7 33.7 C30.567 32.967 31.433 32.6 32.3 32.6 L95.6 32.6 C97 32.6 98 32.967 98.6 33.7" class="cls-3"/>
+    <path d="M7.2 57.6 L120.7 57.6 C122.633 57.6 124.2 59.167 124.2 61.1 L124.2 91.8 C124.2 93.733 122.633 95.3 120.7 95.3 L7.2 95.3 C5.267 95.3 3.7 93.733 3.7 91.8 L3.7 61.1 C3.7 59.167 5.267 57.6 7.2 57.6 Z" class="cls-4"/>
+    <path d="M10.9 57.8 L117.1 57.8 C118.002 57.8 118.867 58.158 119.504 58.796 C120.142 59.433 120.5 60.298 120.5 61.2 L120.5 88 C120.5 88.902 120.142 89.767 119.504 90.404 C118.867 91.042 118.002 91.4 117.1 91.4 L10.9 91.4 C9.022 91.4 7.5 89.878 7.5 88 L7.5 61.2 C7.5 59.322 9.022 57.8 10.9 57.8 Z" class="cls-5"/>
+    <line x1="10.9" y1="58.1" x2="117.1" y2="58.1" class="cls-6"/>
+    <g filter="url(#filter-2)">
+      <circle cx="27" cy="74.8" r="7.5" class="cls-7"/>
+    </g>
+    <circle cx="27" cy="74.8" r="6.5" class="cls-8"/>
+    <circle cx="27" cy="74.8" r="4.8" class="cls-9"/>
+    <circle cx="27" cy="74.8" r="4.25" class="cls-10"/>
+    <g filter="url(#filter-3)">
+      <path d="M23.4 73.6 C23.9 71.3 25.4 70.6 27 70.6 C28.6 70.6 29.8 71.4 30.1 72.4 C29 72 27.9 72.5 27.4 73.7 C26.5 75.4 24.9 75.7 23.4 73.6 Z" class="cls-11"/>
+    </g>
+  </g>
+  <g id="Layer_2" data-name="Layer 2">
+    <path d="M116.29 20.95 L104.67 32.57 L98.86 26.76 L88.692 36.928 L106.122 54.358 L116.29 44.19 L110.48 38.38 L122.1 26.76 L122.1 23.855 C122.1 22.246 120.804 20.95 119.195 20.95 Z M79.977 45.643 L69.81 55.81 L75.62 61.62 L64 73.24 L64 76.145 C64 77.754 65.296 79.05 66.905 79.05 L69.81 79.05 L81.43 67.43 L87.24 73.24 L97.407 63.073 Z" class="cls-12"/>
+  </g>
+</svg>

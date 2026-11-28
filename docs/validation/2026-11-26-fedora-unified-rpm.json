@@ -1,0 +1,1073 @@
+{
+  "schema": 1,
+  "completed_local": "2026-11-27T00:28:49.025031+01:00",
+  "task": "One Fedora 41\u201345 x86_64 RPM, native Fedora 41 build, exact same binary on all five releases",
+  "status": "validated on all five tested Fedora releases",
+  "official_release": false,
+  "signed": false,
+  "uploaded": false,
+  "installed_on_workstation": false,
+  "commit": null,
+  "candidate": {
+    "filename": "winix-explorer-0.1.0-3.x86_64.rpm",
+    "sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+    "bytes": 24142078,
+    "version": "0.1.0-3",
+    "bundle": "work/packages/fedora-compatible-x86_64",
+    "same_file_on_every_target": true,
+    "baseline": "Fedora 41 with compatible repository updates"
+  },
+  "bundled": {
+    "ffmpeg": "7.1.5; five private shared libraries with complete matching source and licenses",
+    "bubblewrap": "0.13.1; existing private helper"
+  },
+  "system_managed": [
+    "glibc",
+    "libstdc++",
+    "Qt",
+    "KDE Frameworks",
+    "ImageMagick",
+    "Poppler",
+    "Ghostscript",
+    "dav1d",
+    "display/audio drivers",
+    "systemd",
+    "PackageKit daemon",
+    "polkit"
+  ],
+  "packagekit_client": "Own Qt D-Bus client; no PackageKit-Qt wrapper dependency",
+  "build": {
+    "native_target": 41,
+    "components": 7,
+    "required_suites": {
+      "case_skips": [
+        {
+          "cases": 1,
+          "component": "host",
+          "details": [
+            {
+              "case": "SortDirectionTest::processPreferences()",
+              "reason": "Run through the separate-process persistence test"
+            }
+          ],
+          "test": "sortdirectiontest"
+        },
+        {
+          "cases": 1,
+          "component": "host",
+          "details": [
+            {
+              "case": "ViewPropertiesTest::testExtendedAttributeFull()",
+              "reason": "File system supports metadata bigger than file system block size"
+            }
+          ],
+          "test": "viewpropertiestest"
+        },
+        {
+          "cases": 1,
+          "component": "host",
+          "details": [
+            {
+              "case": "IconSelectionSettingsTest::savedPreference()",
+              "reason": "Persistence subprocess only."
+            }
+          ],
+          "test": "iconselectionsettingstest"
+        },
+        {
+          "cases": 3,
+          "component": "host",
+          "details": [
+            {
+              "case": "ExperienceSettingsTest::savedPreference()",
+              "reason": "Persistence subprocess only."
+            },
+            {
+              "case": "ExperienceSettingsTest::savedAltPreference()",
+              "reason": "Persistence subprocess only."
+            },
+            {
+              "case": "ExperienceSettingsTest::savedCreationNamingPreference()",
+              "reason": "Persistence subprocess only."
+            }
+          ],
+          "test": "experiencesettingstest"
+        },
+        {
+          "cases": 1,
+          "component": "host",
+          "details": [
+            {
+              "case": "SameFolderPasteSettingTest::savedPreference()",
+              "reason": "Persistence subprocess only"
+            }
+          ],
+          "test": "samefolderpastesettingtest"
+        }
+      ],
+      "failed": 0,
+      "passed": 31,
+      "tests": [
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "startupactivationtest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "recyclebintranslationtest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "recyclebintranslationcposixtest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "detailsheadertest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "sortdirectiontest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "viewpropertiestest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "thispcbreadcrumbsettingstest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "thispcappearancetest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "defaultsettingstest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "renamestyletest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "iconselectionsettingstest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "experiencesettingstest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "samefolderpastesettingtest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "windowtitlebartest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "sidebarlayouttest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "packagekittransactiontest"
+        },
+        {
+          "component": "host",
+          "exit": 0,
+          "test": "autoactivationdelaytest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "driveletterstest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "thispcmodeltest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "thispcmenuactionstest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "networklocationactionstest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "networkmountstest"
+        },
+        {
+          "component": "this-pc",
+          "exit": 0,
+          "test": "networkmounthelpertest"
+        },
+        {
+          "component": "explorer-experience",
+          "exit": 0,
+          "test": "experience-checksums"
+        },
+        {
+          "component": "explorer-experience",
+          "exit": 0,
+          "test": "experience-colors"
+        },
+        {
+          "component": "explorer-experience",
+          "exit": 0,
+          "test": "experience-scrollbars"
+        },
+        {
+          "component": "explorer-experience",
+          "exit": 0,
+          "test": "experience-tabs"
+        },
+        {
+          "component": "winixpreview",
+          "exit": 0,
+          "test": "bubblewrap-version"
+        },
+        {
+          "component": "winixpreview",
+          "exit": 0,
+          "test": "protocol"
+        },
+        {
+          "component": "winixpreview",
+          "exit": 0,
+          "test": "settings"
+        },
+        {
+          "component": "winixpreview",
+          "exit": 0,
+          "test": "markdown-model"
+        }
+      ]
+    },
+    "python_tests": 91,
+    "abi": {
+      "target_fedora": 41,
+      "glibc_versions": [
+        "2.2.5",
+        "2.3",
+        "2.3.2",
+        "2.3.4",
+        "2.4",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.14",
+        "2.16",
+        "2.17",
+        "2.18",
+        "2.25",
+        "2.27",
+        "2.28",
+        "2.29",
+        "2.30",
+        "2.32",
+        "2.33",
+        "2.34",
+        "2.35",
+        "2.38"
+      ],
+      "qt_versions": [
+        "6.8"
+      ],
+      "ffmpeg_sonames": [
+        "libavcodec.so.61",
+        "libavformat.so.61",
+        "libavutil.so.59",
+        "libswresample.so.5",
+        "libswscale.so.8"
+      ]
+    },
+    "compiler_cache_retained": true,
+    "required_suites_environment": "Fedora 41 SDK on Fedora 41 KVM kernel, inotify enabled",
+    "source_manifest": "build-receipt.json",
+    "post_snapshot_changed_files": [
+      "docs/development-log.md",
+      "docs/fedora-packaging.md",
+      "docs/project-decisions.md",
+      "docs/testing.md",
+      "tools/build-fedora-package.py",
+      "tools/check-gui-file-operations.py"
+    ],
+    "post_snapshot_driver_fix": "Current resume driver retains prior RPMs in history before collecting new artifacts. Applied equivalently to active build cache; frozen source still rebuilds from a fresh work directory.",
+    "source_publication_check": {
+      "status": "passed",
+      "files_checked": 745,
+      "markdown_links_checked": 287,
+      "errors": [],
+      "changed_file_whitespace_check": "passed"
+    }
+  },
+  "targets": {
+    "41": {
+      "status": "passed",
+      "rpm_sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+      "kernel": "6.11.4-301.fc41.x86_64",
+      "runtime_versions": [
+        "winix-explorer-0.1.0-3.x86_64",
+        "qt6-qtbase-6.8.3-2.fc41.x86_64",
+        "kf6-kio-core-libs-6.18.0-1.fc41.x86_64",
+        "PackageKit-1.2.8-8.fc41.x86_64",
+        "systemd-256.7-1.fc41.x86_64",
+        "weston-14.0.1-2.fc41.x86_64"
+      ],
+      "elf_dependencies_checked": 26,
+      "addons_loaded": 5,
+      "payload_rpm_verify": "passed",
+      "x11_gui_checks": [
+        "startup",
+        "copy",
+        "F2 rename",
+        "cut clipboard",
+        "move",
+        "permanent delete"
+      ],
+      "native_wayland_startup": "passed; isolated headless Weston/Pixman compositor",
+      "preview_integration": {
+        "passed": 40,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codecs": {
+        "h264": {
+          "fixture_sha256": "6800b2991da9c217c8a14c58296e9067f99c9a9f778048feda787c752510203c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "fixture_sha256": "804da716af3be7b28b2b3667886987f01b190317a9b336275678af5848f6556c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "fixture_sha256": "8d75de39c6e56ed111fea1614756ddd48e3d90ef23c48e4ddf7fe92ea621092a",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "fixture_sha256": "eac1995f61e63198bc98c5c9ae85615dc90300a2d399a286ecb9baba2a91f1e5",
+          "inspect_exit": 0,
+          "passed": true
+        }
+      },
+      "chooser_qt_gtk": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "network_location_actions": {
+        "qt_cases": {
+          "passed": 14,
+          "failed": 0,
+          "skipped": 0
+        },
+        "backend": "inotify",
+        "fixtures": "Mock KIOFuse and local shortcut files; not live SMB/SFTP"
+      },
+      "autoactivation_timer_regression": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "sandbox": {
+        "uid": 1000,
+        "selinux": "Enforcing",
+        "seccomp": "2",
+        "no_new_privs": "1",
+        "cap_eff": "0000000000000000",
+        "network_namespace_separate": true,
+        "limits": {
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "cpu.max": "100000 100000"
+        },
+        "private_ffmpeg_libraries_loaded": 5,
+        "library_path_override": false
+      },
+      "packagekit": {
+        "install_fixture": "passed",
+        "remove_fixture": "passed",
+        "dependent_removal_guard": "passed; both fixture packages retained on rejected removal",
+        "scope": "Actual system PackageKit daemon: install, reject removal that would remove a dependent, remove dependent then target; root installer, desktop polkit prompt not exercised"
+      },
+      "lifecycle": {
+        "status": "passed",
+        "steps": [
+          {
+            "step": "after_install_and_runtime_tests",
+            "preserved_files": 368,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_reinstall",
+            "preserved_files": 368,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_remove",
+            "preserved_files": 368,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          }
+        ],
+        "stock_dolphin_files": 365,
+        "remaining_owned_paths": []
+      },
+      "upgrade_from_previous_native_candidate": {
+        "previous_sha256": "9f2c4206b70adfe2308d622afd73317c00a65d2d00dc19d33864fa2fdbbc0617",
+        "previous_version": "0.1.0-1.fc41",
+        "target_version": "0.1.0-3",
+        "force_downgrade_used": false
+      }
+    },
+    "42": {
+      "status": "passed",
+      "rpm_sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+      "kernel": "6.14.0-63.fc42.x86_64",
+      "runtime_versions": [
+        "winix-explorer-0.1.0-3.x86_64",
+        "qt6-qtbase-6.10.2-2.fc42.x86_64",
+        "kf6-kio-core-libs-6.25.0-1.fc42.x86_64",
+        "PackageKit-1.3.4-3.fc42.x86_64",
+        "systemd-257.3-7.fc42.x86_64",
+        "weston-14.0.1-3.fc42.x86_64"
+      ],
+      "elf_dependencies_checked": 26,
+      "addons_loaded": 5,
+      "payload_rpm_verify": "passed",
+      "x11_gui_checks": [
+        "startup",
+        "copy",
+        "F2 rename",
+        "cut clipboard",
+        "move",
+        "permanent delete"
+      ],
+      "native_wayland_startup": "passed; isolated headless Weston/Pixman compositor",
+      "preview_integration": {
+        "passed": 40,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codecs": {
+        "h264": {
+          "fixture_sha256": "6800b2991da9c217c8a14c58296e9067f99c9a9f778048feda787c752510203c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "fixture_sha256": "804da716af3be7b28b2b3667886987f01b190317a9b336275678af5848f6556c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "fixture_sha256": "8d75de39c6e56ed111fea1614756ddd48e3d90ef23c48e4ddf7fe92ea621092a",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "fixture_sha256": "eac1995f61e63198bc98c5c9ae85615dc90300a2d399a286ecb9baba2a91f1e5",
+          "inspect_exit": 0,
+          "passed": true
+        }
+      },
+      "chooser_qt_gtk": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "network_location_actions": {
+        "qt_cases": {
+          "passed": 14,
+          "failed": 0,
+          "skipped": 0
+        },
+        "backend": "inotify",
+        "fixtures": "Mock KIOFuse and local shortcut files; not live SMB/SFTP"
+      },
+      "autoactivation_timer_regression": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "sandbox": {
+        "uid": 1000,
+        "selinux": "Enforcing",
+        "seccomp": "2",
+        "no_new_privs": "1",
+        "cap_eff": "0000000000000000",
+        "network_namespace_separate": true,
+        "limits": {
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "cpu.max": "100000 100000"
+        },
+        "private_ffmpeg_libraries_loaded": 5,
+        "library_path_override": false
+      },
+      "packagekit": {
+        "install_fixture": "passed",
+        "remove_fixture": "passed",
+        "dependent_removal_guard": "passed; both fixture packages retained on rejected removal",
+        "scope": "Actual system PackageKit daemon: install, reject removal that would remove a dependent, remove dependent then target; root installer, desktop polkit prompt not exercised"
+      },
+      "lifecycle": {
+        "status": "passed",
+        "steps": [
+          {
+            "step": "after_install_and_runtime_tests",
+            "preserved_files": 370,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_reinstall",
+            "preserved_files": 370,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_remove",
+            "preserved_files": 370,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          }
+        ],
+        "stock_dolphin_files": 367,
+        "remaining_owned_paths": []
+      }
+    },
+    "43": {
+      "status": "passed",
+      "rpm_sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+      "kernel": "6.17.1-300.fc43.x86_64",
+      "runtime_versions": [
+        "winix-explorer-0.1.0-3.x86_64",
+        "qt6-qtbase-6.10.3-1.fc43.x86_64",
+        "kf6-kio-core-libs-6.30.0-1.fc43.x86_64",
+        "PackageKit-1.3.6-1.fc43.x86_64",
+        "systemd-258-1.fc43.x86_64",
+        "weston-14.0.2-2.fc43.x86_64"
+      ],
+      "elf_dependencies_checked": 26,
+      "addons_loaded": 5,
+      "payload_rpm_verify": "passed",
+      "x11_gui_checks": [
+        "startup",
+        "copy",
+        "F2 rename",
+        "cut clipboard",
+        "move",
+        "permanent delete"
+      ],
+      "native_wayland_startup": "passed; isolated headless Weston/Pixman compositor",
+      "preview_integration": {
+        "passed": 40,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codecs": {
+        "h264": {
+          "fixture_sha256": "6800b2991da9c217c8a14c58296e9067f99c9a9f778048feda787c752510203c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "fixture_sha256": "804da716af3be7b28b2b3667886987f01b190317a9b336275678af5848f6556c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "fixture_sha256": "8d75de39c6e56ed111fea1614756ddd48e3d90ef23c48e4ddf7fe92ea621092a",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "fixture_sha256": "eac1995f61e63198bc98c5c9ae85615dc90300a2d399a286ecb9baba2a91f1e5",
+          "inspect_exit": 0,
+          "passed": true
+        }
+      },
+      "chooser_qt_gtk": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "network_location_actions": {
+        "qt_cases": {
+          "passed": 14,
+          "failed": 0,
+          "skipped": 0
+        },
+        "backend": "inotify",
+        "fixtures": "Mock KIOFuse and local shortcut files; not live SMB/SFTP"
+      },
+      "autoactivation_timer_regression": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "sandbox": {
+        "uid": 1000,
+        "selinux": "Enforcing",
+        "seccomp": "2",
+        "no_new_privs": "1",
+        "cap_eff": "0000000000000000",
+        "network_namespace_separate": true,
+        "limits": {
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "cpu.max": "100000 100000"
+        },
+        "private_ffmpeg_libraries_loaded": 5,
+        "library_path_override": false
+      },
+      "packagekit": {
+        "install_fixture": "passed",
+        "remove_fixture": "passed",
+        "dependent_removal_guard": "passed; both fixture packages retained on rejected removal",
+        "scope": "Actual system PackageKit daemon: install, reject removal that would remove a dependent, remove dependent then target; root installer, desktop polkit prompt not exercised"
+      },
+      "lifecycle": {
+        "status": "passed",
+        "steps": [
+          {
+            "step": "after_install_and_runtime_tests",
+            "preserved_files": 371,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_reinstall",
+            "preserved_files": 371,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_remove",
+            "preserved_files": 371,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          }
+        ],
+        "stock_dolphin_files": 368,
+        "remaining_owned_paths": []
+      }
+    },
+    "44": {
+      "status": "passed",
+      "rpm_sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+      "kernel": "6.19.10-300.fc44.x86_64",
+      "runtime_versions": [
+        "winix-explorer-0.1.0-3.x86_64",
+        "qt6-qtbase-6.11.2-3.fc44.x86_64",
+        "kf6-kio-core-libs-6.32.0-1.fc44.x86_64",
+        "PackageKit-1.4.0-3.fc44.x86_64",
+        "systemd-259.5-1.fc44.x86_64",
+        "weston-15.0.1-2.fc44.x86_64"
+      ],
+      "elf_dependencies_checked": 26,
+      "addons_loaded": 5,
+      "payload_rpm_verify": "passed",
+      "x11_gui_checks": [
+        "startup",
+        "copy",
+        "F2 rename",
+        "cut clipboard",
+        "move",
+        "permanent delete"
+      ],
+      "native_wayland_startup": "passed; isolated headless Weston/Pixman compositor",
+      "preview_integration": {
+        "passed": 40,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codecs": {
+        "h264": {
+          "fixture_sha256": "6800b2991da9c217c8a14c58296e9067f99c9a9f778048feda787c752510203c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "fixture_sha256": "804da716af3be7b28b2b3667886987f01b190317a9b336275678af5848f6556c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "fixture_sha256": "8d75de39c6e56ed111fea1614756ddd48e3d90ef23c48e4ddf7fe92ea621092a",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "fixture_sha256": "eac1995f61e63198bc98c5c9ae85615dc90300a2d399a286ecb9baba2a91f1e5",
+          "inspect_exit": 0,
+          "passed": true
+        }
+      },
+      "chooser_qt_gtk": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "network_location_actions": {
+        "qt_cases": {
+          "passed": 14,
+          "failed": 0,
+          "skipped": 0
+        },
+        "backend": "inotify",
+        "fixtures": "Mock KIOFuse and local shortcut files; not live SMB/SFTP"
+      },
+      "autoactivation_timer_regression": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "sandbox": {
+        "uid": 1000,
+        "selinux": "Enforcing",
+        "seccomp": "2",
+        "no_new_privs": "1",
+        "cap_eff": "0000000000000000",
+        "network_namespace_separate": true,
+        "limits": {
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "cpu.max": "100000 100000"
+        },
+        "private_ffmpeg_libraries_loaded": 5,
+        "library_path_override": false
+      },
+      "packagekit": {
+        "install_fixture": "passed",
+        "remove_fixture": "passed",
+        "dependent_removal_guard": "passed; both fixture packages retained on rejected removal",
+        "scope": "Actual system PackageKit daemon: install, reject removal that would remove a dependent, remove dependent then target; root installer, desktop polkit prompt not exercised"
+      },
+      "lifecycle": {
+        "status": "passed",
+        "steps": [
+          {
+            "step": "after_install_and_runtime_tests",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_reinstall",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_remove",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          }
+        ],
+        "stock_dolphin_files": 375,
+        "remaining_owned_paths": []
+      }
+    },
+    "45": {
+      "status": "passed",
+      "rpm_sha256": "09134e4808809119b396c35d4908115a7538b624781e1ce6802a473b685841c3",
+      "kernel": "7.2.11-300.fc45.x86_64",
+      "runtime_versions": [
+        "winix-explorer-0.1.0-3.x86_64",
+        "qt6-qtbase-6.11.2-3.fc45.x86_64",
+        "kf6-kio-core-libs-6.32.0-1.fc45.x86_64",
+        "PackageKit-1.4.0-3.fc45.x86_64",
+        "systemd-262-3.fc45.x86_64",
+        "weston-15.0.1-3.fc45.x86_64"
+      ],
+      "elf_dependencies_checked": 26,
+      "addons_loaded": 5,
+      "payload_rpm_verify": "passed",
+      "x11_gui_checks": [
+        "startup",
+        "copy",
+        "F2 rename",
+        "cut clipboard",
+        "move",
+        "permanent delete"
+      ],
+      "native_wayland_startup": "passed; isolated headless Weston/Pixman compositor",
+      "preview_integration": {
+        "passed": 40,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codecs": {
+        "h264": {
+          "fixture_sha256": "6800b2991da9c217c8a14c58296e9067f99c9a9f778048feda787c752510203c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "hevc": {
+          "fixture_sha256": "804da716af3be7b28b2b3667886987f01b190317a9b336275678af5848f6556c",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "vp9": {
+          "fixture_sha256": "8d75de39c6e56ed111fea1614756ddd48e3d90ef23c48e4ddf7fe92ea621092a",
+          "inspect_exit": 0,
+          "passed": true
+        },
+        "av1": {
+          "fixture_sha256": "eac1995f61e63198bc98c5c9ae85615dc90300a2d399a286ecb9baba2a91f1e5",
+          "inspect_exit": 0,
+          "passed": true
+        }
+      },
+      "chooser_qt_gtk": {
+        "unit": {
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0
+        },
+        "settings": {
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "native": {
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "network_location_actions": {
+        "qt_cases": {
+          "passed": 14,
+          "failed": 0,
+          "skipped": 0
+        },
+        "backend": "inotify",
+        "fixtures": "Mock KIOFuse and local shortcut files; not live SMB/SFTP"
+      },
+      "autoactivation_timer_regression": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "sandbox": {
+        "uid": 1000,
+        "selinux": "Enforcing",
+        "seccomp": "2",
+        "no_new_privs": "1",
+        "cap_eff": "0000000000000000",
+        "network_namespace_separate": true,
+        "limits": {
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "cpu.max": "100000 100000"
+        },
+        "private_ffmpeg_libraries_loaded": 5,
+        "library_path_override": false
+      },
+      "packagekit": {
+        "install_fixture": "passed",
+        "remove_fixture": "passed",
+        "dependent_removal_guard": "passed; both fixture packages retained on rejected removal",
+        "scope": "Actual system PackageKit daemon: install, reject removal that would remove a dependent, remove dependent then target; root installer, desktop polkit prompt not exercised"
+      },
+      "lifecycle": {
+        "status": "passed",
+        "steps": [
+          {
+            "step": "after_install_and_runtime_tests",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_reinstall",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          },
+          {
+            "step": "after_remove",
+            "preserved_files": 378,
+            "dolphin_rpm_verify": "passed",
+            "selinux": "Enforcing"
+          }
+        ],
+        "stock_dolphin_files": 375,
+        "remaining_owned_paths": []
+      },
+      "upgrade_from_previous_native_candidate": {
+        "previous_sha256": "86e8ddc377c183007e2179534d069bb9d681897efd3caf69abdbcb7e41f61a72",
+        "previous_version": "0.1.0-1.fc45",
+        "target_version": "0.1.0-3",
+        "force_downgrade_used": false
+      }
+    }
+  },
+  "resolved_findings": [
+    "DNF PackageKit rejects allow_deps=false; resolve the exact installed ID and simulate the explicit unsupported-mode fallback. Reject plans containing any other package; no autoremove.",
+    "QtTest diagnostic-format ABI differs in Qt 6.11: link only the QA clients with their own formatter; same assertions, installed product unchanged.",
+    "KWin crashed before Winix startup under headless Fedora 45. Native Wayland startup passes with isolated Weston/Pixman instead.",
+    "Private FFmpeg removes dependencies on system FFmpeg SONAME transitions.",
+    "The PackageKit D-Bus client avoids the changing Qt wrapper ABI.",
+    "Strip inherited RPM LTO flags for private FFmpeg: libswscale inline-assembly mask constants otherwise fail to link. Other optimization and hardening flags remain.",
+    "RPM release 3 upgrades normally over historical 1.fc41 and 1.fc45 packages.",
+    "Use pinned xdotool 4.20260303.1 for F2 checks; old xdotool can inject Alt on newer XKB.",
+    "A Fedora 43 Qt download was interrupted; retry completed through signed repositories.",
+    "The shared host exhausted its per-user inotify quota. The same network test passed 14/14 under the native Fedora 41 VM kernel. All required suites were rerun in that VM; host limits and production code were not changed.",
+    "Fedora 43/44 Python GTK QA clients lacked xlib-2.0.typelib with weak dependencies disabled. Installing official gobject-introspection fixes Gtk import and permits all native GTK cases; no RPM or product dependency change."
+  ],
+  "test_environment": {
+    "qemu": "KVM, native Fedora kernels, ordinary UID 1000 application tests",
+    "repositories": "Official Fedora 41/42 archives and Fedora 43/44/45 release/update repositories; repository GPG checks retained; Fedora 41 compatible dependency updates required",
+    "display": "Xvfb/Openbox for interactive file operations; isolated headless Weston/Pixman Wayland for native startup",
+    "filesystems": "Original Fedora guest filesystem; temporary SSD qcow2 write layers, default flushes enabled",
+    "chooser_clients": "Built on Fedora 41 as part of this same build; QA executables statically include a QtTest 6.8.3 diagnostic formatter for newer QtTest. Assertions/timeouts unchanged; installed application/provider receives no shim or preload.",
+    "gtk_qa_dependency": "gobject-introspection added on Fedora 43/44 for Python GI GTK client metadata; the installed Winix executable does not use Python GTK.",
+    "saved_guest_state": {
+      "all_task_guests_stopped": true,
+      "external_writable_images_retained": true,
+      "fedora44_lossless_compression": {
+        "target": 44,
+        "stopped_before_conversion": true,
+        "initial_raw_copy": "Failed with ENOSPC; incomplete duplicate removed; original SSD delta retained until verification",
+        "final_storage": "Lossless compressed qcow2 on external storage with same immutable backing",
+        "qemu_img_check": "passed",
+        "qemu_img_compare_virtual_contents": "identical",
+        "compressed_sha256": "fd8be268469c40c28531cb2e1fbfd00d578d94875724fa98f10b127beda75bcd",
+        "bytes": 778028032
+      }
+    }
+  },
+  "not_tested": [
+    "Complete interactive GNOME or Plasma desktop sessions",
+    "Physical USB, optical, encrypted storage and real audio/GPU hardware",
+    "Live SMB/SFTP servers",
+    "Browser and Virtual Machine Manager chooser clients",
+    "Every file-manager command and arbitrary document/media inputs",
+    "Other architectures, Fedora Atomic variants and releases outside 41\u201345"
+  ],
+  "intermittent_observations": [
+    {
+      "target": 45,
+      "original_attempt": "GUI copy timed out once during initial parallel cold startup; all other categories passed.",
+      "independent_retest": "The identical frozen GUI checker passed startup, copy with byte comparison, F2 rename, cut/move and delete without changing the RPM, checker or timeout.",
+      "final_retest": "Full selected target suite rerun, including lifecycle; final reports asserted above.",
+      "root_cause": "GUI automation readiness/selection race",
+      "initial_assessment": "Not confirmed. The GUI driver waits for a visible window and a fixed pause, but does not explicitly wait for source-list population before Ctrl+A/C. Do not claim a confirmed application correction.",
+      "resolution": "Focus the file view and wait for the exact selected file URI in the clipboard before navigating or pasting. Check actual destination title and selected-file readiness before F2, Cut and Delete. Preserve byte comparisons, original-file preservation checks and the 20-second deadlines.",
+      "resolved_by_followup": "2026-11-27-fedora-gui-timeout-diagnosis.json",
+      "followup_cold_runs_passed": 5
+    },
+    {
+      "target": 43,
+      "original_attempt": "Initial GUI checker reached its 20-second visible-window timeout; installed checker, Preview 40, Wayland and sandbox passed.",
+      "independent_retest": "Identical frozen GUI checker passed all file operations; RPM/checker/timeout unchanged.",
+      "final_retest": "Full selected suite rerun, asserted above.",
+      "root_cause": "Test VM storage latency",
+      "initial_assessment": "Unconfirmed; no application source correction is claimed.",
+      "resolution": "Stop the disposable guest, flatten its entire virtual filesystem to a standalone local SSD qcow2, verify identical virtual contents and absence of external backing files, then restart with the same RAM/vCPU settings",
+      "resolved_by_followup": "2026-11-27-fedora-gui-timeout-diagnosis.json",
+      "followup_cold_runs_passed": 5
+    }
+  ],
+  "bundle_verified_local": "2026-11-27T11:32:41.317674+01:00",
+  "gui_timeout_followup": {
+    "status": "resolved by reproduced mechanisms and corrective verification",
+    "report": "2026-11-27-fedora-gui-timeout-diagnosis.json",
+    "rpm_unchanged": true,
+    "cold_gui_runs_passed": 10,
+    "cold_gui_runs_failed": 0,
+    "deadline_seconds": 20,
+    "qa_python_tests": 97
+  },
+  "additional_followup_qa_files": [
+    "tools/check-gui-file-operations.py",
+    "tools/gui_test_support.py",
+    "tests/test_gui_file_operations.py"
+  ]
+}

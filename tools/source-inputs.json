@@ -1,0 +1,10 @@
+{
+  "source_package": "dolphin",
+  "version": "4:25.04.3-1+deb13u1",
+  "files": [
+    {"name": "dolphin_25.04.3-1+deb13u1.dsc", "sha256": "61381769d0d81b17e5748e49fafddf2ad524d675eedeba26ca8f4e723f4c326b"},
+    {"name": "dolphin_25.04.3.orig.tar.xz", "sha256": "e822faf02d3d727faf14789eacd331288cb8a74bb9b9881f1e7cd1789752c3f1"},
+    {"name": "dolphin_25.04.3-1+deb13u1.debian.tar.xz", "sha256": "0450627ca82cf8668c821aeff38e8ced176b5b811dedfd0ea8bc45b7cdb14d83"}
+  ],
+  "base_url": "https://deb.debian.org/debian/pool/main/d/dolphin/"
+}

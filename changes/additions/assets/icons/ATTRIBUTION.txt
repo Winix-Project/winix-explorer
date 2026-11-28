@@ -1,0 +1,284 @@
+WinixExplorer shared icon artwork
+
+Win11 Icon Theme by yeyushengfan258, revision a5b460a407da143b32f19a503d7fcebb3edf2371.
+https://github.com/yeyushengfan258/Win11-icon-theme/tree/a5b460a407da143b32f19a503d7fcebb3edf2371
+The Win11 theme declares GPL version 3 in COPYING and credits Yaru in AUTHORS.
+See licenses/Win11-AUTHORS.txt and licenses/GPL-3.0.txt.
+The artwork below retains its individual upstream notices and licenses.
+Resource aliases are shared by Places, Folders and This PC.
+
+The places view under src/panels/places/kio in the WinixExplorer source tree is based on KIO 6.13.0.
+https://github.com/KDE/kio/tree/v6.13.0/src/filewidgets
+Its source retains the upstream copyright and LGPL-2.0-only notices.
+The view is namespaced for WinixExplorer and uses bundled icons for the
+row artwork and inline device controls. Its KIO model remains shared
+with the navigation bar, which has its own icon role.
+See licenses/LGPL-2.0-only.txt.
+
+device-badges/emblem-encrypted-locked.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-encrypted-locked.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+device-badges/emblem-encrypted-unlocked.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-encrypted-unlocked.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+device-badges/emblem-mounted.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-mounted.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+device-badges/emblem-unmounted.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-unmounted.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+devices/drive-harddisk-root.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-root.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+devices/drive-harddisk.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/drive-partition.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+devices/folder-decrypted.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-unlocked.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+devices/folder.svg
+   Explorer Experience embeds the same artwork from explorer-experience/assets/icons/folder.svg.
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+fallbacks/unknown.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-question.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+folders/emblem-locked.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-locked.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+folders/emblem-shared.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-shared.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+folders/emblem-symbolic-link.svg
+   Source: https://github.com/microsoft/fluentui-system-icons/blob/e15fc0de25fab983e3e42bac8798be69a85c23bf/assets/Link/SVG/ic_fluent_link_24_color.svg
+   Download: https://raw.githubusercontent.com/microsoft/fluentui-system-icons/e15fc0de25fab983e3e42bac8798be69a85c23bf/assets/Link/SVG/ic_fluent_link_24_color.svg
+   License: MIT | https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE
+
+folders/folder-open.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-open.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+folders/hidden.svg
+   Source: https://withicons.com/icons/eye-off.html
+   Download: https://cdn.jsdelivr.net/npm/@withicons/static@0.6.0/dist/svg/glass/eye-off.svg
+   License: MIT | https://github.com/withevergrow/withicons/blob/main/LICENSE
+
+legacy-shortcuts/folder-bookmarks.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-bookmark.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+legacy-shortcuts/internet-web-browser.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/scalable/web-browser.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+mobile-devices/computer-apple-ipad.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/tablet.svg
+   License: Win11 theme COPYING (GPL version 3).
+   Uses the attributed upstream device artwork under the existing resource alias.
+
+mobile-devices/multimedia-player-apple-ipod-touch.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/phone.svg
+   License: Win11 theme COPYING (GPL version 3).
+   Uses the attributed upstream device artwork under the existing resource alias.
+
+mobile-devices/multimedia-player.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/phone.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+mobile-devices/phone-apple-iphone.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/phone-apple-iphone.svg
+   License: Win11 theme COPYING (GPL version 3).
+   Uses the attributed upstream device artwork under the existing resource alias.
+
+optical-media/drive-optical.svg
+   Source: https://github.com/GNOME/adwaita-icon-theme/blob/75a7cc2fbfc43226f82bbca6edf74ba5ebba211f/Adwaita/scalable/devices/drive-optical.svg
+   Download: https://raw.githubusercontent.com/GNOME/adwaita-icon-theme/75a7cc2fbfc43226f82bbca6edf74ba5ebba211f/Adwaita/scalable/devices/drive-optical.svg
+   License: LGPL-3.0 or CC BY-SA 3.0 US | https://github.com/GNOME/adwaita-icon-theme/blob/master/COPYING
+
+optical-media/media-optical-audio.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/media-cdrom-audio.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+optical-media/media-optical-blu-ray.svg
+   Source: https://github.com/KDE/breeze-icons/blob/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/media-optical-blu-ray.svg
+   Download: https://raw.githubusercontent.com/KDE/breeze-icons/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/media-optical-blu-ray.svg
+   License: LGPL-3.0-or-later | https://github.com/KDE/breeze-icons/blob/master/COPYING-ICONS
+
+optical-media/media-optical-data.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/media-cdr.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+optical-media/media-optical-dvd-video.svg
+   Source: https://github.com/shimmerproject/elementary-xfce/blob/ce92f51f03831a4d7625ceeb227e1b9ef233a8fa/elementary-xfce/actions/48/media-optical-video-new.svg
+   Download: https://raw.githubusercontent.com/shimmerproject/elementary-xfce/ce92f51f03831a4d7625ceeb227e1b9ef233a8fa/elementary-xfce/actions/48/media-optical-video-new.svg
+   License: GPL-3.0 | https://github.com/shimmerproject/elementary-xfce/blob/master/LICENSE
+
+optical-media/media-optical-dvd.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/media-dvd.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+optical-media/media-optical-mixed-cd.svg
+   Local SVG compatibility fixes: repaired two gradient links, removed an empty filtered group, and removed a nonfunctional Inkscape export filename for publication.
+   Source: https://github.com/KDE/oxygen-icons/blob/a76e4d1dd8ac08176bf857938df8cb39620bbca8/scalable/devices/small/32x32/media-optical-mixed-cd.svgz
+   Download: https://raw.githubusercontent.com/KDE/oxygen-icons/a76e4d1dd8ac08176bf857938df8cb39620bbca8/scalable/devices/small/32x32/media-optical-mixed-cd.svgz
+   License: LGPL-3.0-or-later | https://develop.kde.org/frameworks/oxygen-icons/
+
+optical-media/media-optical-recordable.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/media-write-dvd.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+optical-media/media-optical-video.svg
+   Source: https://github.com/KDE/breeze-icons/blob/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/media-optical-video.svg
+   Download: https://raw.githubusercontent.com/KDE/breeze-icons/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/media-optical-video.svg
+   License: LGPL-3.0-or-later | https://github.com/KDE/breeze-icons/blob/master/COPYING-ICONS
+
+optical-media/media-optical.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/media-optical.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Ddownload.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-download.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Desktop.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/user-desktop.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Documents.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/16/folder-documents.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Home.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/user-identity.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Music.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-music.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Pictures.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-images.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/This-PC.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/22/applications-system-symbolic.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/Videos.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-videos.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/RecycleBin-empty.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/user-trash.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+places/RecycleBin-full.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/user-trash-full.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+recent/document-open-recent.svg
+   Composite of these Win11 theme files. The clock was extracted and repositioned.
+   https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-documents.svg
+   https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/actions/16/folder-open-recent.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+recent/folder-open-recent.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/actions/16/folder-open-recent.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+recent/go-jump-today.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/scalable/office-calendar.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+recent/view-calendar-day.svg
+   Source: https://github.com/microsoft/fluentui-system-icons/blob/e15fc0de25fab983e3e42bac8798be69a85c23bf/assets/Calendar%20Clock/SVG/ic_fluent_calendar_clock_24_color.svg
+   Download: https://raw.githubusercontent.com/microsoft/fluentui-system-icons/e15fc0de25fab983e3e42bac8798be69a85c23bf/assets/Calendar%20Clock/SVG/ic_fluent_calendar_clock_24_color.svg
+   License: MIT | https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE
+
+remote/folder-network.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/scalable/network-workgroup.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+remote/network-server.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/scalable/preferences-system-network-iscsi.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+removable-devices/drive-removable-media-usb-pendrive.svg
+   Source: https://github.com/KDE/breeze-icons/blob/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/drive-removable-media.svg
+   Download: https://raw.githubusercontent.com/KDE/breeze-icons/9a59e489d27c6347838701246a60199918689ff6/icons/devices/64/drive-removable-media.svg
+   License: LGPL-3.0-or-later | https://github.com/KDE/breeze-icons/blob/master/COPYING-ICONS
+
+removable-devices/drive-removable-media-usb.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/device-harddisk-usb.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+removable-devices/drive-removable-media.svg
+   Source: https://github.com/GNOME/adwaita-icon-theme/blob/75a7cc2fbfc43226f82bbca6edf74ba5ebba211f/Adwaita/scalable/devices/drive-removable-media.svg
+   Download: https://raw.githubusercontent.com/GNOME/adwaita-icon-theme/75a7cc2fbfc43226f82bbca6edf74ba5ebba211f/Adwaita/scalable/devices/drive-removable-media.svg
+   License: LGPL-3.0 or CC BY-SA 3.0 US | https://github.com/GNOME/adwaita-icon-theme/blob/master/COPYING
+
+removable-devices/media-flash-memory-stick.svg
+   Source: https://github.com/vinceliuice/Tela-icon-theme/blob/a1fffc5bfab716bd022dd228ee96fe3965cdb33d/src/32/devices/media-flash-memory-stick.svg
+   Download: https://raw.githubusercontent.com/vinceliuice/Tela-icon-theme/a1fffc5bfab716bd022dd228ee96fe3965cdb33d/src/32/devices/media-flash-memory-stick.svg
+   License: GPL-3.0 | https://github.com/vinceliuice/Tela-icon-theme/blob/master/COPYING
+
+removable-devices/media-flash-sd-mmc.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/gnome-dev-media-sdmmc.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+removable-devices/media-flash-smart-media.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/gnome-dev-media-sm.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+removable-devices/media-flash.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/devices/scalable/gnome-dev-media-cf.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+removable-devices/media-floppy.svg
+   Source: https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Floppy%20disk/Color/floppy_disk_color.svg
+   Download: https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Floppy%20disk/Color/floppy_disk_color.svg
+   License: MIT | https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+
+row-actions/media-eject.svg
+   Source: https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Eject%20button/Color/eject_button_color.svg
+   Download: https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Eject%20button/Color/eject_button_color.svg
+   License: MIT | https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+
+row-actions/view-refresh.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/emblems/22/emblem-synchronizing.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+search-for/folder-saved-search.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/apps/scalable/utilities-log-viewer.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+shortcuts/folder-download.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-download.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+shortcuts/folder-public.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-public.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+shortcuts/folder-temp.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-temp.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+shortcuts/folder-templates.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/places/scalable/folder-templates.svg
+   License: Win11 theme COPYING (GPL version 3).
+
+tags/tag.svg
+   Source: https://github.com/yeyushengfan258/Win11-icon-theme/blob/a5b460a407da143b32f19a503d7fcebb3edf2371/src/actions/32/tag.svg
+   License: Win11 theme COPYING (GPL version 3).

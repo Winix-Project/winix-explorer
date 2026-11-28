@@ -1,0 +1,10 @@
+{
+  "version": "4.20260303.1",
+  "upstream_commit": "d37c16111dbe38ea29194f20ac9de03cff8dfc1c",
+  "source_url": "https://codeload.github.com/jordansissel/xdotool/tar.gz/refs/tags/v4.20260303.1",
+  "sha256": "c1f971a384da588eb99ca0755fc4300316d49c1e612537e3f1de52215e104fa3",
+  "build_target": "make -j4 static",
+  "scope": "QA only; not included in the application DEB",
+  "upstream_function_key_fix": "https://github.com/jordansissel/xdotool/releases/tag/v4.20251130.1",
+  "upstream_followup_fixes": "https://github.com/jordansissel/xdotool/releases/tag/v4.20260303.1"
+}

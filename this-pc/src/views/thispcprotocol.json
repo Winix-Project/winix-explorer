@@ -1,0 +1,10 @@
+{
+    "KDE-KIO-Protocols": {
+        "thispc": {
+            "Class": ":local",
+            "Icon": "computer",
+            "permissions": false,
+            "source": false
+        }
+    }
+}

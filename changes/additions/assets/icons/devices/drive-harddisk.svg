@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128" height="128"
+     viewBox="0 0 128 128">
+
+  <title>External Hard Drive - Green LED</title>
+
+  <defs>
+    <linearGradient id="topMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d5d7d9"/>
+      <stop offset=".10" stop-color="#e0e2e4"/>
+      <stop offset="1" stop-color="#e1e3e6"/>
+    </linearGradient>
+
+    <linearGradient id="outerMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#797979"/>
+      <stop offset=".18" stop-color="#949494"/>
+      <stop offset=".86" stop-color="#a4a4a4"/>
+      <stop offset="1" stop-color="#b5b5b5"/>
+    </linearGradient>
+
+    <linearGradient id="frontPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#303030"/>
+      <stop offset=".30" stop-color="#3f3f3f"/>
+      <stop offset=".70" stop-color="#565656"/>
+      <stop offset="1" stop-color="#656565"/>
+    </linearGradient>
+
+    <radialGradient id="lightHalo">
+      <stop offset="0" stop-color="#00ff00" stop-opacity=".87"/>
+      <stop offset=".44" stop-color="#00ff00" stop-opacity=".55"/>
+      <stop offset=".76" stop-color="#00f000" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#00e800" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="lightFace" cx=".37" cy=".32" r=".79">
+      <stop offset="0" stop-color="#d0ffd0"/>
+      <stop offset=".25" stop-color="#91ff80"/>
+      <stop offset=".58" stop-color="#0fff05"/>
+      <stop offset=".88" stop-color="#00e500"/>
+      <stop offset="1" stop-color="#009a00"/>
+    </radialGradient>
+
+    <linearGradient id="lightHighlight" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softShell" x="-8%" y="-18%" width="116%" height="136%">
+      <feGaussianBlur stdDeviation=".75"/>
+    </filter>
+
+    <filter id="ledGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+
+    <filter id="ledSoft" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation=".65"/>
+    </filter>
+  </defs>
+
+  <!-- Outer shadow -->
+  <rect x="3.5" y="57.5" width="121" height="38" rx="3.8"
+        fill="#5f5f5f" opacity=".29"
+        filter="url(#softShell)"/>
+
+  <!-- Metallic top -->
+  <path d="M 5.2,58
+           L 28.9,33.5
+           Q 30.4,32.2 32.1,32.2
+           H 96
+           Q 97.9,32.2 99.3,33.7
+           L 123.2,58 Z"
+        fill="url(#topMetal)"/>
+
+  <path d="M 29.7,33.7
+           Q 31,32.6 32.3,32.6
+           H 95.6
+           Q 97.7,32.6 98.6,33.7"
+        fill="none"
+        stroke="#fafafa"
+        stroke-opacity=".30"
+        stroke-width=".55"/>
+
+  <!-- Silver casing -->
+  <rect x="3.7" y="57.6"
+        width="120.5" height="37.7" rx="3.5"
+        fill="url(#outerMetal)"/>
+
+  <!-- Dark front panel -->
+  <rect x="7.5" y="57.8"
+        width="113" height="33.6" rx="3.4"
+        fill="url(#frontPanel)"/>
+
+  <!-- Top edge -->
+  <path d="M 10.9,58.1 H 117.1"
+        stroke="#282828"
+        stroke-opacity=".42"
+        stroke-width=".65"
+        fill="none"/>
+
+  <!-- Green LED glow -->
+  <circle cx="27" cy="74.8" r="7.5"
+          fill="url(#lightHalo)"
+          filter="url(#ledGlow)"/>
+
+  <circle cx="27" cy="74.8" r="6.5"
+          fill="url(#lightHalo)"/>
+
+  <circle cx="27" cy="74.8" r="4.8"
+          fill="#04b900" opacity=".75"/>
+
+  <circle cx="27" cy="74.8" r="4.25"
+          fill="url(#lightFace)"/>
+
+  <!-- LED highlight -->
+  <path d="M 23.4,73.6
+           C 23.9,71.3 25.4,70.6 27,70.6
+           C 28.6,70.6 29.8,71.4 30.1,72.4
+           C 29,72 27.9,72.5 27.4,73.7
+           C 26.5,75.4 24.9,75.7 23.4,73.6 Z"
+        fill="url(#lightHighlight)"
+        opacity=".66"
+        filter="url(#ledSoft)"/>
+
+</svg>

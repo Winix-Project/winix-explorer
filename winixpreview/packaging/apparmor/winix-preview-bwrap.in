@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Permit only the installed private sandbox launcher to create user namespaces.
+# Bubblewrap's --disable-userns, capability drop and the worker seccomp filter
+# continue to restrict the process inside the sandbox.
+abi <abi/4.0>,
+include <tunables/global>
+
+profile winix-preview-bwrap "@CMAKE_INSTALL_FULL_LIBEXECDIR@/winixpreview/winixpreview-bwrap" flags=(unconfined) {
+  userns,
+}

@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "completed_local": "2026-11-26T19:06:57+01:00",
+  "status": "bounded compatibility verification; not an exhaustive distribution support certificate",
+  "package": {
+    "filename": "winix-explorer_0.1.0_amd64.deb",
+    "version": "0.1.0",
+    "architecture": "amd64",
+    "sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+    "size": 5717540,
+    "modified": false
+  },
+  "targets": {
+    "25.04": {
+      "apt_update_exit": 0,
+      "apt_simulation_exit": 0,
+      "repository_signatures_checked": true,
+      "architecture": "amd64",
+      "suite": "plucky",
+      "package_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+      "test_kind": "isolated signed-repository dependency resolution",
+      "status": "recorded runtime checks passed with stated limits",
+      "vm_booted": true,
+      "installed_same_deb": true,
+      "baseline_only": true,
+      "installed_runtime": {
+        "exit": 0,
+        "passed": true,
+        "seconds": 4.74
+      },
+      "preview": {
+        "exit": 0,
+        "passed": true,
+        "seconds": 16.67,
+        "tests": 40,
+        "skips": []
+      },
+      "wayland": {
+        "exit": 0,
+        "passed": true,
+        "seconds": 3.88
+      },
+      "gui_first_attempt": {
+        "copy": true,
+        "rename": true,
+        "move": "driver focus failure, not retested after user redirected effort to newer releases",
+        "delete": "not reached"
+      },
+      "independent_sandbox_probe": "initial unprivileged probe could not inspect non-dumpable worker; not rerun on this baseline"
+    },
+    "25.10": {
+      "apt_update_exit": 0,
+      "apt_simulation_exit": 0,
+      "repository_signatures_checked": true,
+      "architecture": "amd64",
+      "suite": "questing",
+      "package_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+      "test_kind": "isolated signed-repository dependency resolution",
+      "status": "recorded runtime checks passed with stated limits",
+      "vm_booted": true,
+      "installed_same_deb": true,
+      "installed_runtime": {
+        "version": "0.1.0",
+        "architecture": "amd64",
+        "elf_dependencies_checked": 21,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "profile": "disposable",
+        "display": "offscreen",
+        "native_desktop_tested": false,
+        "privileged_storage_tested": false,
+        "sandbox_runtime_tested": false,
+        "founder": "JokanderX",
+        "license": "GPL-3.0-or-later",
+        "upstream_authors_retained": true,
+        "package_name": "winix-explorer",
+        "public_command": "winix-explorer",
+        "desktop_command_verified": true
+      },
+      "gui_operations": {
+        "startup": {
+          "passed": true,
+          "window_id": "2097164",
+          "title": "source — Winix Explorer"
+        },
+        "copy": {
+          "passed": true,
+          "bytes_verified": true
+        },
+        "rename": {
+          "passed": true
+        },
+        "cut-clipboard": {
+          "passed": true,
+          "uri": "file:///tmp/winix-gui-operations-vrvtn19k/destination/renamed.txt",
+          "cut_flag": "1"
+        },
+        "move": {
+          "passed": true,
+          "bytes_verified": true
+        },
+        "delete": {
+          "passed": true,
+          "original_fixture_preserved": true
+        }
+      },
+      "preview": {
+        "exit": 0,
+        "passed": true,
+        "seconds": 17.09,
+        "tests": 40,
+        "skips": []
+      },
+      "wayland": {
+        "display": "Wayland",
+        "interactive_file_operations_tested": false,
+        "loaded_addons": [
+          "/usr/lib/winixexplorer/plugins/winixexplorer/context-menu.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/explorer-experience.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/ribbon.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/thispc.so",
+          "/usr/lib/winixexplorer/plugins/winixexplorer/winixpreview.so"
+        ],
+        "version": "winixexplorer 0.1.0"
+      },
+      "live_sandbox": {
+        "passed": true,
+        "observed": {
+          "pid": 11454,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "2",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p11452-i11453.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "startup_observed_before_filter": {
+          "pid": 11454,
+          "exe_in_worker_namespace": "/app/winixpreview-worker",
+          "uid": "1000\t1000\t1000\t1000",
+          "seccomp": "0",
+          "no_new_privs": "1",
+          "cap_eff": "0000000000000000",
+          "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/run-p11452-i11453.scope",
+          "controls": {
+            "memory.max": "536870912",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "cpu.max": "100000 100000"
+          },
+          "separate_network_namespace": true
+        },
+        "inspect_exit": 0,
+        "auditor": "root; application launched as ordinary UID 1000",
+        "library_path_override": false
+      },
+      "lifecycle": {
+        "candidate_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+        "fixtures_before": {
+          "$GUEST_HOME/.config/winixexplorerrc": "8ce46b1967d3bd66c8af75a808c15be07e2f6a0c0abb2347f86800284f123890",
+          "$GUEST_HOME/.config/Winix/Preview.ini": "8ce46b1967d3bd66c8af75a808c15be07e2f6a0c0abb2347f86800284f123890",
+          "$GUEST_HOME/.config/mimeapps.list": "8ce46b1967d3bd66c8af75a808c15be07e2f6a0c0abb2347f86800284f123890"
+        },
+        "stock_dolphin_data_files": 149,
+        "application_regular_files_before": 512,
+        "steps": {
+          "reinstall": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true
+          },
+          "remove": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "remaining_application_regular_files": [
+              "/etc/apparmor.d/winix-preview-bwrap"
+            ],
+            "expected_conffile_preserved": true,
+            "unexpected_remaining_files": []
+          },
+          "purge": {
+            "exit": 0,
+            "fixtures_preserved": true,
+            "stock_dolphin_data_preserved": true,
+            "remaining_application_regular_files": [],
+            "expected_conffile_preserved": null,
+            "unexpected_remaining_files": []
+          }
+        },
+        "passed": true,
+        "candidate_unchanged": true
+      }
+    },
+    "26.04": {
+      "apt_update_exit": 0,
+      "apt_simulation_exit": 100,
+      "repository_signatures_checked": true,
+      "architecture": "amd64",
+      "suite": "resolute",
+      "package_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+      "test_kind": "isolated signed-repository dependency resolution",
+      "status": "dependency resolution blocked",
+      "unavailable_required_packages": [
+        "libavcodec61",
+        "libavformat61",
+        "libavutil59",
+        "libpackagekitqt6-1",
+        "libswresample5",
+        "libswscale8"
+      ],
+      "desktop_runtime_tested": false,
+      "vm_booted": false,
+      "reason_no_vm": "Exact required ABI packages are absent; no normal repository installation plan exists."
+    },
+    "26.10": {
+      "apt_update_exit": 0,
+      "apt_simulation_exit": 100,
+      "repository_signatures_checked": true,
+      "architecture": "amd64",
+      "suite": "stonking",
+      "package_sha256": "bf3a52d3ba674b60369c4198e1825596ab1e54a88afd32ea66faad4d80942213",
+      "test_kind": "isolated signed-repository dependency resolution",
+      "status": "dependency resolution blocked",
+      "unavailable_required_packages": [
+        "libavcodec61",
+        "libavformat61",
+        "libavutil59",
+        "libpackagekitqt6-1",
+        "libswresample5",
+        "libswscale8"
+      ],
+      "desktop_runtime_tested": false,
+      "vm_booted": false,
+      "reason_no_vm": "Exact required ABI packages are absent; no normal repository installation plan exists."
+    }
+  },
+  "test_harness_corrections": {
+    "installed_checker": "Ubuntu 25.10 document portal left an aborted FUSE mount during temporary-profile cleanup after runtime assertions passed. Rerun with the existing restricted D-Bus session fixture; no application assertions removed.",
+    "gui_driver": "Initial Ctrl+X was sent while rename-editor focus remained. Rerun explicitly leaves editor, selects the renamed file, and verifies URI/cut MIME data before paste; copy/rename/move/delete then pass.",
+    "worker_auditor": "Worker is non-dumpable and its executable is /app/winixpreview-worker in its namespace. Corrected privileged observer inspects ordinary UID 1000 and waits for seccomp installation; the initial pre-filter observation is retained. Seccomp is installed before hello/request processing.",
+    "initial_evidence_retained": "work/qa-ubuntu-matrix-20261126/ubuntu2510-results/first-attempt/"
+  },
+  "provisioning": "Only disposable VM roots used force-unsafe-io and temporarily disabled ext4 barriers while installing dependencies. Barriers were re-enabled and sync completed before runtime tests. No durability/performance claim.",
+  "sandbox_source_matches_frozen_package_inputs": {
+    "winixpreview/src/worker/main.cpp": true,
+    "winixpreview/src/core/session.cpp": true
+  },
+  "limitations": [
+    "No booted Ubuntu 26.04 or 26.10 desktop test: repository resolution blocked installation.",
+    "No exhaustive GNOME or full interactive Plasma desktop certification. Native KDE KWin/Wayland startup and Xvfb GUI file operations were checked on 25.10.",
+    "Full chooser/browser/Virtual Machine Manager integration, live SMB/SFTP, physical/optical/encrypted devices, and every file-manager action remain unverified.",
+    "No future Ubuntu releases, other architectures, Mint/Zorin, or RPM were certified by this task.",
+    "The 25.04 baseline first GUI attempt was not rerun after the user redirected work to newer releases."
+  ],
+  "browser": {
+    "playwright_mcp_package": "0.0.86",
+    "brave_control_verified": true,
+    "temporary_profile": "Codex",
+    "profile_deleted_and_processes_stopped": true,
+    "distrosea_runtime_tests_completed": false,
+    "distrosea_stopped_at_user_request": true,
+    "temporary_authentication_completed": false
+  },
+  "artifacts": {
+    "private_evidence": "work/qa-ubuntu-matrix-20261126/",
+    "existing_release_bundle": "work/packages/debian13-amd64/"
+  },
+  "application_code_changed": false,
+  "host_application_installed": false,
+  "new_release_created": false,
+  "uploaded": false
+}

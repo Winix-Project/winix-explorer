@@ -1,0 +1,18 @@
+[package]
+name = "winixpreview-office"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+license = "GPL-3.0-or-later"
+
+[lib]
+path = "lib.rs"
+crate-type = ["staticlib"]
+
+[dependencies]
+calamine = { path = "@calamine_upstream@", features = ["chrono"] }
+@docboss_dependencies@
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
