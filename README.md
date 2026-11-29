@@ -8,6 +8,8 @@ Integrated Winix Preview brings enhanced previews for documents, images, source 
 
 **Version: 0.1.0 Beta.**
 
+**[Download & install](#download-and-install)** · [Releases](https://github.com/Winix-Project/winix-explorer/releases)
+
 ## What you can do
 
 - **Browse with familiar controls:** tabs, split view, editable breadcrumbs, a configurable sidebar, a command Ribbon and classic context menus.
@@ -119,9 +121,11 @@ Configure → Winix → General provides separate controls for default folder ha
 
 Browsers need their “ask where to save” preference to show a download-location prompt. Applications with custom internal pickers may retain those pickers. See [desktop integration](docs/desktop-integration.md) and [file-dialog coverage](docs/file-dialogs.md) for setup and supported routing.
 
-## Linux availability
+## Download and install
 
-**Download ready-to-install DEB and RPM packages from the [0.1.0 Beta release](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta).**
+**[Download 0.1.0 Beta](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta)** · [Browse all releases](https://github.com/Winix-Project/winix-explorer/releases)
+
+Choose the package for your distribution below. The same files are listed under **Assets** on the release page.
 
 | Distribution | Package | Architecture |
 | --- | --- | --- |
@@ -132,6 +136,36 @@ Browsers need their “ask where to save” preference to show a download-locati
 The complete packages include Winix Preview and the Explorer components. Winix Copy and Winix Desktop remain separate optional projects.
 
 Read the [Debian/Ubuntu installation guide](docs/packaging.md) or the [Fedora installation guide](docs/fedora-packaging.md) for installation, dependencies and tested distribution versions.
+
+### Debian and Ubuntu — DEB
+
+These terminal commands require `curl` and save the installer in your current directory. APT resolves the package's system dependencies.
+
+```sh
+curl -fLO https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer_0.1.0.beta_amd64.deb
+sudo apt install ./winix-explorer_0.1.0.beta_amd64.deb
+```
+
+### Fedora — RPM
+
+Download the RPM and install it with DNF so its system dependencies are resolved:
+
+```sh
+curl -fLO https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer-0.1.0-0.1.beta.x86_64.rpm
+sudo dnf install ./winix-explorer-0.1.0-0.1.beta.x86_64.rpm
+```
+
+If you downloaded through your browser, open a terminal in the folder containing the package and run the matching install command above.
+
+### Start Winix Explorer
+
+Open **Winix Explorer** from your applications menu, or run the installed application:
+
+```sh
+/usr/bin/winix-explorer
+```
+
+To use it as your default file manager or in supported Open/Save dialogs, follow [Use Winix from other applications](#use-winix-from-other-applications).
 
 ## Build from source
 

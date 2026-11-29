@@ -1,6 +1,6 @@
 # Contributing
 
-Winix Explorer 0.1.0 Beta is experimental. Debian 13 is the reference build environment; distribution packages target Debian 13 / Ubuntu 25.04 onward and Fedora 41 onward, with the verified range and limits recorded in the [README](README.md#linux-availability). Start with the [build guide](docs/building.md) and [test guide](docs/testing.md). Keep optional components independently buildable and preserve stock KDE Dolphin settings and libraries.
+Winix Explorer 0.1.0 Beta is experimental. Debian 13 is the reference build environment; distribution packages target Debian 13 / Ubuntu 25.04 onward and Fedora 41 onward, with the verified range and limits recorded in the [README](README.md#download-and-install). Start with the [build guide](docs/building.md) and [test guide](docs/testing.md). Keep optional components independently buildable and preserve stock KDE Dolphin settings and libraries.
 
 Discuss substantial interface or architecture changes in an issue before writing a large patch. For a bug, include the component, distribution, Qt/KDE versions, reproduction steps and expected/observed behavior. Use synthetic file names and documents; remove personal paths, account names, hostnames and credentials from reports.
 

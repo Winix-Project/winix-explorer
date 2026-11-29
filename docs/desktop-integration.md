@@ -47,7 +47,7 @@ Signing out and back in is the recommended complete refresh for all desktop laun
 - The chooser currently returns local files and mounted filesystem paths. Raw, unmounted `smb://` or `sftp://` selections are not returned.
 - Opening, multiple-file selection, folder selection, saving, supported filters, Unicode names and replacement confirmation are covered. Available choices also depend on what the requesting application asks for.
 - The default-file-manager setting does not redirect every application's own file-management UI.
-- Qt 5 and app-specific Flatpak/Snap grants remain unverified. Debian 13 is the reference environment; the [README](../README.md#linux-availability) distinguishes the exact Debian/Ubuntu/Fedora package evidence from unverified desktops and clients.
+- Qt 5 and app-specific Flatpak/Snap grants remain unverified. Debian 13 is the reference environment; the [README](../README.md#download-and-install) distinguishes the exact Debian/Ubuntu/Fedora package evidence from unverified desktops and clients.
 - Recorded local builds and tests do not certify a later package or every application. The complete Debian archive needs a fresh build and release verification after these changes.
 
 See [file-dialog implementation and administration](file-dialogs.md), [identity and runtime storage](identity.md), [testing and validation](testing.md), and [packaging](packaging.md).
