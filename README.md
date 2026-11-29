@@ -125,7 +125,7 @@ Browsers need their “ask where to save” preference to show a download-locati
 
 | Distribution | Package | Architecture |
 | --- | --- | --- |
-| Debian 13 and Ubuntu 25.04 or newer | [**DEB**](https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer_0.1.0~beta_amd64.deb) | amd64 |
+| Debian 13 and Ubuntu 25.04 or newer | [**DEB**](https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer_0.1.0.beta_amd64.deb) | amd64 |
 | Fedora 41 or newer | [**RPM**](https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer-0.1.0-0.1.beta.x86_64.rpm) | x86_64 |
 | Arch Linux | **Support planned for a later release** | — |
 

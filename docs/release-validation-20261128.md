@@ -4,9 +4,11 @@ Recorded: 2026-11-28, Africa/Tunis. These are completed local release results bo
 
 ## Accepted installers
 
+GitHub download filename: `winix-explorer_0.1.0.beta_amd64.deb`. The local validation artifact was named `winix-explorer_0.1.0~beta_amd64.deb`; the public attachment has identical bytes and SHA-256. Its internal Debian package version remains `0.1.0~beta`.
+
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `winix-explorer_0.1.0~beta_amd64.deb` | 23048616 | `0a90f799e21921a74fb80fb75226ed76ca0c78c45687c3b48b10485b97518462` |
+| `winix-explorer_0.1.0.beta_amd64.deb` | 23048616 | `0a90f799e21921a74fb80fb75226ed76ca0c78c45687c3b48b10485b97518462` |
 | `winix-explorer-0.1.0-0.1.beta.x86_64.rpm` | 24140838 | `7aa748093a223f08424ecf91c5788c72ff973f5cebfc9e2a577e56fde7fd94c7` |
 
 Both installers use the **winix-explorer** public package/command and display **0.1.0 Beta**. Canonical descriptions, JokanderX identity/contact, project URLs and original upstream credits were checked separately from older engineering artifacts.
