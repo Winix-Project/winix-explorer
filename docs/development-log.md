@@ -1418,3 +1418,7 @@ private QA upload or rewrite of the original development index is performed.
 ## 2026-11-29 10:57 Africa/Tunis — Match GitHub release download filenames
 
 GitHub normalizes the tilde in an uploaded asset filename to a period. Use `winix-explorer_0.1.0.beta_amd64.deb` in public download links and checksums. The binary bytes, SHA-256, internal Debian version `0.1.0~beta` and completed package validation are unchanged. Earlier local build names remain valid historical records. Update the README, release validation filename mapping and accompanying reviewed-source archive before publishing the draft release. The initial unpublished Explorer tag is moved once to this documentation correction with an explicit lease on its previous object; no published release is rewritten. No application source or installed integration changes.
+
+## 2026-11-29 10:57 Africa/Tunis — Correct hosted container checkout ownership
+
+The first hosted Actions run (46249692471) stopped in public-source inspection because Git rejected the mounted workspace as dubiously owned inside the Debian container. Add only the exact GITHUB_WORKSPACE path to safe.directory in that disposable job before source inspection. This CI setup change does not alter application code, binary packages or host Git configuration. Repeat the hosted checks for the corrected commit and retain the failed run as history.
