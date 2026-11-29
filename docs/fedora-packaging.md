@@ -2,8 +2,7 @@
 
 **Current version: 0.1.0 Beta.** The recipe encodes that channel as RPM
 Version `0.1.0`, Release `0.1.beta`. The [final Beta receipt](release-validation-20261128.md)
-records the same accepted RPM on Fedora 41/42/43/44/45. Publication remains
-pending. Historical `0.1.0-3` filenames/checksums below retain their original
+records the same accepted RPM on Fedora 41/42/43/44/45. Download the [public Beta](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta). Historical `0.1.0-3` filenames/checksums below retain their original
 candidate identity; they do not stand in for the new Beta results.
 
 This work targets **Fedora 41 x86_64 as the minimum target**, with compatible Fedora updates. It builds the full Winix Explorer runtime,

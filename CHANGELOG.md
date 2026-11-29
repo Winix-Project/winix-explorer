@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0 Beta — Unreleased
+## 0.1.0 Beta — 2026-11-29
 
-First public Beta, dated 2026-11-28 in canonical AppStream metadata. The [final package validation](docs/release-validation-20261128.md) records accepted DEB/RPM hashes and completed local release checks. Publication remains pending. Earlier development artifacts retain their original versions, dates and hashes.
+First public Beta, dated 2026-11-28 in canonical AppStream metadata. The [final package validation](docs/release-validation-20261128.md) records accepted DEB/RPM hashes and completed local release checks. Release: [v0.1.0-beta](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta). Earlier development artifacts retain their original versions, dates and hashes.
 
 - Linux file management built on KDE Dolphin 25.04.3, with an Explorer-inspired interface, independent settings and retained upstream credits.
 - Configurable Ribbon, classic context menus, This PC, appearance preferences, Details/Details Tree, Tiles and Content views, checksums and integrated Winix Preview.

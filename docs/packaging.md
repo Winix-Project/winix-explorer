@@ -2,7 +2,7 @@
 
 The complete package contains the Explorer host, This PC, Ribbon, Explorer Experience, Context Menu and Winix Preview, including its Office backends. The reference build environment is **Debian 13 amd64**. The intended distribution model is one DEB for Debian 13 and Ubuntu 25.04 onward, with each claimed target verified using the exact same file.
 
-**Current version: 0.1.0 Beta.** The first AppStream entry owns product version, development channel and date. The [current final validation](release-validation-20261128.md) records the exact accepted DEB on Debian 13 and Ubuntu 25.04/25.10/26.04/26.10. Publication remains pending; prior package receipts remain historical.
+**Current version: 0.1.0 Beta.** The first AppStream entry owns product version, development channel and date. The [current final validation](release-validation-20261128.md) records the exact accepted DEB on Debian 13 and Ubuntu 25.04/25.10/26.04/26.10. Download the [public Beta](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta); prior package receipts remain historical.
 
 The [2026-11-26 Ubuntu-compatible candidate](validation/2026-11-26-ubuntu-deb-compatibility-fix.json) remains historical. Its Debian coverage gap does not describe the final Beta: the new exact installer has completed its separate Debian/Ubuntu matrix above. Hardware, live shares and client-specific integration retain the current receipt's limits. See [Fedora packaging](fedora-packaging.md) for the shared RPM.
 

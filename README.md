@@ -121,12 +121,12 @@ Browsers need their “ask where to save” preference to show a download-locati
 
 ## Linux availability
 
-**The release will include ready-to-install DEB and RPM packages.** Choose the package for your distribution:
+**Download ready-to-install DEB and RPM packages from the [0.1.0 Beta release](https://github.com/Winix-Project/winix-explorer/releases/tag/v0.1.0-beta).**
 
 | Distribution | Package | Architecture |
 | --- | --- | --- |
-| Debian 13 and Ubuntu 25.04 or newer | **DEB** | amd64 |
-| Fedora 41 or newer | **RPM** | x86_64 |
+| Debian 13 and Ubuntu 25.04 or newer | [**DEB**](https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer_0.1.0~beta_amd64.deb) | amd64 |
+| Fedora 41 or newer | [**RPM**](https://github.com/Winix-Project/winix-explorer/releases/download/v0.1.0-beta/winix-explorer-0.1.0-0.1.beta.x86_64.rpm) | x86_64 |
 | Arch Linux | **Support planned for a later release** | — |
 
 The complete packages include Winix Preview and the Explorer components. Winix Copy and Winix Desktop remain separate optional projects.
