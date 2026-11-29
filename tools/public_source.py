@@ -24,6 +24,7 @@ def private(name):
     path = Path(name)
     parts = path.parts
     return (not parts or '..' in parts or path.is_absolute() or name in PRIVATE_FILES
+            or path.name.casefold() in {'agents.md', 'agents.override.md'}
             or any(part in PRIVATE_DIRECTORIES for part in parts)
             or name.startswith(('docs/evidence/', 'docs/full-audit-', 'changes/additions/assets/branding/archive/'))
             or path.suffix in PRIVATE_SUFFIXES or '.so.' in path.name

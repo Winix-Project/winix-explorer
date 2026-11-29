@@ -61,6 +61,8 @@ class PublicationTests(unittest.TestCase):
         (self.root / '.gitignore').write_text('*.log\n*.deb\n*.pem\nwork/\nREADME.old.md\nfeatures.full.md\n')
         names = ['transfer.log', 'candidate.deb', 'secret.pem', 'work/profile.ini',
                  'README.old.md', 'features.full.md']
+        # Local instruction files must be rejected before reading, even when force-added.
+        names += ['AGENTS.md', 'agents.md', 'docs/AgEnTs.MD', 'nested/AGENTS.override.md', 'nested/agents.OVERRIDE.MD']
         for name in names:
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)

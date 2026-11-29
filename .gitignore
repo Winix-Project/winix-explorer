@@ -52,3 +52,7 @@ compile_commands.json
 # Retired experimental patches are not part of the supported source recipe.
 /changes/patches/kio-navigation-experimental.patch
 /changes/patches/smb-cached-account.patch
+
+# Local agent instructions stay on the development machine.
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].[Oo][Vv][Ee][Rr][Rr][Ii][Dd][Ee].[Mm][Dd]

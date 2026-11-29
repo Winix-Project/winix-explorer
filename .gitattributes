@@ -25,3 +25,7 @@ CMakeLists.txt text eol=lf
 # Retain the original formatting of imported license texts.
 changes/additions/assets/icons/licenses/* whitespace=-blank-at-eol,-blank-at-eof
 this-pc/COPYING whitespace=-blank-at-eol,-blank-at-eof
+
+# Local agent instructions stay on the development machine.
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd] export-ignore
+[Aa][Gg][Ee][Nn][Tt][Ss].[Oo][Vv][Ee][Rr][Rr][Ii][Dd][Ee].[Mm][Dd] export-ignore

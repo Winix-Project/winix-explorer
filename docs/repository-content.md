@@ -12,7 +12,7 @@ This policy separates the maintained public source from local development state 
 | `tools/`, `tests/`, `packaging/` | Build, reconstruction, verification and packaging recipes |
 | `docs/` and `docs/validation/` | Maintained guidance, English development history and reviewed, dated validation summaries |
 | `LICENSE`, `LICENSES/` and component notices | Original licensing and attribution |
-| `.github/`, `.gitignore`, `.gitattributes` and `AGENTS.md` | CI, issue/PR templates, file policy and contributor guidance |
+| `.github/`, `.gitignore` and `.gitattributes` | CI, issue/PR templates and file policy |
 | Explicitly reviewed branding and vendored source | Approved assets and the checksum-pinned Bubblewrap source archive |
 | `docs/images/screenshots/` | Eight founder-supplied README screenshots, reviewed and pinned by content digest |
 
@@ -20,6 +20,7 @@ The three empty Office templates are product resources. Historical user document
 
 ## What stays on the development machine
 
+- `AGENTS.md`, `AGENTS.override.md` and case variants at any depth: local agent instructions.
 - `work/`: reconstructed sources, build/staging trees, downloaded dependencies, Rust toolchains, QA environments, raw logs, reports and before-copies.
 - Local build/install directories, compiler outputs, editor caches and Python caches.
 - Credentials, environment files, private keys, desktop profiles and operation logs.
@@ -61,3 +62,5 @@ Local preparation explicitly requested by the founder may create fresh checked
 review copies, initial local commits and curated release attachments. Preserve
 the original development index. Preparing those local artifacts does not create
 a remote, publish a release or authorize a push.
+
+Agent instruction files remain in local working directories after being removed from the public index. Ignore rules, export-ignore attributes and the independent name-based source guard prevent future publication, including accidentally force-added copies. This policy applies to current source and future exports; earlier commits, published release tags and existing release archives retain their historical contents.
